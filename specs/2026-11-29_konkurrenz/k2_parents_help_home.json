@@ -1,0 +1,52 @@
+{
+ "start": 1.3,
+ "dur": 5.1,
+ "blocks": [
+  [
+   "Parents in India help with your home in Germany? 🇮🇳 €400,000 tax-free – HIDDEN bank rules",
+   58,
+   "red"
+  ],
+  [
+   "🎁 A gift, not a loan",
+   50,
+   "white"
+  ],
+  [
+   "📝 Short gift letter from Mom & Dad",
+   50,
+   "white"
+  ],
+  [
+   "🏦 Into your German bank account",
+   50,
+   "white"
+  ],
+  [
+   "📅 BEFORE you apply for the loan",
+   50,
+   "white"
+  ],
+  [
+   "📮 Tell the tax office within 3 months",
+   50,
+   "white"
+  ],
+  [
+   "❌ Gold at home doesn't count",
+   50,
+   "red"
+  ],
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}

@@ -1,0 +1,56 @@
+{
+ "start": 1.2,
+ "dur": 5.1,
+ "split": 1,
+ "blocks": [
+  [
+   "Wife moves from India to Germany in December? 🇩🇪 TAX GIFT: €5,200 back for all of 2026",
+   56,
+   "red"
+  ],
+  [
+   "✅ Married tax rate – WHOLE year",
+   48,
+   "white"
+  ],
+  [
+   "✅ Even if she lands 20 December",
+   48,
+   "white"
+  ],
+  [
+   "✅ Married in India this year? Counts",
+   48,
+   "white"
+  ],
+  [
+   "❌ Just a visit? Doesn't count",
+   48,
+   "white"
+  ],
+  [
+   "Example: €70,000 salary, wife no job",
+   48,
+   "red"
+  ],
+  [
+   "Save this 📌",
+   64,
+   "yellow"
+  ],
+  [
+   "Send it to a friend whose wife is in India",
+   48,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false,
+ "avoid": [
+  [
+   340,
+   500,
+   740,
+   830
+  ]
+ ]
+}
