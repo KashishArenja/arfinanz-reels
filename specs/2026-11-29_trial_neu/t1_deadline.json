@@ -1,0 +1,16 @@
+{
+ "start": 0.3,
+ "dur": 5.1,
+ "split": 1,
+ "avoid_heads": false,
+ "blocks": [
+  ["In India you save tax before 31 March 🇮🇳 In Germany your DEADLINE is 31 December 🇩🇪", 56, "red"],
+  ["1. Pay into a German pension plan (Basisrente)", 48, "white"],
+  ["2. The money must arrive by 31 December", 48, "white"],
+  ["3. Pay €10,000 – get about €4,200 tax back", 48, "white"],
+  ["4. Paid on 2 January? Counts only for 2027 ❌", 48, "white"],
+  ["🇮🇳 Like 80C back home – but for your German pension", 48, "red"],
+  ["Comment PENSION 👇", 64, "yellow"],
+  ["Free pension guide for expats", 50, "yellow"]
+ ]
+}
