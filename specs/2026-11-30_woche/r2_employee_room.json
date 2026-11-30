@@ -1,0 +1,7 @@
+{"hook": "Employee in Germany? 🇩🇪 Your HIDDEN tax room for 2026 ends on 31 December. Find your salary 👇",
+ "headers": ["SALARY / YEAR", "IN STATE PENSION", "ROOM LEFT 2026"],
+ "rows": [["€40,000", "€7,440", "€23,386"], ["€50,000", "€9,300", "€21,526"], ["€60,000", "€11,160", "€19,666"], ["€70,000", "€13,020", "€17,806"], ["€80,000", "€14,880", "€15,946"], ["€100,000", "€18,600", "€12,226"]],
+ "colors": ["yel", "white", "green"], "highlight": 2,
+ "footer": ["Pay €10,000 into a Basisrente = about €3,000–4,200 tax back", "Limit 2026 €30,826 minus 18.6% state pension. No tax advice"],
+ "cta": "Comment PENSION for the free pension guide 👇",
+ "start": 5.0, "dur": 5.1, "speed": 1.0, "avoid_heads": false}
