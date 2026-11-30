@@ -150,6 +150,10 @@ Jede Woche 14 normale Posts (12 Reels + 2 Karussells) aufteilen:
 - Im Wochenpaket jeden Post mit TOFU/MOFU/BOFU markieren. Dazu BOFU-Stories über die Woche vorschlagen.
 - **Nichts erfinden:** Kundenfälle nur aus Kashishs Antworten (Datei `bofu_faelle.json` bzw. Antworten im Chat). Fehlen Fälle → Ablauf/Einwand/Wer-wir-sind statt Fallbeispiel.
 
+## KEINE KARUSSELLS MEHR (Kashish 30.11.2026 – gilt vor allen älteren Karussell-Regeln)
+- Karussells erreichen fast nur Follower (Reichweite 409–1.016, Aufrufe 1.050–2.576 vs. Reel-Median ~4.400). Ab Wochenpaket 07.12. **nur noch Reels** in allen freien 11:00/13:30-Slots – die bisherigen „2 Karussells (Di/Fr)“ entfallen, Karussell-Ideen als Tabellen-/Listen-Reel (color_table.py / make_reel.py) bauen.
+- Woche 30.11.: c1/c2 bereits als Reels umgesetzt (Sa 05.12. 13:30 Angestellten-Spielraum, So 06.12. 13:30 ETF-Januar). Bereits geplantes Karussell Di 01.12. 11:00 bleibt stehen.
+
 ## FESTE POSTING-ZEITEN (Kashish 18.11. – gilt vor allen älteren Zeit-Angaben)
 - **Normale Reels: genau 2 pro Tag, um 11:00 und 13:30.** Karussells belegen einen dieser zwei Slots (kein dritter Post).
 - **09:00 bleibt IMMER frei** – dort postet Kashish selbst, wenn ein Test-Reel viral geht.
