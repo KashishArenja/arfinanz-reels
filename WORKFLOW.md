@@ -129,6 +129,7 @@ Ehrlich bleiben (Expats!): nicht kündbar, keine Kapitalauszahlung, nicht beleih
 Winkel (Funnel):
 - TOFU: Jahresend-Hack „Bis 31. Dezember einzahlen → Steuer zurück“ (Selbstständige: bis 30.826 € absetzbar)
 - TOFU/Trial: „Selbstständig in Deutschland? Bei 42 % Steuersatz zahlt der Staat 42 Cent jedes Euros“
+- **Zielgruppe = Angestellte (Kashish 30.11.: „Die meisten Inder sind nicht selbstständig, sondern angestellt“).** Basisrente-/Steuer-Posts immer für Angestellte rechnen und ansprechen (Spielraum = Höchstbetrag minus gesetzliche RV AN+AG, 18,6 % bis BBG); Selbstständige höchstens als Nebensatz, nicht als Hauptzielgruppe.
 - MOFU-Tabelle: Brutto-Gehalt → Spielraum nach gesetzlicher RV → Steuer zurück
 - MOFU: Basisrente vs. neues Altersvorsorgedepot 2027 (wer passt wofür)
 - BOFU: „Zurück nach Indien – was passiert mit meiner Basisrente?“ + Termin-CTA
