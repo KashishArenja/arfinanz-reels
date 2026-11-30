@@ -1232,7 +1232,7 @@
    "topic": "Recycling: Kredit abbezahlen India vs. Germany – Investoren behalten den Kredit (STRATEGY) + €2.500 netto aufteilen (CALL/Versicherungs-Check)",
    "keyword": "STRATEGY / CALL",
    "evaluate_after": "2026-11-30T16:30",
-   "status": "läuft (16:00 teilen_empfohlen 29.11., 16:30 läuft)",
+   "status": "abgeschlossen (16:00 teilen_empfohlen 29.11., 16:30 kein_gewinner 30.11.)",
    "specs": "specs/2026-11-27_recycling",
    "sources": [
     "Dr. Klein Bauzinsen (Stand 26.11.2026): 10 J. ~3,88 % → €100.000 Sondertilgung spart ~€3.880 Zinsen/Jahr",
@@ -1273,16 +1273,16 @@
      "sound": "503254218286065 Last Summer – Giulio Cercato",
      "audioType": "music",
      "result": {
-      "views": 2639,
-      "reach": 1360,
-      "view_rate_3s": 50.7,
+      "views": 2676,
+      "reach": 1380,
+      "view_rate_3s": 50.6,
       "comments": 2,
       "saves": 5,
       "shares": 3,
-      "as_of": "2026-11-29 08:15",
-      "median_normal_reels": 4372
+      "as_of": "2026-11-30 08:10",
+      "median_normal_reels": 4210
      },
-     "status": "läuft"
+     "status": "kein_gewinner"
     }
    ]
   },
@@ -1312,14 +1312,14 @@
      "audioType": "music",
      "status": "läuft",
      "result": {
-      "views": 2263,
-      "reach": 1148,
-      "view_rate_3s": 54.3,
+      "views": 2477,
+      "reach": 1244,
+      "view_rate_3s": 55.4,
       "comments": 0,
       "saves": 1,
       "shares": 1,
-      "as_of": "2026-11-29 08:15",
-      "median_normal_reels": 4372
+      "as_of": "2026-11-30 08:10",
+      "median_normal_reels": 4210
      },
      "teilen_empfohlen": null
     }
@@ -1344,7 +1344,16 @@
      "sound": "5490902791025441 C'est La Vie – Jennah Bell",
      "audioType": "music",
      "status": "läuft",
-     "result": null
+     "result": {
+      "views": 2140,
+      "reach": 1177,
+      "view_rate_3s": 46.8,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1,
+      "as_of": "2026-11-30 08:10",
+      "median_normal_reels": 4210
+     }
     }
    ],
    "keyword": "PENSION",
@@ -1354,6 +1363,41 @@
     "WORKFLOW.md Basisrente-Fakten 2026 (geprüft 26.11.): 100 % absetzbar bis €30.826/€61.652 abzgl. gesetzl. RV, Zahlung bis 31.12. beim Anbieter; Websuche 29.11. steuerschroeder.de Rürup-Rechner 2025/2026, lohn-info.de Basisrente",
     "Python: €10.000 × 42 % = €4.200; Angestellter €70.000 × 18,6 % RV = €13.020 → Spielraum €17.806 ≥ €10.000",
     "80C: ₹1,5 Lakh, Deadline 31. März (altes Steuer-Regime) – businesstoday.in 25./29.03.2026, business-standard.com"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, nur Varianten echter Gewinner): Urlaubstage 2027 (254k/289k) → Expat-Dreh Indien-Reise",
+   "keyword": "Save/Send (allgemein, kein Stichwort)",
+   "evaluate_after": "2026-12-03T16:00",
+   "status": "läuft",
+   "specs": "specs/2026-11-30_trial",
+   "note": "Nur 1 Trial (16:00), 16:30 bleibt frei (Kurskorrektur 27.11. Punkt 5). Hypothese: Der größte eigene Gewinner (Brückentage 2027) zieht als Trial bei Nicht-Followern noch besser mit Indien-Reise-Dreh (3 Wochen Heimat für 13 Urlaubstage) – Lifestyle-Geld-Thema, das fast jeden Expat betrifft, Dezember = Urlaubsplanung.",
+   "sources": [
+    "Feiertage 2027 per Python (dateutil.easter): Neujahr Fr 01.01., Karfreitag 26.03., Ostermontag 29.03., 1. Mai Sa, Himmelfahrt Do 06.05., Pfingstmontag 17.05., Fronleichnam 27.05. (nur einige Länder), 25./26.12. Sa/So, 01.01.2028 Sa; Heilige Drei Könige 06.01. nur BW/BY/ST",
+    "Zählung Werktage ohne Feiertage (Python): 01.–23.05. 13/23, 20.03.–04.04. 8/16, 01.–10.01. 5/10, 25.12.–02.01.2028 5/9",
+    "Original-Hit 01.11.2026 15:29 UTC Repost 254.007 Aufrufe (Original 18.08. DcLiZs_gbPo 288.838): „30 vacation days → up to 62 days off in 2027“ – Hinweis: 62 zählt 22./23.05. doppelt, korrekt 60"
+   ],
+   "reels": [
+    {
+     "time": "16:00",
+     "format": "Gewinner-Variante – Blöcke (Hook rot oben, 3 weiße Datums-Zeilen, rote Expat-Zeile, 2 gelbe CTA-Zeilen Save/Send)",
+     "original_url": "https://www.instagram.com/reel/DfNDc8eNan9/",
+     "original_date": "2026-11-01",
+     "original_views": 254007,
+     "hook_old": "30 vacation days → up to 62 days off in 2027 🇩🇪✈️",
+     "hook": "Visiting India in 2027? 🇮🇳 HIDDEN German trick: 23 days off for 13 leave days 🇩🇪",
+     "hook_score": "#10 If This → 78 STRONG (LENGTH 80, SPEC 95, STAKES 70, FRONT 90, ADDR 85); verworfen: #13 Before/After „30 vacation days in Germany = 60 days off in 2027“ 70, #4-artig „Germany gives you 10 FREE days“ 77 (irreführend: Wochenenden sind ohnehin frei)",
+     "spec": "t1_india_trip_2027.json",
+     "clip": "IMG_2355.MOV start 0.0 (Cabrio auf Alpenstraße, 1 Person fährt, Kopf unten frei)",
+     "persons": 1,
+     "keyword": "Save/Send",
+     "metricool_uuid": "4994920771899572472",
+     "sound": "503254218286065 Last Summer – Giulio Cercato",
+     "audioType": "music",
+     "status": "läuft",
+     "result": null
+    }
    ]
   }
  ]

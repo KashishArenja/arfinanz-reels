@@ -105,7 +105,14 @@
    "shares": 5132,
    "saves": 2845,
    "topic": "Urlaubsplanung 2027 – Repost (Lifestyle)",
-   "recycled": []
+   "recycled": [
+    {
+     "date": "2026-11-30",
+     "uuid": "4994920771899572472",
+     "type": "TRIAL_REEL 16:00",
+     "note": "Variante Indien-Reise (Kurskorrektur: Gewinner-Varianten)"
+    }
+   ]
   },
   {
    "posted": "2026-10-15",
