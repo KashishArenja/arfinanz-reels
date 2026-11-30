@@ -1,0 +1,44 @@
+{
+ "start": 0.5,
+ "dur": 5.1,
+ "compare": {
+  "left": {
+   "title": "🇮🇳 80C (India)",
+   "points": [
+    "Max Rs 1.5 lakh a year",
+    "PPF, ELSS, LIC",
+    "Deadline 31 March",
+    "Old tax regime only"
+   ],
+   "style": "red",
+   "point_style": "white"
+  },
+  "right": {
+   "title": "🇩🇪 Basisrente",
+   "points": [
+    "Max €30,826 a year",
+    "Private pension plan",
+    "Deadline 31 December",
+    "Locked until age 62"
+   ],
+   "style": "yellow"
+  }
+ },
+ "blocks": [
+  [
+   "Back home you save tax with 80C 🇮🇳 In Germany the limit is MASSIVE: €30,826",
+   56,
+   "red"
+  ],
+  [
+   "Comment PENSION 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free pension guide for expats",
+   50,
+   "yellow"
+  ]
+ ]
+}
