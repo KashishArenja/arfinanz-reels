@@ -1,0 +1,51 @@
+{
+ "start": 2.3,
+ "dur": 5.1,
+ "blocks": [
+  [
+   "Kids still in India? 🇩🇪 Germany has a HIDDEN tax break: about €800 back per child a year",
+   56,
+   "red"
+  ],
+  [
+   "❌ No Kindergeld for kids in India",
+   48,
+   "white"
+  ],
+  [
+   "✅ But they still lower your German tax",
+   48,
+   "white"
+  ],
+  [
+   "✅ Kid 18–24 studying in India? Counts",
+   48,
+   "white"
+  ],
+  [
+   "✅ Wife in India too? Still counts",
+   48,
+   "white"
+  ],
+  [
+   "📄 Claim it: tax return + birth certificate",
+   48,
+   "white"
+  ],
+  [
+   "Example: €60,000 salary, 1 child",
+   48,
+   "red"
+  ],
+  [
+   "Save this 📌",
+   64,
+   "yellow"
+  ],
+  [
+   "Send it to a dad whose kids are in India",
+   48,
+   "yellow"
+  ]
+ ]
+}
