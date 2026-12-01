@@ -1,0 +1,64 @@
+{
+ "start": 4.5,
+ "avoid_heads": false,
+ "dur": 5.1,
+ "table_hook": true,
+ "table": {
+  "title": "German banks count it 👇",
+  "headers": [
+   "EMI in India",
+   "Less home loan here"
+  ],
+  "rows": [
+   [
+    "€200 a month",
+    "– €41,000"
+   ],
+   [
+    "€300 a month",
+    "– €61,000"
+   ],
+   [
+    "€500 a month",
+    "– €102,000"
+   ],
+   [
+    "€750 a month",
+    "– €153,000"
+   ],
+   [
+    "€1,000 a month",
+    "– €204,000"
+   ],
+   [
+    "€1,500 a month",
+    "– €306,000"
+   ]
+  ],
+  "highlight": 2,
+  "row_h": 58,
+  "note": "Example: 3.88% fixed 10 yrs + 2% paid off a year (Dr. Klein, 01.12.2026)."
+ },
+ "blocks": [
+  [
+   "Paying an EMI in India? 🇮🇳 HIDDEN catch: €100,000 less home loan in Germany 🇩🇪",
+   60,
+   "red"
+  ],
+  [
+   "🇮🇳 Floating EMI? Prepay it first",
+   48,
+   "red"
+  ],
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide",
+   50,
+   "yellow"
+  ]
+ ]
+}
