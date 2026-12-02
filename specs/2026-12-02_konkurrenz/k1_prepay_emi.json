@@ -1,0 +1,45 @@
+{
+ "start": 0.3,
+ "dur": 5.1,
+ "avoid_heads": true,
+ "compare": {
+  "left": {
+   "title": "🇮🇳 India",
+   "points": [
+    "Floating-rate EMI",
+    "Prepay anytime",
+    "No fee (RBI rule)",
+    "Bonus? Pay it in"
+   ],
+   "style": "red",
+   "point_style": "white"
+  },
+  "right": {
+   "title": "🇩🇪 Germany",
+   "points": [
+    "Rate fixed 10 years",
+    "Paying early = fee",
+    "Ask: 5% a year free",
+    "€400k loan: €20k/yr"
+   ],
+   "style": "yellow"
+  }
+ },
+ "blocks": [
+  [
+   "In India you prepay your EMI anytime 🇮🇳 But in Germany it can cost a HIDDEN fee 🇩🇪",
+   56,
+   "white"
+  ],
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ]
+}
