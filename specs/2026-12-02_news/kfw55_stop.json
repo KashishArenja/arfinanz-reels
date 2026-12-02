@@ -1,0 +1,28 @@
+{
+ "start": 5.0,
+ "dur": 5.1,
+ "avoid_heads": false,
+ "list": {
+  "title": "🚨 SHOCK for home buyers in Germany: the 1% KfW 55 loan is GONE – stopped overnight",
+  "items": [
+   "❌ No new KfW 55 applications",
+   "💸 €100,000 loan: ~€2,800 more interest a year",
+   "✅ Still funded: KfW 40 new builds",
+   "🏗️ Ask the builder: 'Is it KfW 40?'",
+   "📄 Already approved? Ask your bank to confirm"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ]
+}
