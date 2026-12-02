@@ -1,0 +1,53 @@
+{
+ "start": 0.5,
+ "dur": 5.1,
+ "split": 1,
+ "avoid_heads": false,
+ "blocks": [
+  [
+   "1~January~2027 in~Germany~🇩🇪: 5 money changes hit your wallet – #5 is a €540~BONUS",
+   56,
+   "red"
+  ],
+  [
+   "1. Deutschlandticket: €66.80 (was €63)",
+   48,
+   "white"
+  ],
+  [
+   "2. Minimum wage: €14.60 (was €13.90)",
+   48,
+   "white"
+  ],
+  [
+   "3. Child benefit: €267 per child – planned",
+   48,
+   "white"
+  ],
+  [
+   "4. No tax on your first €12,564 – planned",
+   48,
+   "white"
+  ],
+  [
+   "5. State adds up to €540 to your pension",
+   48,
+   "white"
+  ],
+  [
+   "🇮🇳 Save €150 a month = the full €540",
+   48,
+   "red"
+  ],
+  [
+   "Comment AVD 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free guide to the new pension account",
+   50,
+   "yellow"
+  ]
+ ]
+}
