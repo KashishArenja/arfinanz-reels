@@ -1328,7 +1328,7 @@
   {
    "date": "2026-11-29",
    "topic": "NEUER TEST (kein Recycling, Kashish 29.11.: 'such dir was Neues aus'): Steuer-Deadline 31.12. India vs Germany – Basisrente wie 80C (PENSION)",
-   "status": "läuft",
+   "status": "kein_gewinner",
    "note": "Recycling-Pool leer → Kashish: neues Thema testen. Hypothese: Das Muster des Gewinners 27.11. (India-Gewohnheit vs. Germany im roten Hook + 4 nummerierte weiße Punkte + rote Expat-Zeile, personenfreier Clip) trägt auch ein anderes Thema. Gewählt: Basisrente als Jahresend-Deadline (Themenwoche Basisrente, Kurskorrektur: 'Steuer zurück vor dem 31.12.'), Brücke über 80C/31. März, das jeder Inder kennt.",
    "reels": [
     {
@@ -1343,16 +1343,16 @@
      "metricool_uuid": "1879428331648076264",
      "sound": "5490902791025441 C'est La Vie – Jennah Bell",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner",
      "result": {
-      "views": 2409,
-      "reach": 1277,
-      "view_rate_3s": 49.0,
+      "views": 2467,
+      "reach": 1301,
+      "view_rate_3s": 49.4,
       "comments": 0,
       "saves": 2,
       "shares": 1,
-      "as_of": "2026-12-01 08:10",
-      "median_normal_reels": 4312
+      "as_of": "2026-12-02 08:10",
+      "median_normal_reels": 4284
      }
     }
    ],
@@ -1406,7 +1406,18 @@
       "as_of": "2026-12-01 08:10",
       "median_normal_reels": 4312
      },
-     "teilen_empfohlen": "2026-12-01"
+     "teilen_empfohlen": "2026-12-01",
+     "result_update": {
+      "views": 12953,
+      "reach": 6294,
+      "view_rate_3s": 52.6,
+      "comments": 1,
+      "saves": 37,
+      "shares": 36,
+      "as_of": "2026-12-02 08:10",
+      "median_normal_reels": 4284,
+      "note": "bereits teilen_empfohlen 01.12., nicht erneut gemeldet"
+     }
     }
    ]
   },
@@ -1438,6 +1449,50 @@
      "persons": 1,
      "metricool_uuid": "-937987937873605212",
      "sound": "851305135953613 Dale – Giulio Cercato",
+     "audioType": "music",
+     "status": "läuft",
+     "result": {
+      "views": 2643,
+      "reach": 1298,
+      "view_rate_3s": 55.0,
+      "comments": 0,
+      "saves": 3,
+      "shares": 0,
+      "as_of": "2026-12-02 08:10",
+      "median_normal_reels": 4284
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen): 'November: 7 Geld-Änderungen' (25.10., 50.005 Aufrufe) → 5 Geld-Änderungen ab 1. Januar 2027, stärkster Punkt AVD-Zulage zuletzt",
+   "keyword": "AVD",
+   "evaluate_after": "2026-12-05T16:00",
+   "status": "läuft",
+   "specs": "specs/2026-12-02_trial",
+   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5). Hypothese: Monats-Änderungen-Format (Juli 117k, Sep 90k, Nov 50k) trägt als Jahreswechsel-Version bei Nicht-Followern; Dezember = alle suchen 'was ändert sich 2027'. Ehegattenschaukel (frühestens 17.12.), §33a (REEL 04.12.), doppelte Haushaltsführung (27.11., zu frisch) bewusst nicht gewählt.",
+   "sources": [
+    "Mindestlohn €13,90 → €14,60 ab 01.01.2027, Minijob €603 → €633 (finanz.de 'Was ändert sich 2027', 29.11.2026; dpa-AFX/ariva 01.12.2026)",
+    "Deutschlandticket €66,80 ab 01/2027 (zdfheute, ADAC)",
+    "Kindergeld €259 → €267 und Grundfreibetrag €12.564 = geplant, noch nicht beschlossen (finanz.de 29.11.2026, dpa-AFX 01.12.2026) → im Bild 'planned'",
+    "Altersvorsorgedepot Start 01.01.2027, Bundesrat-Zustimmung Mai 2026 (otto-schmidt.de 11.05.2026); Grundzulage 50 ct/€ bis €360 + 25 ct/€ bis €1.800 = max. €540 (Python: 180+360), Kinderzulage €300 ab €25/Monat (dpa-AFX 01.12.2026)"
+   ],
+   "reels": [
+    {
+     "time": "16:00",
+     "format": "Gewinner-Variante News – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote Expat-Zeile, 2 gelbe Stichwort-Blöcke)",
+     "original_date": "2026-10-25",
+     "original_url": "None (25.10.2026 16:28 UTC, 50.005 Aufrufe, 151 Saves, 107 Kommentare)",
+     "original_views": 50005,
+     "hook_old": "POV: It's November in Germany and 7 money changes just hit your wallet 👇",
+     "hook": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
+     "hook_score": "#19 Deadline → 77 STRONG (LENGTH 70, SPEC 95, STAKES 75, FRONT 85, ADDR 85); verworfen: #14 Callout 'Indians in Germany … #4 = €540 FREE MONEY' 75, POV-Umformulierung des Originals 67",
+     "spec": "t1_january_2027.json",
+     "clip": "IMG_1990.MOV start 0.5 (Hausfassade/Straße, keine Person)",
+     "persons": 0,
+     "metricool_uuid": "4733047825747823245",
+     "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
      "status": "läuft"
     }

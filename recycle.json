@@ -414,8 +414,14 @@
    "views": 49948,
    "shares": 151,
    "saves": 106,
-   "topic": "November: 7 Geld-Änderungen (Daten teils abgelaufen!)",
-   "recycled": []
+   "topic": "November: 7 Geld-Änderungen (25.10., Caption: Pay later, Kfz-Frist, GKV-Zusatzbeitrag, Blue Card, PKV-Grenze, AVD, Deutschlandticket; AVD-Stichwort), kein Personen-Vergleich; 02.12. als Januar-2027-Version recycelt (5 neue Änderungen)",
+   "recycled": [
+    {
+     "date": "2026-12-02",
+     "uuid": "4733047825747823245",
+     "type": "TRIAL_REEL 16:00"
+    }
+   ]
   },
   {
    "posted": "2026-11-03",
