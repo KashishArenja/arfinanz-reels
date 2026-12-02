@@ -1,0 +1,60 @@
+{
+ "start": 0.5,
+ "hook": "Doctor from India in Germany? Year 1: €3,490 a month in your account 🇩🇪 Find your year 👇",
+ "headers": [
+  "YEAR",
+  "BEFORE TAX",
+  "TAKE-HOME"
+ ],
+ "widths": [
+  0.36,
+  0.32,
+  0.32
+ ],
+ "rows": [
+  [
+   "Year 1",
+   "€5,722",
+   "€3,490"
+  ],
+  [
+   "Year 2",
+   "€6,046",
+   "€3,670"
+  ],
+  [
+   "Year 3",
+   "€6,278",
+   "€3,790"
+  ],
+  [
+   "Year 4",
+   "€6,680",
+   "€4,010"
+  ],
+  [
+   "Year 5",
+   "€7,158",
+   "€4,260"
+  ],
+  [
+   "Specialist",
+   "€7,552",
+   "€4,460"
+  ]
+ ],
+ "colors": [
+  "white",
+  "yel",
+  "green"
+ ],
+ "highlight": 0,
+ "footer": [
+  "Year 1 = home loan up to about €249,000",
+  "City hospital pay scale, night shifts extra"
+ ],
+ "cta": "Comment HOME for the free home guide 👇",
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}

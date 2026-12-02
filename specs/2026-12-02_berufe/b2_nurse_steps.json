@@ -1,0 +1,60 @@
+{
+ "start": 5.0,
+ "hook": "Nurse in Germany? A €180,000 home loan is possible – on ONE salary 🇩🇪 Find your step 👇",
+ "headers": [
+  "YOUR STEP",
+  "TAKE-HOME",
+  "HOME LOAN"
+ ],
+ "widths": [
+  0.4,
+  0.29,
+  0.31
+ ],
+ "rows": [
+  [
+   "Step 2 (start)",
+   "€2,440",
+   "€174,000"
+  ],
+  [
+   "Step 3",
+   "€2,530",
+   "€181,000"
+  ],
+  [
+   "Step 4",
+   "€2,650",
+   "€189,000"
+  ],
+  [
+   "Step 5",
+   "€2,740",
+   "€196,000"
+  ],
+  [
+   "Step 6",
+   "€2,870",
+   "€205,000"
+  ],
+  [
+   "Nurse couple",
+   "€5,060",
+   "€362,000"
+  ]
+ ],
+ "colors": [
+  "white",
+  "yel",
+  "green"
+ ],
+ "highlight": 5,
+ "footer": [
+  "Next step every 2–5 years – automatically",
+  "Public pay scale (TVöD P8), no shift extras"
+ ],
+ "cta": "Comment HOME for the free home guide 👇",
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}

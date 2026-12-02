@@ -1,0 +1,37 @@
+{
+ "row_y": 900,
+ "row_h": 70,
+ "row_gap": 10,
+ "dur": 5.1,
+ "left_style": "orange",
+ "right_style": "white",
+ "mid_y": 760,
+ "start": 0.5,
+ "left": "ENGINEER ⚙️",
+ "right": "DOCTOR 👨‍⚕️",
+ "mid": "in Germany 🇩🇪",
+ "rows": [
+  [
+   "€85,010/year",
+   "Gross Income",
+   "€68,660/year"
+  ],
+  [
+   "€4,220/month",
+   "In-hand Salary",
+   "€3,490/month"
+  ],
+  [
+   "Mostly Mon–Fri",
+   "Working Hours",
+   "40h + night duty"
+  ],
+  [
+   "State pension",
+   "Pension System",
+   "Doctors' fund"
+  ]
+ ],
+ "cta": "Comment PENSION 👇",
+ "cta2": "Free pension guide for expats"
+}

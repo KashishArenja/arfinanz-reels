@@ -1,0 +1,60 @@
+{
+ "start": 0.8,
+ "hook": "Indians in Germany: your job decides your home loan 🇩🇪 Up to €140,000 more. Find yours 👇",
+ "headers": [
+  "JOB",
+  "TAKE-HOME",
+  "HOME LOAN"
+ ],
+ "widths": [
+  0.4,
+  0.29,
+  0.31
+ ],
+ "rows": [
+  [
+   "Nurse",
+   "€2,530",
+   "€181,000"
+  ],
+  [
+   "PhD (65%)",
+   "€2,450",
+   "€175,000"
+  ],
+  [
+   "Junior doctor",
+   "€3,490",
+   "€249,000"
+  ],
+  [
+   "Software dev",
+   "€3,810",
+   "€272,000"
+  ],
+  [
+   "Engineer",
+   "€4,220",
+   "€302,000"
+  ],
+  [
+   "Specialist doctor",
+   "€4,460",
+   "€319,000"
+  ]
+ ],
+ "colors": [
+  "white",
+  "yel",
+  "green"
+ ],
+ "highlight": 3,
+ "footer": [
+  "Married? Two salaries = up to 2× the loan",
+  "Example: EMI = 35% of take-home, 3.88% + 2%"
+ ],
+ "cta": "Comment HOME for the free home guide 👇",
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}

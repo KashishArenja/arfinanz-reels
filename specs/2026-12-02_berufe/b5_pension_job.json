@@ -1,0 +1,60 @@
+{
+ "start": 1.8,
+ "hook": "Every year you work in Germany adds pension 🇩🇪 Top jobs: €83 a month per year. Find yours 👇",
+ "headers": [
+  "JOB",
+  "1 YEAR =",
+  "30 YEARS ="
+ ],
+ "widths": [
+  0.4,
+  0.28,
+  0.32
+ ],
+ "rows": [
+  [
+   "Nurse",
+   "€38",
+   "€1,140"
+  ],
+  [
+   "PhD (65%)",
+   "€36",
+   "€1,090"
+  ],
+  [
+   "Average job",
+   "€41",
+   "€1,240"
+  ],
+  [
+   "Software dev",
+   "€62",
+   "€1,860"
+  ],
+  [
+   "Engineer",
+   "€70",
+   "€2,090"
+  ],
+  [
+   "€8,450+ a month",
+   "€83",
+   "€2,490"
+  ]
+ ],
+ "colors": [
+  "white",
+  "yel",
+  "green"
+ ],
+ "highlight": 3,
+ "footer": [
+  "Came at 30? Max 37 years until 67",
+  "State pension a month, before tax, today's values"
+ ],
+ "cta": "Comment PENSION for the free pension guide 👇",
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}

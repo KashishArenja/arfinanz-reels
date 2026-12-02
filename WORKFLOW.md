@@ -142,6 +142,16 @@ Zusätzlich (Kashish 26.11.): **„Steuern sparen mit ETFs“** – 2–3 Reels 
 Winkel: „HIDDEN 1.000 € tax-free – set this one form at your bank“ (TOFU), Vorabpauschale-„SHOCK in January“ (TOFU/MOFU), Tabelle Depotgröße → Steuer im Januar (MOFU), Basisrente-ETF vs. normales ETF-Depot (MOFU).
 
 
+## BERUFSVERGLEICH-REELS (Kashish 02.12.2026 – fester Bestandteil jeder Woche)
+- **2 pro Woche: Dienstag und Samstag, 11:00** (ist der Slot belegt, nächster freier 11:00/13:30-Slot derselben Woche). Zählen zu den 2 normalen Reels des Tages, gehen auch auf TikTok + YouTube Shorts.
+- Format wie unser Hit „Germany vs India – Doctor“ (36,8k): oben Beruf | VS | Beruf, mittig Zusatz („in Germany 🇩🇪“, „same hospital 🏥“), darunter 4 Zeilen „Wert links | Kategorie | Wert rechts“, gelbes Stichwort unten. Bau: `python3 tools/vs_reel.py clip spec.json out.mp4`, Specs als Vorlage in `specs/2026-12-02_berufe/v*.json`.
+- **Immer zwei Berufe IN DEUTSCHLAND** (kein Indien-Gehalt – nicht belegbar).
+- **Wer mehr verdient / wem es besser geht, steht IMMER LINKS** (dort freut sich die Person in den Clips), der schlechtere Beruf **rechts** (Person regt sich auf). Linkes Label orange, rechtes weiß.
+- Kategorien, die Sinn machen (pro Paar 4 wählen, die einen echten Unterschied zeigen): Gross Income (€/year) · In-hand Salary (€/month) · Working Hours (z. B. „Shifts + weekends“ vs „Mostly Mon–Fri“) · Pension System (State pension vs Doctors' fund) · Pay Rise (Automatic steps vs You negotiate) · Home Loan · Pension per work year.
+- Zahlen nur mit Quelle: Tarif (TVöD/TV-L/TV-Ärzte) oder Entgeltatlas-Median; Netto/Kredit/Rente per Python (§32a 2026, 35 % vom Netto, aktueller 10-J.-Zins + 2 %), Annahmen in die Caption.
+- Clips mit 2 Personen: IMG_2869 (Hecke), IMG_2860 (Audi); neue 2-Personen-Clips von Kashish bevorzugen, nicht immer denselben Clip.
+- Vorrat (bereits gebaut/eingeplant ab 12.12.): Software Dev vs Nurse, Doctor vs Nurse, Engineer vs Doctor, Job in IT vs PhD, Engineer vs Software Dev. Nächste Paare: Pharmacist vs Nurse, Teacher vs Software Dev, Bus driver vs Delivery driver, Electrician vs Office job, Data scientist vs Engineer, Doctor (specialist) vs Dentist.
+
 ## FUNNEL-AUFTEILUNG (Kashish 18.11., ab Wochenpaket 23.11.)
 Jede Woche 14 normale Posts (12 Reels + 2 Karussells) aufteilen:
 - **6× TOFU (Aufmerksamkeit):** breite, teilbare Themen, Powerwort-Hooks, Geld-das-dir-zusteht. KPI: Reichweite, Shares. (Test-Reels sind immer TOFU.)

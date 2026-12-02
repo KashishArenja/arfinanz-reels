@@ -1,0 +1,38 @@
+{
+ "row_y": 900,
+ "row_h": 70,
+ "row_gap": 10,
+ "dur": 5.1,
+ "left_style": "orange",
+ "right_style": "white",
+ "mid_y": 700,
+ "start": 0.5,
+ "left": "ENGINEER ⚙️",
+ "right": "SOFTWARE DEV 💻",
+ "mid": "in Germany 🇩🇪",
+ "title_size": 62,
+ "rows": [
+  [
+   "€85,010/year",
+   "Gross Income",
+   "€75,610/year"
+  ],
+  [
+   "€4,220/month",
+   "In-hand Salary",
+   "€3,810/month"
+  ],
+  [
+   "+€70/month",
+   "Pension per work year",
+   "+€62/month"
+  ],
+  [
+   "€302,000",
+   "Home Loan",
+   "€272,000"
+  ]
+ ],
+ "cta": "Comment HOME 👇",
+ "cta2": "Free home-buying guide for expats"
+}

@@ -1,0 +1,37 @@
+{
+ "row_y": 900,
+ "row_h": 70,
+ "row_gap": 10,
+ "dur": 5.1,
+ "left_style": "orange",
+ "right_style": "white",
+ "mid_y": 760,
+ "start": 2.5,
+ "left": "DOCTOR 👨‍⚕️",
+ "right": "NURSE 👩‍⚕️",
+ "mid": "same hospital 🏥",
+ "rows": [
+  [
+   "€68,660/year",
+   "Gross Income",
+   "€46,350/year"
+  ],
+  [
+   "€3,490/month",
+   "In-hand Salary",
+   "€2,530/month"
+  ],
+  [
+   "Every year",
+   "Pay Rise",
+   "Automatic steps"
+  ],
+  [
+   "€249,000",
+   "Home Loan",
+   "€181,000"
+  ]
+ ],
+ "cta": "Comment HOME 👇",
+ "cta2": "Free home-buying guide for expats"
+}

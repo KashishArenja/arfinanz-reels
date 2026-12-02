@@ -1,0 +1,60 @@
+{
+ "start": 0.3,
+ "hook": "Partner lives with you in Germany but doesn't work yet? SECRET: up to €610 more every month 👇",
+ "headers": [
+  "JOB",
+  "NOW (CLASS 1)",
+  "EXTRA/MONTH"
+ ],
+ "widths": [
+  0.38,
+  0.31,
+  0.31
+ ],
+ "rows": [
+  [
+   "Nurse",
+   "€2,530",
+   "+€316"
+  ],
+  [
+   "PhD (65%)",
+   "€2,450",
+   "+€308"
+  ],
+  [
+   "Junior doctor",
+   "€3,490",
+   "+€431"
+  ],
+  [
+   "Software dev",
+   "€3,810",
+   "+€481"
+  ],
+  [
+   "Engineer",
+   "€4,220",
+   "+€560"
+  ],
+  [
+   "Specialist doctor",
+   "€4,460",
+   "+€610"
+  ]
+ ],
+ "colors": [
+  "white",
+  "yel",
+  "green"
+ ],
+ "highlight": 3,
+ "footer": [
+  "Married + partner in Germany → tax class 3",
+  "Or you get it back later in your tax return"
+ ],
+ "cta": "Comment CALL for a free call 👇",
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}
