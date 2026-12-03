@@ -129,8 +129,9 @@ def win(cat, outfile, spec=None):
     by = max(end + 40, 1380); t = "Free 15-min video call → link in bio"; f = F("ExtraBold", 36); tw = d.textlength(t, font=f)
     d.rounded_rectangle((W / 2 - tw / 2 - 40, by, W / 2 + tw / 2 + 40, by + 90), 45, fill=YEL)
     d.text((W / 2 - tw / 2, by + 24), t, font=f, fill=BG1)
-    fine = "Real client, shared anonymously with permission. Individual result – yours may differ."
-    f = F("Medium", 22); d.text((W / 2 - d.textlength(fine, font=f) / 2, by + 112), fine, font=f, fill=SUB)
+    f = F("Medium", 22); fy = by + 112
+    for fine in ([spec["fine"]] if spec.get("fine") else []) + ["Real client, shared anonymously with permission. Individual result – yours may differ."]:
+        d.text((W / 2 - d.textlength(fine, font=f) / 2, fy), fine, font=f, fill=SUB); fy += 32
     im.save(outfile)
 
 def slides(indir, outdir):
