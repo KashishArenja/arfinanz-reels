@@ -133,7 +133,7 @@ def s3():
     y = tag(d, 210, "STEP 1 / 4")
     y = title(d, y, [[("Your free ", WHITE), ("video call", YEL)]], 84)
     y = para(d, y + 10, "Book a time in our bio – we send you the video link. We talk about your situation and where we can help.", 36, maxw=900)
-    card(im, (X, y + 50, W - X, y + 560)); d = ImageDraw.Draw(im, "RGBA"); cy = y + 100
+    card(im, (X, y + 50, W - X, y + 640)); d = ImageDraw.Draw(im, "RGBA"); cy = y + 100
     # camera icon
     d.ellipse((X + 40, cy, X + 200, cy + 160), fill=YEL)
     d.rounded_rectangle((X + 78, cy + 55, X + 140, cy + 105), 10, fill=BG1); d.polygon([(X + 140, cy + 80), (X + 168, cy + 60), (X + 168, cy + 100)], fill=BG1)
@@ -141,22 +141,27 @@ def s3():
     d.text((X + 245, cy + 130), "VIDEO CALL · FREE", font=F("Bold", 32), fill=SUB)
     d.line((X + 40, cy + 210, W - X - 40, cy + 210), fill=LINE, width=2)
     d.text((X + 40, cy + 240), "FOR EXAMPLE", font=F("Bold", 28), fill=SUB)
-    x = chip(d, X + 40, cy + 296, "HOME LOAN"); x = chip(d, x, cy + 296, "INSURANCE"); chip(d, X + 40, cy + 372, "PENSION")
+    x, ry = X + 40, cy + 296
+    for c in ["HOME LOAN", "INVESTMENT PROPERTY", "PRIVATE HEALTH INSURANCE", "PENSION", "INSURANCE"]:
+        w = d.textlength(c, font=F("Bold", 28)) + 70
+        if x + w > W - X - 30: x, ry = X + 40, ry + 76
+        x = chip(d, x, ry, c)
     return im
 
 def s4():
     im = base(4); d = ImageDraw.Draw(im, "RGBA")
-    y = tag(d, 230, "STEP 2 / 4", center=True)
+    y = tag(d, 170, "STEP 2 / 4", center=True)
     y = title(d, y, [[("We build", WHITE)], [("your plan.", YEL)]], 92, center=True)
     y = para(d, y + 6, "Exactly what you need – nothing more.", 36, center=True)
-    card(im, (X, y + 50, W - X, y + 640)); d = ImageDraw.Draw(im, "RGBA"); cy = y + 100
-    rows = [("Buying a home?", "Home loan comparison"), ("Insurance?", "Insurance check"), ("Pension?", "Your pension plan")]
+    rows = [("Buying a home?", "Home loan comparison"), ("Investment property?", "Property & financing plan"),
+            ("Private health insurance?", "Private vs. public comparison"), ("Insurance?", "Insurance check"), ("Pension?", "Your pension plan")]
+    card(im, (X, y + 40, W - X, y + 40 + 40 + len(rows) * 116)); d = ImageDraw.Draw(im, "RGBA"); cy = y + 76
     for k, (a, b) in enumerate(rows):
-        check(d, X + 40, cy + 18)
-        d.text((X + 110, cy - 6), a, font=F("Medium", 34), fill=SUB)
-        d.text((X + 110, cy + 40), b, font=F("Bold", 48), fill=WHITE)
-        cy += 180
-        if k < 2: d.line((X + 40, cy - 44, W - X - 40, cy - 44), fill=LINE, width=2)
+        check(d, X + 40, cy + 14)
+        d.text((X + 110, cy - 6), a, font=F("Medium", 28), fill=SUB)
+        d.text((X + 110, cy + 30), b, font=F("Bold", 40), fill=WHITE)
+        cy += 116
+        if k < len(rows) - 1: d.line((X + 40, cy - 22, W - X - 40, cy - 22), fill=LINE, width=2)
     return im
 
 def s5():
