@@ -193,8 +193,16 @@ def s7(profile):
     im = base(7, glow=(540, 500)); d = ImageDraw.Draw(im, "RGBA")
     y = title(d, 170, [[("Your free", WHITE)], [("video call", YEL)]], 100, center=True)
     y = para(d, y + 10, "Tap @arfinanz at the top, then the booking link in our bio.", 38, WHITE, center=True, maxw=860)
-    box = (X + 60, y + 30, W - X - 60, y + 470)
-    if profile: paste_fit(im, profile, box)
+    box = (X + 60, y + 30, W - X - 60, y + 532)
+    if profile:
+        paste_fit(im, profile, box, radius=26)
+        d = ImageDraw.Draw(im, "RGBA")
+        d.rounded_rectangle(box, 26, outline=(255, 255, 255, 60), width=2)
+        ly = box[1] + 474; d.rounded_rectangle((box[0] + 22, ly - 30, box[0] + 560, ly + 30), 30, outline=YEL, width=4)
+        t = "TAP HERE"; f = F("ExtraBold", 28); tw = d.textlength(t, font=f)
+        px = box[2] - 24 - tw - 40; d.rounded_rectangle((px, ly - 28, box[2] - 24, ly + 28), 28, fill=YEL)
+        d.text((px + 20, ly - 17), t, font=f, fill=BG1)
+        d.line((box[0] + 580, ly, px - 14, ly), fill=YEL, width=4); d.polygon([(box[0] + 572, ly), (box[0] + 592, ly - 12), (box[0] + 592, ly + 12)], fill=YEL)
     else: placeholder(im, box, "SCREENSHOT: INSTAGRAM PROFILE")
     d = ImageDraw.Draw(im, "RGBA"); by = box[3] + 50
     t = "BOOK YOUR FREE CALL"; f = F("ExtraBold", 40); w = d.textlength(t, font=f) + 150
