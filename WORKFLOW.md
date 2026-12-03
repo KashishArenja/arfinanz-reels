@@ -428,3 +428,10 @@ Kashish schickt Screenshots von Reels, die ihm gefallen – entweder direkt im C
   - „1, 2, 3 kids → extra pension per month“ via V0800 (PENSION)
   - „Blue Card salary → max. home loan“ (HOME)
   Alle Zahlen per Python rechnen bzw. mit Quelle + Stand im schwarzen Kasten. Noch nicht umgesetzt.
+
+## CLIENT-WIN-STORIES + HIGHLIGHTS (Kashish 03.12.)
+- Highlights: How we work · Home Loans · Investment · Health · Pension · Q&A (Cover: tools/story_kit.py covers)
+- Ab Woche 07.12.: jeden Tag 1 Client-Win-Story, 18:00, Instagram STORY via Metricool, autoPublish
+- Vorlage: `python3 tools/story_kit.py win <home|invest|health|pension> out.png spec.json` (who/goal/did/result_big/result_small/fine)
+- Nur echte Fälle von Kashish, anonym (Beruf, Alter, Stadt), keine Namen/Gesichter. Zahlen nachrechnen, nichts erfinden.
+- Highlights anlegen/befüllen + Cover setzen macht Kashish in der App (API kann das nicht).
