@@ -110,7 +110,8 @@ def win(cat, outfile, spec=None):
     cy = 520
     fb = F("Black", 120 if len(spec["result_big"]) <= 10 else 88)
     n = sum(len(wrap(d, spec[k], F("Bold", 44), W - 2 * X - 100)) for k in ("who", "goal", "did"))
-    end = cy + 50 + 3 * (44 + 40) + n * 56 + 40 + int(fb.size * 1.15) + 50 + 50
+    nsm = len(wrap(d, spec["result_small"], F("SemiBold", 38), W - 2 * X - 100))
+    end = cy + 50 + 3 * (44 + 40) + n * 56 + 40 + int(fb.size * 1.15) + nsm * 50 + 50
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(ov).rounded_rectangle((X, cy, W - X, end), 36, fill=(255, 255, 255, 16), outline=LINE, width=2)
     im.paste(Image.alpha_composite(im.convert("RGBA"), ov).convert("RGB")); d = ImageDraw.Draw(im, "RGBA")
     yy = cy + 50
@@ -124,7 +125,8 @@ def win(cat, outfile, spec=None):
     gl = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(gl).text((X + 46, yy), spec["result_big"], font=fb, fill=(255, 208, 0, 140))
     im.paste(Image.alpha_composite(im.convert("RGBA"), gl.filter(ImageFilter.GaussianBlur(24))).convert("RGB")); d = ImageDraw.Draw(im, "RGBA")
     d.text((X + 46, yy), spec["result_big"], font=fb, fill=YEL); yy += int(fb.size * 1.15)
-    d.text((X + 50, yy), spec["result_small"], font=F("SemiBold", 38), fill=WHITE)
+    for l in wrap(d, spec["result_small"], F("SemiBold", 38), W - 2 * X - 100):
+        d.text((X + 50, yy), l, font=F("SemiBold", 38), fill=WHITE); yy += 50
     # CTA
     by = max(end + 40, 1380); t = "Free 15-min video call → link in bio"; f = F("ExtraBold", 36); tw = d.textlength(t, font=f)
     d.rounded_rectangle((W / 2 - tw / 2 - 40, by, W / 2 + tw / 2 + 40, by + 90), 45, fill=YEL)
