@@ -430,7 +430,7 @@ Kashish schickt Screenshots von Reels, die ihm gefallen – entweder direkt im C
   Alle Zahlen per Python rechnen bzw. mit Quelle + Stand im schwarzen Kasten. Noch nicht umgesetzt.
 
 ## CLIENT-WIN-STORIES + HIGHLIGHTS (Kashish 03.12.)
-- Highlights: How we work · Home Loans · Investment · Health · Pension · Q&A (Cover: tools/story_kit.py covers)
+- Highlights: Home Loans · Investment · Health · Pension · Q&A (Cover: tools/story_kit.py covers). "How we work" NUR als angepinntes Karussell, kein Highlight (03.12.)
 - Client-Win-Story jeden 2. Tag (03.12 Invest, 05.12 Home, 07.12 Health, dann 09.12 …), 18:00, Instagram STORY via Metricool, autoPublish
 - Vorlage: `python3 tools/story_kit.py win <home|invest|health|pension> out.png spec.json` (who/goal/did/result_big/result_small/fine)
 - Nur echte Fälle von Kashish, anonym (Beruf, Alter, Stadt), keine Namen/Gesichter. Zahlen nachrechnen, nichts erfinden.
