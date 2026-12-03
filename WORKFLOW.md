@@ -431,7 +431,7 @@ Kashish schickt Screenshots von Reels, die ihm gefallen – entweder direkt im C
 
 ## CLIENT-WIN-STORIES + HIGHLIGHTS (Kashish 03.12.)
 - Highlights: How we work · Home Loans · Investment · Health · Pension · Q&A (Cover: tools/story_kit.py covers)
-- Ab Woche 07.12.: jeden Tag 1 Client-Win-Story, 18:00, Instagram STORY via Metricool, autoPublish
+- Client-Win-Story jeden 2. Tag (03.12 Invest, 05.12 Home, 07.12 Health, dann 09.12 …), 18:00, Instagram STORY via Metricool, autoPublish
 - Vorlage: `python3 tools/story_kit.py win <home|invest|health|pension> out.png spec.json` (who/goal/did/result_big/result_small/fine)
 - Nur echte Fälle von Kashish, anonym (Beruf, Alter, Stadt), keine Namen/Gesichter. Zahlen nachrechnen, nichts erfinden.
 - Highlights anlegen/befüllen + Cover setzen macht Kashish in der App (API kann das nicht).
