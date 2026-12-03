@@ -1,0 +1,53 @@
+{
+ "start": 1.3,
+ "dur": 5.1,
+ "split": 1,
+ "avoid_heads": false,
+ "blocks": [
+  [
+   "Indians~in~Germany~🇮🇳: 5 money changes from 1~January~2027 – #5 is a €300~BONUS per~child",
+   56,
+   "red"
+  ],
+  [
+   "1. Blue Card: €53,100 (was €50,700)",
+   48,
+   "white"
+  ],
+  [
+   "2. IT jobs: €48,109 (was €45,934)",
+   48,
+   "white"
+  ],
+  [
+   "3. Spouse mini job: €633 (was €603)",
+   48,
+   "white"
+  ],
+  [
+   "4. Private health insurance: €84,150+",
+   48,
+   "white"
+  ],
+  [
+   "5. State adds €300 per child – NEW",
+   48,
+   "white"
+  ],
+  [
+   "🇮🇳 Save €25 a month = the full €300",
+   48,
+   "red"
+  ],
+  [
+   "Comment AVD 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free guide to the new pension account",
+   50,
+   "yellow"
+  ]
+ ]
+}
