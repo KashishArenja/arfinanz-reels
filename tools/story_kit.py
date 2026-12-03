@@ -133,7 +133,8 @@ def win(cat, outfile, spec=None):
     d.text((W / 2 - tw / 2, by + 24), t, font=f, fill=BG1)
     f = F("Medium", 22); fy = by + 112
     for fine in ([spec["fine"]] if spec.get("fine") else []) + ["Real client, shared anonymously with permission. Individual result – yours may differ."]:
-        d.text((W / 2 - d.textlength(fine, font=f) / 2, fy), fine, font=f, fill=SUB); fy += 32
+        for l in wrap(d, fine, f, W - 140):
+            d.text((W / 2 - d.textlength(l, font=f) / 2, fy), l, font=f, fill=SUB); fy += 32
     im.save(outfile)
 
 def slides(indir, outdir):
