@@ -1,0 +1,52 @@
+{
+ "start": 3.9,
+ "dur": 5.1,
+ "split": 1,
+ "blocks": [
+  [
+   "1~January~2027 in~Germany~🇩🇪: 5 salary~slip changes – #5 is a €105~SHOCK",
+   56,
+   "red"
+  ],
+  [
+   "1. Health insurance on up to €6,375",
+   48,
+   "white"
+  ],
+  [
+   "2. Pension on up to €8,850",
+   48,
+   "white"
+  ],
+  [
+   "3. Going private: from €84,150 a year",
+   48,
+   "white"
+  ],
+  [
+   "4. Company pension: €708 tax-free",
+   48,
+   "white"
+  ],
+  [
+   "5. Earn €8,850+ a month? Up to €105 less",
+   48,
+   "white"
+  ],
+  [
+   "🇮🇳 IT salary? Check your January slip",
+   48,
+   "red"
+  ],
+  [
+   "Comment PKV 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free public vs private check",
+   50,
+   "yellow"
+  ]
+ ]
+}
