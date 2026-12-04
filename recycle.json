@@ -111,6 +111,12 @@
      "uuid": "4994920771899572472",
      "type": "TRIAL_REEL 16:00",
      "note": "Variante Indien-Reise (Kurskorrektur: Gewinner-Varianten)"
+    },
+    {
+     "date": "2026-12-04",
+     "uuid": "-5593161330825802572",
+     "type": "TRIAL_REEL 16:00",
+     "note": "Gewinner-Variante Urlaub: Resturlaub verfällt 31.12. + Weihnachts-Brückentage"
     }
    ]
   },

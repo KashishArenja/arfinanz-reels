@@ -1426,7 +1426,7 @@
    "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Rente nach Indien (14.11., 84.558) – neues Bild + Hook mit 5-Jahres-Zahl",
    "keyword": "PENSION",
    "evaluate_after": "2026-12-04T16:00",
-   "status": "läuft",
+   "status": "kein_gewinner",
    "specs": "specs/2026-12-01_trial",
    "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5). Eltern-Steuer §33a bewusst nicht gewählt: normales REEL 04.12. 11:00 ist schon §33a (Familie in Indien). 70-%-Kürzung als Hook verworfen – seit 10/2013 abgeschafft.",
    "sources": [
@@ -1450,7 +1450,7 @@
      "metricool_uuid": "-937987937873605212",
      "sound": "851305135953613 Dale – Giulio Cercato",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner",
      "result": {
       "views": 2643,
       "reach": 1298,
@@ -1471,6 +1471,17 @@
       "as_of": "2026-12-03 08:10",
       "median_normal_reels": 4174,
       "note": "unter Median, 72-h-Grenze 04.12. 16:00"
+     },
+     "result_final": {
+      "views": 2986,
+      "reach": 1433,
+      "view_rate_3s": 56.7,
+      "comments": 2,
+      "saves": 3,
+      "shares": 0,
+      "as_of": "2026-12-04 08:10",
+      "median_normal_reels": 4201,
+      "note": "~64 h, 72-h-Grenze heute 16:00, 0,71× Median"
      }
     }
    ]
@@ -1517,6 +1528,15 @@
       "as_of": "2026-12-03 08:10",
       "median_normal_reels": 4174,
       "url": "https://www.instagram.com/reel/Dgc2QlhmYR5/"
+     },
+     "result_update": {
+      "views": 130604,
+      "reach": 52619,
+      "comments": 53,
+      "saves": 124,
+      "shares": 180,
+      "as_of": "2026-12-04 08:10",
+      "note": "nicht erneut gemeldet"
      }
     }
    ]
@@ -1526,7 +1546,7 @@
    "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen, Muster 37): neues Änderungs-Paket ab 1. Januar 2027 für Inder in Deutschland – Blue-Card-Grenzen, Minijob Ehepartner, PKV-Grenze, AVD-Kinderzulage €300 als #5",
    "keyword": "AVD",
    "evaluate_after": "2026-12-06T16:00",
-   "status": "läuft",
+   "status": "teilen_empfohlen (04.12.)",
    "specs": "specs/2026-12-03_trial",
    "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5). Hypothese: Das Format des Trial-Hits 02.12. (48.877) trägt mit neuem Inhalt für eine konkrete Gruppe (Indians in Germany, Blue Card) und Familien-Haken (#5 pro Kind, Kids in India = kein Bonus). Achtung: normales REEL 03.12. 11:00 (Dezember-Poster) nennt ebenfalls die Blue-Card-Grenze – Überschneidung 1 Punkt. Kindergeld €267/Grundfreibetrag bewusst weggelassen (nur geplant).",
    "sources": [
@@ -1550,6 +1570,51 @@
      "persons": 0,
      "metricool_uuid": "-7434026178601006741",
      "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
+     "audioType": "music",
+     "status": "teilen_empfohlen",
+     "teilen_empfohlen": "2026-12-04",
+     "result": {
+      "views": 21304,
+      "reach": 8836,
+      "view_rate_3s": 57.9,
+      "comments": 0,
+      "saves": 26,
+      "shares": 33,
+      "as_of": "2026-12-04 08:10",
+      "median_normal_reels": 4201,
+      "factor": 5.1
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Urlaubstage-Hit (Urlaubsplanung 2027, 289k/233k; Trial 30.11. Indien-Reise 13.875) + Frist-Liste (Muster 37/38) → Resturlaub verfällt 31.12. – 5 Regeln + Weihnachts-Brückentage",
+   "keyword": "Save/Send (allgemein, kein Stichwort)",
+   "evaluate_after": "2026-12-07T16:00",
+   "status": "läuft",
+   "specs": "specs/2026-12-04_trial",
+   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). Recycling-Liste: alle Hits ≥10k < 6 Wochen inhaltlich gepostet/gesperrt (Ehegattenschaukel ab 17.12., §33a = REEL heute 11:00, doppelte Haushaltsführung ab 08.01., AVD Rahul = AVD-Familie 18.11.). Hypothese: Lifestyle-Geld-Thema Urlaub (größter Gewinner) + Frist 31.12. + Indien-Reise-Haken trägt bei Nicht-Followern wie 30.11.",
+   "sources": [
+    "§7 Abs. 3 BUrlG (Urlaub im Kalenderjahr, Übertragung nur aus dringenden Gründen bis 31.03.), §7 Abs. 4 BUrlG (Urlaubsabgeltung)",
+    "IHK Karlsruhe 'Resturlaub zum Jahreswechsel' (15.01.2026): Verfall nur nach individuellem, rechtzeitigem Hinweis des Arbeitgebers, sonst kein Verfall; Tarif/Vertrag können abweichen",
+    "Kalender (Python): 24.12.2026 Do, 25.12. Fr, 1.1.2027 Fr, 3.1. So → 24./28./29./30./31.12. = 5 Urlaubstage → 11 freie Tage"
+   ],
+   "reels": [
+    {
+     "time": "16:00",
+     "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote 🇮🇳-Zeile, 2 gelbe Save/Send-Blöcke)",
+     "original_date": "2026-11-01 (Urlaubsplanung 2027 Repost) / Trial 2026-11-30",
+     "original_url": "None (Urlaubsplanung 2027, 288.838 / 233.424 Aufrufe) + Trial 30.11. (13.875)",
+     "original_views": 288838,
+     "hook_old": "Visiting India in 2027? 🇮🇳 HIDDEN German trick: 23 days off for 13 leave days 🇩🇪",
+     "hook": "Leave days left in Germany? 🇩🇪 DEADLINE 31 December – or they can be GONE",
+     "hook_score": "#19 Deadline → 78 STRONG (LENGTH 70, SPEC 85, STAKES 85, FRONT 90, ADDR 85); verworfen: 'Unused leave in Germany can VANISH on 31 December – unless HR forgot this' 74, 'POV: You saved leave days for India – DEADLINE 31 December' 72",
+     "spec": "t1_leave_days.json",
+     "clip": "IMG_0621.MOV start 2.0 (Alpenwiese mit Kühen, keine Person)",
+     "persons": 0,
+     "metricool_uuid": "-5593161330825802572",
+     "sound": "5490902791025441 C'est La Vie – Jennah Bell",
      "audioType": "music",
      "status": "läuft"
     }
