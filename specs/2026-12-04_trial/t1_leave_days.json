@@ -1,0 +1,15 @@
+{
+ "start": 2.0,
+ "dur": 5.1,
+ "blocks": [
+  ["Leave days left in Germany? 🇩🇪 DEADLINE 31~December – or they can be GONE", 56, "red"],
+  ["1. Normal rule: take them by 31 Dec", 48, "white"],
+  ["2. Good reason? Carry over to 31 March", 48, "white"],
+  ["3. HR never warned you? You keep them", 48, "white"],
+  ["4. You quit? Unused days = paid out", 48, "white"],
+  ["5. 24 Dec–3 Jan: 11 days off for 5", 48, "white"],
+  ["🇮🇳 Saving days for India? Ask HR in writing", 48, "red"],
+  ["Save this 📌", 64, "yellow"],
+  ["Send it to a colleague with leave left", 50, "yellow"]
+ ]
+}
