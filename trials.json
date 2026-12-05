@@ -1619,6 +1619,38 @@
      "status": "läuft"
     }
    ]
+  },
+  {
+   "date": "2026-12-05",
+   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen, Muster 37): Trial-Hits 02.12. (139.882) / 03.12. (33.665) – Geld vom Staat ab 1. Januar 2027 für eine Gruppe; hier EINE neue Änderung im Detail: Frühstart-Rente €10/Monat für Kinder (Parents in Germany)",
+   "keyword": "Save/Send (allgemein, kein Stichwort – Frühstart-Depot = Wertpapier, kein eigenes Produkt)",
+   "evaluate_after": "2026-12-08T16:00",
+   "status": "läuft",
+   "specs": "specs/2026-12-05_trial",
+   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: alle Hits ≥10k weiter < 6 Wochen inhaltlich gepostet/gesperrt (Kaufnebenkosten bis 03.01., Schulden-India 27.11., AVD Rahul ≈ AVD-Bonus-Trials 02./03.12.). Hypothese: Geld-vom-Staat-ab-Datum + breite Gruppe (Eltern) + Indien-Haken (Kind in Indien = €0) trägt wie Muster 37. Überschneidung: Frühstart war 1 Zeile im Dezember-Poster 03.12. 11:00.",
+   "sources": [
+    "brutto-zu-netto.de 28.11.2026: Bundestag 16.10., Bundesrat 20.11.2026; Start 01.01.2027; Jahrgänge 2020/2021 zuerst, 2020 rückwirkend ab 01.01.2026; €10/Monat vom 6. bis 18. Lebensjahr = max. €1.440; erster Wohnsitz in Deutschland; Standarddepot ≤1 % Kosten; kein Antrag, Anbieter beantragt, Steuer-ID nötig; ohne Vertrag legt der Bund das Geld an (Bundesbank); Auszahlung frühestens ab 65; Eltern dürfen zuzahlen",
+    "Verbraucherzentrale NRW PM 23.11.2026 (Frühstartrente beschlossen, Jahrgänge 2020/2021)"
+   ],
+   "reels": [
+    {
+     "time": "16:00",
+     "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote 🇮🇳-Zeile, 2 gelbe Save/Send-Blöcke)",
+     "original_date": "2026-12-02 / 2026-12-03 (Trials Geld-Änderungen 2027)",
+     "original_url": "None (Trial 02.12. 16:12, 139.882 Aufrufe; Trial 03.12. 16:10, 33.665)",
+     "original_views": 139882,
+     "hook_old": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
+     "hook": "Parents in Germany 🇩🇪: from 1 January the state pays your child €10 a month – FREE MONEY",
+     "hook_score": "#Callout + Geschenk → 81 STRONG (LENGTH 75, SPEC 85, STAKES 85, FRONT 85, ADDR 95); verworfen: 'Kids born 2020 or later in Germany? From January the state pays them €10 a month – FREE MONEY' 78, 'Nobody tells Indian parents in Germany: your child gets €1,440 FREE from the state' 75",
+     "spec": "t1_kids_10_euro.json",
+     "clip": "IMG_0570.MOV start 0.6 (Wohnblock/Garten von oben, keine Person)",
+     "persons": 0,
+     "metricool_uuid": "7561718729078228445",
+     "sound": "344621657711735 Dirty – Tony Dark Eyes",
+     "audioType": "music",
+     "status": "läuft"
+    }
+   ]
   }
  ]
 }

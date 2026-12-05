@@ -1,0 +1,17 @@
+{
+ "start": 0.6,
+ "dur": 5.1,
+ "split": 1,
+ "avoid_heads": false,
+ "blocks": [
+  ["Parents~in~Germany~🇩🇪: from 1~January the state pays your child €10~a~month – FREE~MONEY", 56, "red"],
+  ["1. Born 2020/2021? Starts in 2027", 48, "white"],
+  ["2. €10 every month, age 6 to 18", 48, "white"],
+  ["3. Up to €1,440 – you pay nothing", 48, "white"],
+  ["4. Open a depot in your kid's name", 48, "white"],
+  ["5. No depot yet? Money is NOT lost", 48, "white"],
+  ["🇮🇳 Kid lives in India? Then it's €0", 48, "red"],
+  ["Save this 📌", 64, "yellow"],
+  ["Send it to a parent in Germany", 50, "yellow"]
+ ]
+}
