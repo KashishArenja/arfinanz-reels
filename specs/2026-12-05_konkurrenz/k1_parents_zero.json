@@ -1,0 +1,27 @@
+{
+ "start": 2.5,
+ "dur": 5.1,
+ "avoid_heads": false,
+ "table_hook": true,
+ "table": {
+  "title": "Find what you send home 👇",
+  "headers": ["You send home", "Gone in 15 years"],
+  "rows": [
+   ["€200 a month", "€36,000"],
+   ["€300 a month", "€54,000"],
+   ["€400 a month", "€72,000"],
+   ["€500 a month", "€90,000"],
+   ["€750 a month", "€135,000"],
+   ["€1,000 a month", "€180,000"]
+  ],
+  "highlight": 3,
+  "row_h": 60,
+  "note": "Example: amount a month × 12 × 15 years."
+ },
+ "blocks": [
+  ["Parents in India live on your money? 🇮🇳 BRUTAL truth: if something happens to you, Germany pays them €0 🇩🇪", 56, "red"],
+  ["🇩🇪 Pension covers wife + kids – not parents", 46, "red"],
+  ["Comment PROTECT 👇", 64, "yellow"],
+  ["Free term life guide for expats", 50, "yellow"]
+ ]
+}
