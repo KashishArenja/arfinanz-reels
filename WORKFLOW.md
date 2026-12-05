@@ -441,3 +441,12 @@ Kashish schickt Screenshots von Reels, die ihm gefallen – entweder direkt im C
 - Vorlage: `python3 tools/story_kit.py win <home|invest|health|pension> out.png spec.json` (who/goal/did/result_big/result_small/fine)
 - Nur echte Fälle von Kashish, anonym (Beruf, Alter, Stadt), keine Namen/Gesichter. Zahlen nachrechnen, nichts erfinden.
 - Highlights anlegen/befüllen + Cover setzen macht Kashish in der App (API kann das nicht).
+
+## THEMEN-REGELN AB 05.12. (Kashish: „diese Woche war scheiße“) – GILT FÜR WOCHENPLAN, TRIALS, NEWS
+- NUR Themen, die wir verkaufen dürfen/können: Baufi & Immobilie (§34i), Versicherungen (PKV, BU, Risikoleben, Haftpflicht, Hausrat, Kfz, Rechtsschutz …, §34d), Rente/Vorsorge (Basisrente, bAV, AVD, ETF-Rente).
+- KEINE reinen Steuer-Themen mehr (Kindergeld, Unterhalt, Steuererklärung, Pendlerpauschale, Vorabpauschale …) → bringen nur Steuerfragen, die wir nicht beantworten. Steuer nur als Vorteil EINES Produkts (z. B. Basisrente).
+- Jeder Reel muss beides: Views (Hook) UND Verkauf (Produkt + passender CTA → Termin/Guide).
+- Säulen-Mix pro Woche (14 Reels): 3–4 Baufi/Immobilie · 3–4 Versicherung · 2–3 Rente/Vorsorge · 1–2 News aus unseren Bereichen · max. 2 mit Indien-Familien-Winkel.
+- Kein Thema/Winkel 2× in derselben Woche; viraler Winkel frühestens nach 3 Wochen wieder (Fehler Nov/Dez: 12× Indien-Familie, 5× Basisrente, 4× „1. Januar“ in 2 Wochen).
+- Nie 2 Reels derselben Säule am selben Tag. Power-Wort max. 2× pro Woche (HIDDEN war überall).
+- CTA: Baufi/Immobilie → HOME/STRATEGY · Rente → PENSION · Leben → PROTECT · PKV → PKV · andere Versicherungen → CALL.
