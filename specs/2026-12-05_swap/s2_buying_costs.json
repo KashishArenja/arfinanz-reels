@@ -1,0 +1,28 @@
+{
+ "start": 0.5,
+ "dur": 5.1,
+ "list": {
+  "title": "Buying a home in Germany? 🇩🇪 The price is NOT the price: about €46,000 extra on a €400,000 flat",
+  "items": [
+   "🏛️ Property tax: 3.5% (Bavaria) to 6.5% (NRW)",
+   "🏙️ Hamburg 5.5% · Berlin 6.0%",
+   "📝 Notary + land register: about 2%",
+   "🤝 Agent (your share): up to 3.57%",
+   "🏦 Banks want this from YOUR savings"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}

@@ -1,0 +1,28 @@
+{
+ "start": 1.8,
+ "dur": 5.1,
+ "list": {
+  "title": "Buying a home in Germany? 🇩🇪 Your SCHUFA score decides your loan – check it FREE before the bank does",
+  "items": [
+   "📱 Free: the SCHUFA app shows your score",
+   "🔢 New score since March 2026: 12 criteria",
+   "⭐ 776+ points = 'excellent'",
+   "🏦 Keep your oldest account – loyalty earns points",
+   "❗ Wrong entry? Fix it BEFORE you apply"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}

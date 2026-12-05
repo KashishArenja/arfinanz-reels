@@ -1,0 +1,28 @@
+{
+ "start": 1.3,
+ "dur": 5.1,
+ "list": {
+  "title": "Expats renting in Germany 🇩🇪: laptop STOLEN from your flat? Your landlord pays nothing",
+  "items": [
+   "🔓 Burglary, fire, water damage: your things replaced",
+   "💻 Laptop, phone, clothes, furniture – at home",
+   "🚲 Bike stolen on the street? Only with bike-theft add-on",
+   "📐 Insure enough: usually €650 per m²",
+   "✅ Top cover from €61 a year"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free insurance check for expats",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}

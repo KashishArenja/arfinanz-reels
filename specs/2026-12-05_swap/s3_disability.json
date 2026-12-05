@@ -1,0 +1,28 @@
+{
+ "start": 0.9,
+ "dur": 5.1,
+ "list": {
+  "title": "New in Germany? 🇩🇪 Can't work after an illness? The state can pay you €0 for your first 5 YEARS",
+  "items": [
+   "📅 State disability pension: 5 years in the German system first",
+   "📄 Plus 3 years of contributions in the last 5",
+   "💻 New Blue Card? You're not covered yet",
+   "🛡️ Private disability insurance (BU) covers you from day 1",
+   "⏳ Young + healthy = cheaper – lock it in early"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free disability insurance check",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}

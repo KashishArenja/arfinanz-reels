@@ -1,0 +1,28 @@
+{
+ "start": 0.8,
+ "dur": 5.1,
+ "list": {
+  "title": "Renting in Germany? 🇩🇪 ONE kitchen mistake can cost you MILLIONS – from your own pocket",
+  "items": [
+   "🔥 Pan fire in your rented flat: you pay the landlord",
+   "🚲 You hit someone with your bike: you pay the hospital",
+   "🌱 Flower pot falls off your balcony: you pay",
+   "⚖️ No limit: you pay with ALL your money",
+   "✅ Very good cover from €48 a year"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free insurance check for expats",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}

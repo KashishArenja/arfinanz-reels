@@ -1,0 +1,28 @@
+{
+ "start": 4.0,
+ "dur": 5.1,
+ "list": {
+  "title": "First home in Germany? 🇩🇪 20 years fixed costs ONLY €97 more a month than 10 years",
+  "items": [
+   "📊 10 years fixed: 4.17%",
+   "📊 15 years fixed: 4.39%",
+   "📊 20 years fixed: 4.46%",
+   "💶 €400,000 loan + 2% repayment: €2,057 vs €2,153",
+   "🔒 After 10 years you can still repay early – no fee"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}
