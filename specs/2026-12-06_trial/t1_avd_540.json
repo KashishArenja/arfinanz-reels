@@ -1,0 +1,17 @@
+{
+ "start": 2.3,
+ "dur": 5.1,
+ "split": 1,
+ "avoid_heads": false,
+ "blocks": [
+  ["Employees~in~Germany~🇩🇪: the state will GIFT you up~to~€540 a~year for your pension", 56, "red"],
+  ["1. You save €25 a month: +€150 a year", 48, "white"],
+  ["2. You save €50 a month: +€240 a year", 48, "white"],
+  ["3. You save €100 a month: +€390 a year", 48, "white"],
+  ["4. You save €150 a month: +€540 a year", 48, "white"],
+  ["5. Every child: up to +€300 more", 48, "white"],
+  ["🇮🇳 Going back to India? Read first", 48, "red"],
+  ["Comment AVD 👇", 64, "yellow"],
+  ["Free guide to the new pension account", 50, "yellow"]
+ ]
+}
