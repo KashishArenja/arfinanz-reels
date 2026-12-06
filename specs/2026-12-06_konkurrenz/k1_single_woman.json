@@ -1,0 +1,27 @@
+{
+ "start": 1.8,
+ "dur": 5.1,
+ "avoid_heads": false,
+ "table_hook": true,
+ "table": {
+  "title": "Find your in-hand salary 👇",
+  "headers": ["In-hand a month", "Home loan up to"],
+  "rows": [
+   ["€2,200", "€157,000"],
+   ["€2,500", "€179,000"],
+   ["€2,800", "€200,000"],
+   ["€3,200", "€229,000"],
+   ["€3,600", "€257,000"],
+   ["€4,000", "€286,000"]
+  ],
+  "highlight": 1,
+  "row_h": 60,
+  "note": "Example: EMI = 35% of in-hand, 3.88% fixed + 2% paid off a year."
+ },
+ "blocks": [
+  ["Single Indian woman in Germany? 🇩🇪 Your salary ALONE can be enough for a €179,000 home loan", 58, "red"],
+  ["🇩🇪 Blue Card is fine – the bank checks YOUR salary", 46, "red"],
+  ["Comment HOME 👇", 64, "yellow"],
+  ["Free home-buying guide", 50, "yellow"]
+ ]
+}
