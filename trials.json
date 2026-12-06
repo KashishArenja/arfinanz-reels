@@ -1616,7 +1616,18 @@
      "metricool_uuid": "-5593161330825802572",
      "sound": "5490902791025441 C'est La Vie – Jennah Bell",
      "audioType": "music",
-     "status": "läuft"
+     "status": "läuft",
+     "result": {
+      "views": 3747,
+      "reach": 1857,
+      "view_rate_3s": 52.5,
+      "comments": 0,
+      "saves": 5,
+      "shares": 1,
+      "as_of": "2026-12-06 08:10",
+      "median_normal_reels": 4298,
+      "factor": 0.87
+     }
     }
    ]
   },
@@ -1625,7 +1636,7 @@
    "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen, Muster 37): Trial-Hits 02.12. (139.882) / 03.12. (33.665) – Geld vom Staat ab 1. Januar 2027 für eine Gruppe; hier EINE neue Änderung im Detail: Frühstart-Rente €10/Monat für Kinder (Parents in Germany)",
    "keyword": "Save/Send (allgemein, kein Stichwort – Frühstart-Depot = Wertpapier, kein eigenes Produkt)",
    "evaluate_after": "2026-12-08T16:00",
-   "status": "läuft",
+   "status": "teilen_empfohlen (06.12.)",
    "specs": "specs/2026-12-05_trial",
    "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: alle Hits ≥10k weiter < 6 Wochen inhaltlich gepostet/gesperrt (Kaufnebenkosten bis 03.01., Schulden-India 27.11., AVD Rahul ≈ AVD-Bonus-Trials 02./03.12.). Hypothese: Geld-vom-Staat-ab-Datum + breite Gruppe (Eltern) + Indien-Haken (Kind in Indien = €0) trägt wie Muster 37. Überschneidung: Frühstart war 1 Zeile im Dezember-Poster 03.12. 11:00.",
    "sources": [
@@ -1647,6 +1658,50 @@
      "persons": 0,
      "metricool_uuid": "7561718729078228445",
      "sound": "344621657711735 Dirty – Tony Dark Eyes",
+     "audioType": "music",
+     "status": "teilen_empfohlen",
+     "teilen_empfohlen": "2026-12-06",
+     "result": {
+      "views": 7790,
+      "reach": 3455,
+      "view_rate_3s": 54.5,
+      "comments": 0,
+      "saves": 19,
+      "shares": 20,
+      "as_of": "2026-12-06 08:10",
+      "median_normal_reels": 4298,
+      "factor": 1.8
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): #5 des Trial-Hits 02.12. (145.902, AVD €540) als EIN Punkt im Detail – Format des Trial-Hits 05.12. Frühstart (Gruppe + Geld vom Staat + 5 Punkte) – Altersvorsorgedepot-Zulage für Angestellte, 'Find your amount'",
+   "keyword": "AVD",
+   "evaluate_after": "2026-12-09T16:00",
+   "status": "läuft",
+   "specs": "specs/2026-12-06_trial",
+   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: kein Hit ≥10k frei (Punkte-Check ab 15.12., Ehegattenschaukel ab 17.12., Kaufnebenkosten bis 03.01. – heute 13:30 als REEL). Säule Rente/Vorsorge gewählt, weil heute schon Versicherung (11:00 Haftpflicht) und Baufi (13:30 Kaufnebenkosten) laufen (Themen-Regel 05.12.: nie 2× dieselbe Säule am Tag). Kein '1. Januar'-Hook (Winkel 02./03./05.12. schon genutzt), Powerwort GIFT statt BONUS/FREE MONEY. Hypothese: Geld-vom-Staat für eine breite Gruppe (Angestellte) + Zeile zum Selbstfinden (eigene Sparrate) trägt auch mit Produkt-CTA AVD.",
+   "sources": [
+    "Grundzulage 50 ct/€ bis €360 + 25 ct/€ bis €1.800 = max. €540, Kinderzulage bis €300 (allianz.de Förderung Altersvorsorgedepot, Stand 28.07.2026; stuttgarter-zeitung.de; gegen-hartz.de) – Beträge per Python: €300→150, €600→240, €1.200→390, €1.800→540",
+    "Rückforderung Zulagen bei Wegzug außerhalb EU/EWR möglich (aktienrenterechner.de Ratgeber Auswanderung, bundesfinanzministerium.de FAQ Reform private Altersvorsorge) → in Caption vorsichtig 'can mean'"
+   ],
+   "reels": [
+    {
+     "time": "16:00",
+     "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße 'Find your amount'-Zeilen, rote 🇮🇳-Zeile, 2 gelbe Stichwort-Blöcke AVD)",
+     "original_date": "2026-12-02 / 2026-12-05 (Trials)",
+     "original_url": "None (Trial 02.12. 16:12, 145.902; Trial 05.12. 16:03, 7.790)",
+     "original_views": 145902,
+     "hook_old": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
+     "hook": "Employees in Germany 🇩🇪: the state will GIFT you up to €540 a year for your pension",
+     "hook_score": "#14 Callout + Geschenk → 81 STRONG (LENGTH 75, SPEC 85, STAKES 80, FRONT 90, ADDR 95); verworfen: 'Nobody tells Indians in Germany: the state adds up to €540 a year to your savings' (#3) 75, 'New in Germany from 2027: up to €540 a year FREE for your pension' (#19) 74 – Datum-Winkel diese Woche schon 3×",
+     "spec": "t1_avd_540.json",
+     "clip": "IMG_1989.MOV start 2.3 (Flachdach/Bäume/Himmel, keine Person)",
+     "persons": 0,
+     "metricool_uuid": "6842564055918330433",
+     "sound": "851305135953613 Dale – Giulio Cercato",
      "audioType": "music",
      "status": "läuft"
     }
