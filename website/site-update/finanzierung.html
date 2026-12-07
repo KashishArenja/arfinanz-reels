@@ -240,6 +240,9 @@
   .noterow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
   .noterow .btn{text-decoration:none;text-align:center}
   @media (max-width:560px){ .noterow{flex-direction:column;align-items:stretch} .noterow .btn{width:100%} }
+  .opts.states{max-width:640px}
+  .opts.states .opt{padding-top:12px;padding-bottom:12px}
+  @media (max-width:560px){ .opts.two.states{grid-template-columns:1fr 1fr;gap:8px} .opts.states .opt{padding:11px 12px;font-size:15px} }
 </style>
 </head>
 <body>
@@ -421,12 +424,25 @@ const STEPS = {
   p_use:{ type:"choice", key:"use", ch:0, q:"Will you live in it or rent it out?",
     options:[{label:"I'll live in it", value:"own"},{label:"I'll rent it out", sub:"As an investment", value:"rent"}],
     two:true, next:"p_location" },
-  p_location:{ type:"choice", key:"state", ch:1, q:"Where is the property?",
+  p_location:{ type:"choice", key:"state", ch:1, q:a=>a.track==="afford"?"Where do you want to buy?":"Where is the property?", two:true, cls:"states",
     lead:"Property transfer tax is set by each federal state, so this changes your purchase costs.",
-    options:[{label:"Hamburg", value:"Hamburg"},{label:"Schleswig-Holstein", value:"Schleswig-Holstein"},
-             {label:"Lower Saxony", sub:"Niedersachsen", value:"Lower Saxony"},{label:"Berlin", value:"Berlin"},
-             {label:"Somewhere else in Germany", value:"__other"}],
-    next:a=>a.state==="__other"?"p_stateOther":(a.track==="afford"?"p_residence":"p_type") },
+    options:[{label:"Hamburg", value:"Hamburg"},
+             {label:"Schleswig-Holstein", value:"Schleswig-Holstein"},
+             {label:"Lower Saxony", sub:"Niedersachsen", value:"Lower Saxony"},
+             {label:"Berlin", value:"Berlin"},
+             {label:"Baden-Württemberg", value:"Baden-Württemberg"},
+             {label:"Bavaria", sub:"Bayern", value:"Bavaria"},
+             {label:"Brandenburg", value:"Brandenburg"},
+             {label:"Bremen", value:"Bremen"},
+             {label:"Hesse", sub:"Hessen", value:"Hesse"},
+             {label:"Mecklenburg-Vorpommern", value:"Mecklenburg-Vorpommern"},
+             {label:"North Rhine-Westphalia", sub:"Nordrhein-Westfalen", value:"North Rhine-Westphalia"},
+             {label:"Rhineland-Palatinate", sub:"Rheinland-Pfalz", value:"Rhineland-Palatinate"},
+             {label:"Saarland", value:"Saarland"},
+             {label:"Saxony", sub:"Sachsen", value:"Saxony"},
+             {label:"Saxony-Anhalt", sub:"Sachsen-Anhalt", value:"Saxony-Anhalt"},
+             {label:"Thuringia", sub:"Thüringen", value:"Thuringia"}],
+    next:a=>a.track==="afford"?"p_residence":"p_type" },
   p_stateOther:{ type:"select", key:"state", ch:1, q:"Which federal state?",
     options:()=>Object.keys(CONFIG.transferTax).sort(), next:a=>a.track==="afford"?"p_residence":"p_type" },
   p_type:{ type:"choice", key:"propertyType", ch:1, q:"What kind of property is it?", two:true,
@@ -604,7 +620,7 @@ function render(){
   }
   h+=`<h1>${R(s.q)}</h1>${s.lead?`<p class="lead">${R(s.lead)}</p>`:`<div style="height:18px"></div>`}`;
   if(s.type==="choice"){
-    h+=`<div class="opts ${s.two?"two":""} ${s.big?"big":""}" role="radiogroup">`+s.options.map((o,i)=>
+    h+=`<div class="opts ${s.two?"two":""} ${s.big?"big":""} ${s.cls||""}" role="radiogroup">`+s.options.map((o,i)=>
       `<button type="button" role="radio" aria-checked="${A[s.key]===o.value}" class="opt ${A[s.key]===o.value&&cur!=="start"?"sel":""}" data-i="${i}">
         <i class="rad"></i>${o.ico?`<i class="ico">${ICONS[o.ico]}</i>`:""}<span><b>${o.label}</b>${o.sub?`<small>${o.sub}</small>`:""}</span></button>`).join("")+`</div>`;
     if(s.trust) h+=`<div class="trust"><span><span class="st">★★★★★</span><b>5-star</b> reviews on Google</span><span><b>400+</b> clients helped</span><span>Licensed under <b>§34i</b></span></div>`;
