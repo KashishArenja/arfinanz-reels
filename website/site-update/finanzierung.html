@@ -261,7 +261,7 @@
     </dl>
 
     <div class="aside-foot">
-      <p><a href="https://share.google/mY4TL6cUl56DhwtXn" target="_blank" rel="noopener"><span class="stars">★★★★★</span>Reviews on Google</a></p>
+      <p><a href="https://share.google/mY4TL6cUl56DhwtXn" target="_blank" rel="noopener"><span class="stars">★★★★★</span>4.9 from 35 reviews on Google</a></p>
       <p>Prefer to talk? <a href="tel:+4917634498879">0176 34498879</a></p>
       <p>Arenja &amp; Raj Finanz GmbH, licensed mortgage broker under §34i GewO</p>
     </div>
@@ -623,7 +623,7 @@ function render(){
     h+=`<div class="opts ${s.two?"two":""} ${s.big?"big":""} ${s.cls||""}" role="radiogroup">`+s.options.map((o,i)=>
       `<button type="button" role="radio" aria-checked="${A[s.key]===o.value}" class="opt ${A[s.key]===o.value&&cur!=="start"?"sel":""}" data-i="${i}">
         <i class="rad"></i>${o.ico?`<i class="ico">${ICONS[o.ico]}</i>`:""}<span><b>${o.label}</b>${o.sub?`<small>${o.sub}</small>`:""}</span></button>`).join("")+`</div>`;
-    if(s.trust) h+=`<div class="trust"><span><span class="st">★★★★★</span><b>5-star</b> reviews on Google</span><span><b>400+</b> clients helped</span><span>Licensed under <b>§34i</b></span></div>`;
+    if(s.trust) h+=`<div class="trust"><span><span class="st">★★★★★</span><b>4.9</b> from 35 Google reviews</span><span><b>400+</b> clients helped</span><span>Licensed under <b>§34i</b></span></div>`;
   }
   if(s.type==="number"){
     const v=A[s.key]!=null?Number(A[s.key]).toLocaleString("en-GB"):"";

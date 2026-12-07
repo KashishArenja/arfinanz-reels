@@ -349,6 +349,25 @@
   .wa-float:hover{background:#178A45}
   @media (max-width:680px){ .wa-float{right:14px;bottom:14px;padding:12px} .wa-float span{display:none} }
   @media print{ .wa-float{display:none} }
+  .proofs .pr-g{text-decoration:none;color:inherit}
+  .proofs .pr-g b{display:flex;align-items:center;gap:8px}
+  .proofs .pr-g .g{font-size:15px;letter-spacing:1px;line-height:1}
+  .proofs .pr-g>span{font-size:14px;color:var(--slate)}
+  .proofs .pr-g b{font-family:var(--sans);font-size:30px;color:#0A1E36;font-weight:600;letter-spacing:-.03em;line-height:1.1}
+  @media (max-width:680px){ .proofs .pr-g b{font-size:19px;gap:4px} .proofs .pr-g .g{font-size:0;letter-spacing:0} .proofs .pr-g .g::before{content:"★";font-size:16px} .proofs .pr-g>span{font-size:11.5px;line-height:1.3;display:block} }
+  .reviews{padding:56px 0 8px}
+  .rv-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:22px}
+  .rv-head h2{font-size:34px}
+  .rv-head p{margin:8px 0 0;color:var(--slate);font-size:16px}
+  .rv-head p b{color:var(--ink);font-size:18px}
+  .rv-st{color:var(--gold);letter-spacing:1px}
+  .rv-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .rv{margin:0;border:1.5px solid #E2E9F1;border-radius:18px;padding:20px;background:#fff;display:flex;flex-direction:column;gap:10px}
+  .rv blockquote{margin:0;font-size:15px;line-height:1.55;color:var(--ink)}
+  .rv figcaption{margin-top:auto;font-weight:700;color:var(--navy);font-size:14.5px}
+  .rv figcaption span{font-weight:400;color:var(--slate)}
+  @media (max-width:1020px){ .rv-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:680px){ .reviews{padding:40px 0 0} .rv-head h2{font-size:26px} .rv-grid{grid-template-columns:1fr;gap:10px} .rv{padding:16px} }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["FinancialService", "InsuranceAgency"], "name": "Arenja & Raj Finanz GmbH", "alternateName": "AR Finanz", "url": "https://arfinanz.de/", "logo": "https://arfinanz.de/assets/logo-navy.png", "description": "Independent brokers for mortgages, insurance and retirement planning for expats in Germany, advice in English, Hindi and German.", "telephone": "+49 176 34498879", "email": "info@arfinanz.de", "priceRange": "Free initial advice", "address": {"@type": "PostalAddress", "streetAddress": "Haselnussweg 2", "postalCode": "21039", "addressLocality": "Escheburg", "addressCountry": "DE"}, "areaServed": "DE", "availableLanguage": ["English", "Hindi", "German"], "founder": [{"@type": "Person", "name": "Kashish Arenja"}, {"@type": "Person", "name": "Mayur Raj"}], "knowsAbout": ["Mortgages", "Private health insurance", "Basisrente", "Altersvorsorgedepot", "Property investment"], "sameAs": ["https://www.instagram.com/arfinanz/"]}</script>
 </head>
@@ -409,7 +428,7 @@
         <a class="btn ghost" href="#checks">Try a free calculator</a>
       </div>
       <div class="proofs">
-        <div><span class="g">★★★★★</span><span>Reviews on Google</span></div>
+        <a class="pr-g" href="https://share.google/mY4TL6cUl56DhwtXn" target="_blank" rel="noopener"><b>4.9 <span class="g">★★★★★</span></b><span>35 reviews on Google</span></a>
         <div><b>400+</b><span>clients helped into a home</span></div>
         <div><b>8+ years</b><span>in German finance</span></div>
         <div><b>3</b><span>languages we advise in</span></div>
@@ -452,6 +471,13 @@
 </section>
 
 <!-- ================= ADVICE ================= -->
+<section class="reviews" aria-label="Google reviews">
+  <div class="wrap">
+    <div class="rv-head"><div><h2>What our clients say</h2><p><b>4.9</b> <span class="rv-st">★★★★★</span> from 35 reviews on Google</p></div><a class="btn ghost" href="https://share.google/mY4TL6cUl56DhwtXn" target="_blank" rel="noopener">Read all reviews</a></div>
+    <div class="rv-grid"><figure class="rv"><div class="rv-st" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I was very satisfied with their service. They were always available and easily reachable. Also worth mentioning, they advised me in English.”</blockquote><figcaption>Bright O. <span>on Google</span></figcaption></figure><figure class="rv"><div class="rv-st" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I worked with Mayur Raj from AR finanz and i must say it was a wonderful and a comfortable experience.”</blockquote><figcaption>Eshani S. <span>on Google</span></figcaption></figure><figure class="rv"><div class="rv-st" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Professional Services Provider. They give you detailed information about financing and related services.”</blockquote><figcaption>Shreyas S. <span>on Google</span></figcaption></figure><figure class="rv"><div class="rv-st" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Highly recommended.. i liked their service from the starting till end … it was a very smooth process i have never imagined.”</blockquote><figcaption>Akash D. <span>on Google</span></figcaption></figure></div>
+  </div>
+</section>
+
 <section class="advice">
   <div class="wrap">
     <div class="sec-head">
