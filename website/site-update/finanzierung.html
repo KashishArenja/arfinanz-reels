@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mortgage &amp; loan check for expats | AR Finanz</title>
+<meta name="description" content="See what Sparkasse, Volksbank and Sparda-Bank could charge you. Answer a few questions about your plans and get your financing estimate in about two minutes. Free, in English, Hindi or German.">
+<link rel="icon" href="/apple-touch-icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{
+    font-family:"Geist";
+    src:url("fonts/geist.woff2") format("woff2");
+    font-weight:100 900; font-style:normal; font-display:swap;
+  }
+  :root{
+    --navy:#003366;      /* brand */
+    --deep:#0A1E36;      /* panels */
+    --ink:#0F1E30;       /* text */
+    --slate:#5A6B80;     /* secondary text */
+    --line:#DCE3EC;
+    --mist:#EEF2F7;
+    --gold:#003366;      /* primary action = brand navy */
+    --tint:#F4F7FB;
+    --gold-ink:#7A4E00;
+    --green:#1F7A52;
+    --red:#B4321F;
+    --serif:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    --font:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{font-family:var(--font);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.5}
+  button,input,select{font:inherit;color:inherit}
+  button{cursor:pointer}
+  a{color:var(--navy)}
+  :focus-visible{outline:3px solid #F4A300;outline-offset:2px;border-radius:6px}
+
+  /* ---------- Frame ---------- */
+  .app{display:grid;grid-template-columns:minmax(300px,380px) 1fr;min-height:100vh}
+  aside{background:var(--tint);border-right:1px solid #E2E9F1;color:#4A5A6E;padding:34px 36px 30px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--navy)}
+  .brand img{display:block;height:58px;width:auto}
+  .brand .tag{font-size:13px;color:var(--slate);line-height:1.35;border-left:1px solid #D2DCE8;padding-left:14px}
+  .mark{width:40px;height:40px;border-radius:10px;background:var(--navy);border:1.5px solid rgba(244,163,0,.65);display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:-.3px;color:#fff}
+  .brand b{font-size:17px;font-weight:700;letter-spacing:-.2px}
+  .brand small{display:block;font-size:12.5px;color:#8FA3BA;font-weight:400}
+
+  .advisor{margin-top:44px;display:flex;gap:14px;align-items:center}
+  .photo{width:64px;height:64px;border-radius:50%;object-fit:cover;background:var(--navy);display:grid;place-items:center;font-weight:700;font-size:22px;color:#fff;flex:none;border:2px solid #fff;box-shadow:0 0 0 1px #D2DCE8}
+  .advisor p{margin:0;font-size:15px;line-height:1.4}
+  .advisor p strong{color:var(--ink);font-weight:600;display:block;font-size:16px}
+
+  .route{list-style:none;margin:46px 0 0;padding:0;position:relative}
+  .route::before{content:"";position:absolute;left:13px;top:14px;bottom:14px;width:2px;background:#DCE3EC}
+  .route li{display:flex;gap:16px;align-items:center;padding:11px 0;position:relative;color:#8A99AB;font-size:15.5px;transition:color .2s}
+  .route .dot{width:28px;height:28px;border-radius:50%;background:var(--tint);border:2px solid #C9D5E3;display:grid;place-items:center;font-size:12.5px;font-weight:700;flex:none;z-index:1}
+  .route li.now{color:var(--ink);font-weight:600}
+  .route li.now .dot{border-color:var(--navy);color:var(--navy);background:#fff}
+  .route li.done{color:#4A5A6E}
+  .route li.done .dot{background:var(--navy);border-color:var(--navy);color:#fff}
+
+  .proof{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:auto 0 26px;padding-top:28px}
+  .proof div{border-top:1px solid #DCE3EC;padding-top:12px}
+  .proof dt{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:-.03em;color:var(--ink);margin:0}
+  .proof dd{margin:2px 0 0;font-size:13px;color:var(--slate)}
+  .aside-foot{font-size:13.5px;line-height:1.55;color:var(--slate)}
+  .aside-foot a{color:var(--navy);text-decoration:none;font-weight:600}
+  .stars{color:#F4A300;letter-spacing:2px;margin-right:6px}
+  .aside-foot p{margin:0 0 10px}
+
+  /* Mobile top bar */
+  .mbar{display:none}
+
+  /* ---------- Main ---------- */
+  main{padding:72px clamp(24px,6vw,88px) 60px;display:flex;flex-direction:column;position:relative}
+  .dprog{position:absolute;left:0;right:0;top:0;height:4px;background:var(--mist)}
+  .dprog i{display:block;height:100%;width:4%;background:var(--gold);transition:width .35s ease}
+  .stagewrap{width:100%;max-width:600px}
+  .back{background:none;border:0;padding:6px 0;color:var(--slate);font-size:15px;margin-bottom:26px;display:inline-flex;gap:8px;align-items:center}
+  .back svg{width:16px;height:16px}
+  .back:hover{color:var(--navy)}
+  .back[hidden]{display:none}
+  .count{font-size:14px;color:var(--slate);margin:0 0 10px}
+  h1{font-family:var(--serif);font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.035em;font-weight:600;color:var(--navy);margin:0 0 12px;max-width:20ch}
+  .lead{color:var(--slate);margin:0 0 30px;max-width:52ch;font-size:16.5px}
+  .step{animation:in .22s ease-out}
+  @keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  /* Options as rows */
+  .opts{display:grid;gap:10px;max-width:520px}
+  .opts.two{grid-template-columns:1fr 1fr;max-width:600px}
+  .opt{display:flex;align-items:center;gap:16px;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:17px 18px;min-height:62px;transition:border-color .12s,background .12s}
+  .opt:hover{border-color:var(--navy)}
+  .opt .rad{width:20px;height:20px;border-radius:50%;border:2px solid #B5C1D0;flex:none;position:relative;transition:border-color .12s}
+  .opt.sel{border-color:var(--navy);background:#F2F6FB}
+  .opt.sel .rad{border-color:var(--navy)}
+  .opt.sel .rad::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--navy)}
+  .opt span{display:flex;flex-direction:column;line-height:1.3}
+  .opt .ico{width:44px;height:44px;border-radius:12px;background:var(--mist);display:grid;place-items:center;flex:none;color:var(--navy);transition:background .12s}
+  .opt .ico svg{width:24px;height:24px}
+  .opt:hover .ico,.opt.sel .ico{background:#E2EAF4}
+  .opts.big .opt{padding:18px 20px;min-height:80px}
+  .opts.big .rad{display:none}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--mist);font-size:14px;color:var(--slate);max-width:520px}
+  .trust b{color:var(--ink);font-weight:600}
+  .trust .st{color:var(--gold);letter-spacing:1.5px;margin-right:4px}
+  .opt b{font-weight:600;font-size:16.5px}
+  .opt small{color:var(--slate);font-size:14px;margin-top:3px}
+
+  /* Number input */
+  .numrow{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;max-width:560px}
+  .num{flex:1;min-width:240px;position:relative;border-bottom:2px solid var(--line);transition:border-color .15s}
+  .num:focus-within{border-color:var(--navy)}
+  .num input{width:100%;border:0;outline:none;background:transparent;font-size:clamp(34px,4.6vw,46px);font-weight:600;letter-spacing:-.02em;padding:6px 90px 8px 0;color:var(--navy)}
+  .num input::placeholder{color:#C3CDD9}
+  .num .unit{position:absolute;right:0;bottom:16px;font-size:18px;color:var(--slate);font-weight:500}
+  .btn{border:0;border-radius:12px;padding:16px 28px;font-weight:700;font-size:16px;background:var(--navy);color:#fff;transition:background .15s,opacity .15s}
+  .btn:hover{background:#0B4683}
+  .btn:disabled{opacity:.35;cursor:not-allowed}
+  .btn.gold{background:var(--navy);color:#fff}
+  .btn.gold:hover{background:#0B4683}
+  .btn.line{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+  .help{font-size:14px;color:var(--slate);margin-top:14px;max-width:52ch}
+  .err{font-size:14px;color:var(--red);margin-top:10px;min-height:20px}
+  select.sel{font-size:20px;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;min-width:280px}
+
+  .note{border-left:3px solid var(--navy);background:var(--tint);padding:18px 20px;border-radius:0 12px 12px 0;margin:0 0 26px;max-width:560px}
+  .note p{margin:0;color:#3B4A5C}
+
+  /* Loading */
+  .checks{list-style:none;padding:0;margin:8px 0 0;max-width:460px}
+  .checks li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--mist);color:#A4B0BF;transition:color .25s}
+  .checks li.done,.checks li.run{color:var(--ink)}
+  .checks .c{width:22px;height:22px;border-radius:50%;border:2px solid #C8D2DE;flex:none;display:grid;place-items:center}
+  .checks li.run .c{border-color:var(--navy);border-right-color:transparent;animation:spin .7s linear infinite}
+  .checks li.done .c{background:var(--navy);border-color:var(--navy)}
+  .checks li.done .c::after{content:"";width:8px;height:4px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- Results ---------- */
+  .res{max-width:720px}
+  .facts{display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:0;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;margin:6px 0 30px}
+  .facts div{padding:16px 18px;border-right:1px solid var(--line)}
+  .facts div:last-child{border-right:0;background:var(--navy);color:#fff}
+  .facts span{display:block;font-size:13.5px;color:var(--slate)}
+  .facts div:last-child span{color:#B9CBE0}
+  .facts b{font-size:21px;font-weight:700;letter-spacing:-.01em}
+
+  .board{border-radius:20px;background:var(--navy);color:#fff;padding:26px 26px 10px;position:relative;overflow:hidden}
+  .board-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+  .board-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:-.02em}
+  .board-head p{margin:0;color:#8FA3BA;font-size:14px}
+  .rows{width:100%;border-collapse:collapse}
+  .rows th{font-size:13.5px;font-weight:500;color:#8FA3BA;text-align:right;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .rows th:first-child{text-align:left}
+  .rows td{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.08);text-align:right;font-size:22px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+  .rows tr:last-child td{border-bottom:0}
+  .rows td:first-child{text-align:left;font-size:18px;font-weight:600;letter-spacing:0;white-space:normal}
+  .rows td:first-child small{display:block;font-size:13.5px;font-weight:400;color:#8FA3BA;margin-top:2px}
+  .rows td .sub{display:block;font-size:12.5px;font-weight:500;color:#8FA3BA;letter-spacing:0}
+  .rows td.delta{font-size:15px}
+  .up{color:#FF9B85}.down{color:#7FD8A8}
+  .val{transition:filter .9s ease, opacity .9s ease}
+  .locked .val{filter:blur(9px);opacity:.75;user-select:none}
+  .lockbar{display:flex;align-items:center;gap:10px;font-size:14px;color:#C9D5E3;padding:14px 0 18px}
+  .lockbar svg{width:16px;height:16px;flex:none}
+  .unlocked .lockbar{display:none}
+  .more{font-size:14px;color:#8FA3BA;padding:4px 0 18px}
+
+  .unlock{margin-top:22px;border:1.5px solid var(--line);border-radius:20px;padding:26px}
+  .unlock h3{margin:0 0 6px;font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.025em;color:var(--navy)}
+  .unlock>p{margin:0 0 20px;color:var(--slate);max-width:56ch}
+  .grid3{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .grid3 .wide{grid-column:1/-1}
+  .fld label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+  .fld input{width:100%;font-size:17px;padding:14px 15px;border:1.5px solid var(--line);border-radius:11px;outline:none;background:#fff}
+  .fld input:focus{border-color:var(--navy)}
+  .fld input.bad{border-color:var(--red)}
+  .tick{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#3B4A5C;margin:16px 0 0;line-height:1.45}
+  .tick input{width:19px;height:19px;margin-top:1px;flex:none;accent-color:var(--navy)}
+  .tick.news{border:1.5px solid #D6E2F0;background:var(--tint);border-radius:12px;padding:14px 16px;margin-top:14px;cursor:pointer}
+  .tick.news b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+  .tick.news small{display:block;margin-top:8px;font-size:12px;color:var(--slate);line-height:1.45}
+  .unlock .btn{margin-top:20px;width:100%;font-size:17px;padding:18px}
+  .safe{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--slate);margin-top:14px}
+  .safe span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:7px;vertical-align:1px}
+
+  .done-box{display:none;margin-top:22px;border-radius:20px;background:#F2F6FB;padding:26px}
+  .unlocked ~ .done-box,.done-box.show{display:block}
+  .done-box h3{margin:0 0 8px;color:var(--navy);font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.025em}
+  .done-box p{margin:0 0 18px;color:#3B4A5C;max-width:58ch}
+  .done-box .row{display:flex;gap:10px;flex-wrap:wrap}
+  .done-box a{text-decoration:none}
+
+  .fine{font-size:12.5px;color:var(--slate);margin:18px 0 0;max-width:72ch;line-height:1.55}
+
+  footer{margin-top:auto;padding-top:48px;font-size:13px;color:var(--slate)}
+  footer a{color:var(--slate)}
+
+  /* ---------- Mobile ---------- */
+  @media (max-width:900px){
+    .app{grid-template-columns:1fr}
+    aside{display:none}
+    .mbar{display:block;position:sticky;top:0;z-index:10;background:#fff;color:var(--ink);border-bottom:1px solid #E6ECF3}
+    .mbar .top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+    .mbar .brand b{font-size:16px}
+    .mbar .mark{width:34px;height:34px;font-size:13px}
+    .mbar a.call{color:var(--navy);font-size:14px;font-weight:600;text-decoration:none;border:1px solid #C9D5E3;border-radius:99px;padding:6px 12px}
+    .mbar .chap{display:flex;justify-content:space-between;font-size:13px;color:var(--slate);padding:0 18px 8px}
+    .mbar .chap b{color:var(--ink);font-weight:600}
+    .mbar .bar{height:3px;background:#E6ECF3}
+    .mbar .bar i{display:block;height:100%;background:var(--navy);width:4%;transition:width .3s}
+    main{padding:26px 20px 40px}
+    .dprog{display:none}
+    .opts.two{grid-template-columns:1fr}
+    .grid3{grid-template-columns:1fr}
+    .board{padding:20px 18px 6px;border-radius:16px}
+    .rows td{font-size:18px;padding:16px 0}
+    .rows td:first-child{font-size:16px}
+    .rows .hide-m{display:none}
+    .facts{grid-template-columns:1fr 1fr}
+    .facts div{border-bottom:1px solid var(--line)}
+    .facts div:last-child{grid-column:1/-1}
+    .unlock{padding:20px}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <aside aria-label="Your progress">
+    <a class="brand" href="/"><img src="assets/logo-navy.png" alt="AR Finanz"><span class="tag">Arenja &amp; Raj Finanz<br>Mortgages for expats in Germany</span></a>
+
+    <div class="advisor" id="advisor"></div>
+
+    <ol class="route" id="route"></ol>
+
+    <dl class="proof">
+      <div><dt>400+</dt><dd>clients helped into a home</dd></div>
+      <div><dt>€15M+</dt><dd>financing arranged</dd></div>
+    </dl>
+
+    <div class="aside-foot">
+      <p><a href="https://share.google/mY4TL6cUl56DhwtXn" target="_blank" rel="noopener"><span class="stars">★★★★★</span>Reviews on Google</a></p>
+      <p>Prefer to talk? <a href="tel:+4917634498879">0176 34498879</a></p>
+      <p>Arenja &amp; Raj Finanz GmbH, licensed mortgage broker under §34i GewO</p>
+    </div>
+  </aside>
+
+  <div>
+    <div class="mbar">
+      <div class="top">
+        <a class="brand" href="/"><img src="assets/logo-navy.png" alt="AR Finanz" style="height:34px"></a>
+        <a class="call" href="tel:+4917634498879">Call us</a>
+      </div>
+      <div class="chap"><b id="mchap">Your plans</b></div>
+      <div class="bar"><i id="mbar"></i></div>
+    </div>
+
+    <main>
+      <div class="dprog" aria-hidden="true"><i id="dbar"></i></div>
+      <div class="stagewrap">
+        <button class="back" id="back" type="button" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg>Back
+        </button>
+        <div id="stage"></div>
+      </div>
+      <footer>
+        <a href="/imprint/">Impressum</a> &nbsp; <a href="/privacy/">Privacy</a>
+      </footer>
+    </main>
+  </div>
+</div>
+
+<!-- Static copy of the form for Netlify's form detection. Keep names in sync with the script. -->
+<form name="finance-funnel" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field"><input name="track"><input name="name"><input name="email"><input name="phone">
+  <input name="consent"><input name="marketing"><input name="consent_time"><input name="consent_version"><input name="page"><textarea name="consent_text"></textarea><textarea name="marketing_text"></textarea><textarea name="summary"></textarea><textarea name="answers"></textarea>
+</form>
+
+<script>
+/* =========================================================
+   SETTINGS
+   ========================================================= */
+const CONFIG = {
+  advisorName: "Mayur",
+  advisorRole: "Your mortgage advisor",
+  advisorPhoto: "img/mayur.jpg",                 // "" = initial instead of photo
+  languages: "English, Hindi and German",
+  bookingUrl: "https://outlook.office.com/book/ArenjaRaj@arfinanz.de/",
+  whatsapp: "4917634498879",
+  ratesEndpoint: "/api/rates",
+  formName: "finance-funnel",
+  callPromise: "within one business day",
+  // Consent wording. If you change a text, raise consentVersion so every lead records which wording it agreed to.
+  consentVersion: "2026-12-07",
+  consentText: "I agree that Arenja & Raj Finanz GmbH uses my answers and contact details to prepare financing offers for me, and contacts me by phone, email and WhatsApp about this request. I can withdraw this consent at any time by email to info@arfinanz.de.",
+  marketingText: "Yes, send me the weekly Interest Rate Update, new property and financing offers, and money tips for expats in Germany by email from Arenja & Raj Finanz GmbH. I can unsubscribe at any time with the link in every email or by writing to info@arfinanz.de.",
+  // Bank rows shown on the result. tier: 0 = lower estimate, 1 = middle, 2 = upper.
+  banks: [
+    {name:"Sparda-Bank", note:"Regional cooperative bank", tier:0},
+    {name:"Volksbank",   note:"Local cooperative bank",    tier:1},
+    {name:"Sparkasse",   note:"Local savings bank",        tier:2}
+  ],
+  fallbackRates: {
+    mortgage: {rates:[4.2,4.4,4.6], asOf:null},
+    personal: {rates:[6.9,7.9,8.9], asOf:null}
+  },
+  repayment: 0.015,          // 1.5 % initial repayment
+  fixedYears: 10,
+  notary: 0.02,              // notary + land registry
+  transferTax: {
+    "Hamburg":5.5,"Schleswig-Holstein":6.5,"Lower Saxony":5.0,"Berlin":6.0,
+    "Baden-Württemberg":5.0,"Bavaria":3.5,"Brandenburg":6.5,"Bremen":5.5,"Hesse":6.0,
+    "Mecklenburg-Vorpommern":6.0,"North Rhine-Westphalia":6.5,"Rhineland-Palatinate":5.0,
+    "Saarland":6.5,"Saxony":5.5,"Saxony-Anhalt":5.0,"Thuringia":5.0
+  }
+};
+
+/* =========================================================
+   QUESTIONS   ch = chapter index for the progress route
+   ========================================================= */
+const CHAPTERS = {
+  purchase:["Your plans","The property","Your finances","Your offers"],
+  refinance:["Your loan today","Your situation","Your offers"],
+  personal:["Your loan","Your situation","Your offers"]
+};
+const RES = [
+  {label:"German citizen", value:"german"},
+  {label:"EU citizen", value:"eu"},
+  {label:"Permanent residence", sub:"Niederlassungserlaubnis", value:"permanent"},
+  {label:"EU Blue Card", value:"bluecard"},
+  {label:"Other residence permit", value:"temporary"},
+  {label:"Not living in Germany yet", value:"abroad"}
+];
+const JOB = [
+  {label:"Employed", value:"employed"},
+  {label:"Self-employed", value:"selfemployed"},
+  {label:"Freelancer", value:"freelancer"},
+  {label:"Civil servant", sub:"Beamter", value:"civilservant"},
+  {label:"Something else", sub:"Student, retired, parental leave", value:"other"}
+];
+const afterJob = to => a =>
+  a.employment==="employed" ? "probation" :
+  (a.employment==="selfemployed"||a.employment==="freelancer") ? "selfYears" : to;
+
+const ICONS={
+  house:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg>',
+  refresh:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M19.5 12a7.5 7.5 0 0 1-13.2 4.9"/><path d="M4.5 12a7.5 7.5 0 0 1 13.2-4.9"/><path d="M18 3.5v4h-4M6 20.5v-4h4"/></svg>',
+  wallet:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3.5" y="6.5" width="17" height="12" rx="2.5"/><path d="M3.5 10h17"/><path d="M15.5 14.5h2"/></svg>'
+};
+const STEPS = {
+  start:{ type:"choice", key:"track", ch:0, hello:true,
+    q:"What would you like to finance?",
+    lead:"Answer a few questions and see what banks like Sparkasse, Volksbank and Sparda-Bank could offer you. It takes about two minutes and is free.",
+    options:[
+      {label:"Buy a property", sub:"A home for you, or an investment to rent out", value:"purchase", ico:"house"},
+      {label:"Refinance my mortgage", sub:"My fixed-rate period is ending", value:"refinance", ico:"refresh"},
+      {label:"Get a personal loan", sub:"Car, wedding, moving, paying off other loans", value:"personal", ico:"wallet"}
+    ], big:true, trust:true,
+    next:a=>({purchase:"p_stage",refinance:"r_type",personal:"k_purpose"})[a.track] },
+
+  /* Purchase */
+  p_stage:{ type:"choice", key:"stage", ch:0, q:"Where are you in your search?",
+    options:[{label:"Just starting to look", value:"exploring"},{label:"Browsing listings online", value:"browsing"},
+             {label:"Going to viewings", value:"viewing"},{label:"I've found a property", value:"found"}],
+    next:"p_use" },
+  p_use:{ type:"choice", key:"use", ch:0, q:"Will you live in it or rent it out?",
+    options:[{label:"I'll live in it", value:"own"},{label:"I'll rent it out", sub:"As an investment", value:"rent"}],
+    two:true, next:"p_location" },
+  p_location:{ type:"choice", key:"state", ch:1, q:"Where is the property?",
+    lead:"Property transfer tax is set by each federal state, so this changes your purchase costs.",
+    options:[{label:"Hamburg", value:"Hamburg"},{label:"Schleswig-Holstein", value:"Schleswig-Holstein"},
+             {label:"Lower Saxony", sub:"Niedersachsen", value:"Lower Saxony"},{label:"Berlin", value:"Berlin"},
+             {label:"Somewhere else in Germany", value:"__other"}],
+    next:a=>a.state==="__other"?"p_stateOther":"p_type" },
+  p_stateOther:{ type:"select", key:"state", ch:1, q:"Which federal state?",
+    options:()=>Object.keys(CONFIG.transferTax).sort(), next:"p_type" },
+  p_type:{ type:"choice", key:"propertyType", ch:1, q:"What kind of property is it?", two:true,
+    options:[{label:"Apartment", value:"apartment"},{label:"House", value:"house"},
+             {label:"New build", sub:"Bought from a developer", value:"newbuild"},{label:"Plot of land", value:"land"}],
+    next:"p_price" },
+  p_price:{ type:"number", key:"price", ch:1, unit:"€", min:30000, max:10000000, ph:"450,000",
+    q:a=>a.stage==="found"?"What does the property cost?":"What price are you thinking of?",
+    lead:"A rough figure is fine.",
+    // Ask about the agent only when it matters: new builds are usually commission-free,
+    // and people still browsing can't know yet, so we assume the usual 3.57 % for them.
+    next:a=>{ if(a.propertyType==="newbuild"){a.agentFee=0;return "p_residence";}
+              if(a.stage==="exploring"||a.stage==="browsing"){a.agentFee=3.57;return "p_residence";}
+              return "p_agent"; } },
+  p_agent:{ type:"choice", key:"agentFee", ch:1, q:"Is there an estate agent involved?",
+    lead:"When you buy through an agent, you usually pay 3.57 % of the price. New builds are often commission-free.",
+    options:[{label:"Yes, 3.57 % commission", value:3.57},{label:"No agent", value:0},{label:"I don't know yet", value:3.57}],
+    next:"p_residence" },
+  p_residence:{ type:"choice", key:"residence", ch:2, q:"What is your residence status?",
+    lead:"Every status can be financed. It decides which banks we ask first.", options:RES, two:true, next:"p_job" },
+  p_job:{ type:"choice", key:"employment", ch:2, q:"How do you earn your income?", options:JOB, next:afterJob("p_equity"), resume:"p_equity" },
+  p_equity:{ type:"number", key:"equity", ch:2, unit:"€", min:0, max:10000000, ph:"80,000",
+    q:"How much of your savings can you put in?", lead:"Cash and investments you want to use. Zero is fine too.", next:"p_partner" },
+  p_partner:{ type:"choice", key:"partner", ch:2, q:"Are you buying with a partner?", two:true,
+    lead:"A second income usually means banks lend you more.",
+    options:[{label:"Yes, together", value:"yes"},{label:"No, on my own", value:"no"}],
+    next:a=>a.partner==="yes"?"p_partnerIncome":"p_income" },
+  p_partnerIncome:{ type:"number", key:"partnerIncome", ch:2, unit:"€ / month", min:0, max:200000, ph:"3,000",
+    q:"What does your partner take home each month?", lead:"Net, after tax and health insurance.", next:"p_income" },
+  p_income:{ type:"number", key:"income", ch:2, unit:"€ / month", min:300, max:200000, ph:"5,500",
+    q:"And what do you take home each month?", lead:"Net, after tax and health insurance, without child benefit.", next:"p_age" },
+  p_age:{ type:"number", key:"age", ch:2, unit:"years", min:18, max:85, ph:"32",
+    q:"How old are you?", lead:"Banks plan the loan so most of it is paid off by the time you retire.", next:"p_loans" },
+  p_loans:{ type:"number", key:"otherLoans", ch:2, unit:"€ / month", min:0, max:100000, ph:"0",
+    q:"Are you paying off any other loans?", lead:"For example a car loan or a credit card. Enter 0 if you have none.", next:"p_budget" },
+  p_budget:{ type:"number", key:"budget", ch:2, unit:"€ / month", min:100, max:100000, ph:"2,000",
+    q:"What monthly payment feels comfortable?", lead:"We'll show you which offers stay within it.", next:"loading" },
+
+  /* Refinance */
+  r_type:{ type:"choice", key:"propertyType", ch:0, q:"What kind of property is it?", two:true,
+    options:[{label:"Apartment", value:"apartment"},{label:"House", value:"house"},
+             {label:"Multi-family house", value:"multifamily"},{label:"Something else", value:"other"}], next:"r_use" },
+  r_use:{ type:"choice", key:"use", ch:0, q:"Do you live in it or rent it out?", two:true,
+    options:[{label:"I live in it", value:"own"},{label:"It's rented out", value:"rent"}], next:"r_end" },
+  r_end:{ type:"choice", key:"fixedEnds", ch:0, q:"When does your fixed rate end?",
+    lead:"You can lock in a rate up to several years before it ends.",
+    options:[{label:"It has already ended", value:"ended"},{label:"Within the next 12 months", value:"<12m"},
+             {label:"In 1 to 3 years", value:"1-3y"},{label:"In more than 3 years", value:">3y"}], next:"r_bank" },
+  r_bank:{ type:"choice", key:"bank", ch:0, q:"Which bank is your mortgage with?", two:true,
+    options:["Sparkasse","Volksbank","Sparda-Bank","ING","Commerzbank","Deutsche Bank","Another bank"].map(b=>({label:b,value:b})),
+    next:"r_value" },
+  r_value:{ type:"number", key:"value", ch:0, unit:"€", min:30000, max:10000000, ph:"400,000",
+    q:"What is the property worth today?", lead:"Your best guess is enough.", next:"r_balance" },
+  r_balance:{ type:"number", key:"balance", ch:0, unit:"€", min:5000, max:10000000, ph:"220,000",
+    q:"How much will you still owe when the fixed rate ends?", lead:"It's in your yearly statement from the bank.", next:"r_payment" },
+  r_payment:{ type:"number", key:"currentPayment", ch:0, unit:"€ / month", min:50, max:100000, ph:"1,500",
+    q:"How much do you pay each month now?", next:"r_residence" },
+  r_residence:{ type:"choice", key:"residence", ch:1, q:"What is your residence status?", options:RES, two:true, next:"r_job" },
+  r_job:{ type:"choice", key:"employment", ch:1, q:"How do you earn your income?", options:JOB, next:afterJob("r_income"), resume:"r_income" },
+  r_income:{ type:"number", key:"income", ch:1, unit:"€ / month", min:300, max:200000, ph:"6,000",
+    q:"What does your household take home each month?", lead:"Net, including your partner if they're on the loan with you.", next:"r_age" },
+  r_age:{ type:"number", key:"age", ch:1, unit:"years", min:18, max:85, ph:"40", q:"How old are you?", next:"loading" },
+
+  /* Personal loan */
+  k_purpose:{ type:"choice", key:"purpose", ch:0, q:"What is the loan for?", two:true,
+    options:[{label:"A car", value:"car"},{label:"Paying off other loans", value:"consolidation"},
+             {label:"Furniture or moving", value:"moving"},{label:"A wedding", value:"wedding"},
+             {label:"Renovation", value:"renovation"},{label:"Something else", value:"other"}], next:"k_amount" },
+  k_amount:{ type:"number", key:"amount", ch:0, unit:"€", min:1000, max:120000, ph:"25,000",
+    q:"How much do you need?", lead:"Anything from 1,000 € to 120,000 €.", next:"k_term" },
+  k_term:{ type:"choice", key:"term", ch:0, q:"How many years to pay it back?", two:true,
+    options:[2,3,4,5,6,7].map(y=>({label:y+" years", value:y*12})), next:"k_residence" },
+  k_residence:{ type:"choice", key:"residence", ch:1, q:"What is your residence status?", options:RES, two:true, next:"k_job" },
+  k_job:{ type:"choice", key:"employment", ch:1, q:"How do you earn your income?", options:JOB, next:afterJob("k_income"), resume:"k_income" },
+  k_income:{ type:"number", key:"income", ch:1, unit:"€ / month", min:300, max:200000, ph:"4,000",
+    q:"What do you take home each month?", lead:"Net, after tax and health insurance.", next:"k_loans" },
+  k_loans:{ type:"number", key:"otherLoans", ch:1, unit:"€ / month", min:0, max:100000, ph:"0",
+    q:"Are you paying off any other loans?", lead:"Enter 0 if you have none.", next:"k_schufa" },
+  k_schufa:{ type:"choice", key:"schufa", ch:1, q:"How does your SCHUFA look?",
+    lead:"SCHUFA is Germany's credit record. If you're new here and have little history, that's normal.",
+    options:[{label:"Clean, no problems", value:"clean"},{label:"I'm new to Germany", sub:"Little or no history yet", value:"new"},
+             {label:"There are some negative entries", value:"negative"},{label:"I'm not sure", value:"unknown"}], next:"loading" },
+
+  /* Shared */
+  probation:{ type:"choice", key:"probationPassed", q:"Have you finished your probation period?", two:true,
+    options:[{label:"Yes", value:"yes"},{label:"Not yet", value:"no"}],
+    next:a=>a.probationPassed==="no"?"probationNote":STEPS[a._job].resume },
+  probationNote:{ type:"note", q:"That's no reason to stop here.",
+    text:"Fewer banks lend during probation, but some do, especially with a permanent contract. We know which ones.",
+    next:a=>STEPS[a._job].resume },
+  selfYears:{ type:"choice", key:"selfEmployed2y", q:"Have you been self-employed for two years or more?", two:true,
+    lead:"Banks usually ask for two years of tax returns.",
+    options:[{label:"Yes", value:"yes"},{label:"Less than two years", value:"no"}],
+    next:a=>a.selfEmployed2y==="no"?"selfNote":STEPS[a._job].resume },
+  selfNote:{ type:"note", q:"Let's still look at it together.",
+    text:"Most banks want two years of self-employment. There are exceptions, for example if you did the same work as an employee before, or if you apply together with an employed partner.",
+    next:a=>STEPS[a._job].resume },
+
+  loading:{ type:"loading" }, result:{ type:"result" }
+};
+
+/* =========================================================
+   ENGINE
+   ========================================================= */
+const $=s=>document.querySelector(s);
+const stage=$("#stage"), back=$("#back");
+const A={}; const hist=[]; let cur="start"; let rates=null;
+const eur=n=>new Intl.NumberFormat("en-GB",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(Math.round(n));
+const pc=n=>n.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2})+" %";
+const R=v=>typeof v==="function"?v(A):v;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// /api/rates is proxied by Netlify (see _redirects) to the weekly rates.json on GitHub.
+// Accepts either the weekly file {mortgage10y, personal?, week, updated} or the full {mortgage:{rates}, personal:{rates}} format.
+function toRates(d){
+  if(d&&d.mortgage&&d.mortgage.rates&&d.personal) return d;
+  if(d&&typeof d.mortgage10y==="number"){
+    const age=d.updated?(Date.now()-Date.parse(d.updated))/864e5:0;
+    if(age>21) throw 0;                       // older than 3 weeks: use the fallback
+    const band=(x,st)=>{ const m=Math.round(x*10)/10; return [+(m-st).toFixed(2),m,+(m+st).toFixed(2)]; };
+    return {mortgage:{rates:band(d.mortgage10y,0.2),asOf:d.updated||null,week:d.week||null},
+            personal:typeof d.personal==="number"?{rates:band(d.personal,1),asOf:d.updated||null}:CONFIG.fallbackRates.personal};
+  }
+  throw 0;
+}
+const ratesReady=fetch(CONFIG.ratesEndpoint,{headers:{Accept:"application/json"}})
+  .then(r=>r.ok?r.json():Promise.reject()).then(toRates)
+  .catch(()=>CONFIG.fallbackRates).then(d=>(rates=d));
+
+function advisor(){
+  const ph=CONFIG.advisorPhoto
+    ?`<img class="photo" src="${CONFIG.advisorPhoto}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo',textContent:'${CONFIG.advisorName[0]}'}))">`
+    :`<div class="photo">${CONFIG.advisorName[0]}</div>`;
+  $("#advisor").innerHTML=`${ph}<p><strong>${CONFIG.advisorName}</strong>${CONFIG.advisorRole}. Speaks ${CONFIG.languages}.</p>`;
+}
+
+function chapters(){
+  const list=CHAPTERS[A.track]||["Your plans","Your situation","Your offers"];
+  let ch=(STEPS[cur]&&STEPS[cur].ch);
+  if(ch==null){ // follow-up steps inherit the previous chapter
+    for(let i=hist.length-1;i>=0;i--){ if(STEPS[hist[i]].ch!=null){ch=STEPS[hist[i]].ch;break;} }
+    ch=ch||0;
+  }
+  if(cur==="loading"||cur==="result") ch=list.length-1;
+  $("#route").innerHTML=list.map((t,i)=>`<li class="${i<ch?"done":i===ch?"now":""}"><span class="dot">${i<ch?"✓":i+1}</span>${t}</li>`).join("");
+  $("#mchap").textContent=list[ch];
+  const total={purchase:15,refinance:11,personal:9}[A.track]||12;
+  const p=cur==="start"?0.04:(cur==="loading"||cur==="result")?1:Math.min(.95,hist.length/(total+1));
+  $("#mbar").style.width=(p*100)+"%";
+  $("#dbar").style.width=(p*100)+"%";
+}
+
+function go(id,push=true){ if(push) hist.push(cur); cur=id; if(STEPS[id]&&STEPS[id].key==="employment") A._job=id; render(); }
+back.addEventListener("click",()=>{ if(hist.length){ cur=hist.pop(); render(); } });
+
+function render(){
+  const s=STEPS[cur];
+  back.hidden=!hist.length||cur==="loading"||cur==="result";
+  chapters();
+  window.scrollTo({top:0});
+  if(s.type==="loading") return loading();
+  if(s.type==="result") return result();
+
+  let h=`<div class="step">`;
+  if(s.type==="note"){
+    h+=`<h1>${s.q}</h1><div class="note"><p>${s.text}</p></div><button class="btn" id="cont" type="button">Continue</button></div>`;
+    stage.innerHTML=h; $("#cont").onclick=()=>go(R(s.next)); $("#cont").focus(); return;
+  }
+  h+=`<h1>${R(s.q)}</h1>${s.lead?`<p class="lead">${R(s.lead)}</p>`:`<div style="height:18px"></div>`}`;
+  if(s.type==="choice"){
+    h+=`<div class="opts ${s.two?"two":""} ${s.big?"big":""}" role="radiogroup">`+s.options.map((o,i)=>
+      `<button type="button" role="radio" aria-checked="${A[s.key]===o.value}" class="opt ${A[s.key]===o.value&&cur!=="start"?"sel":""}" data-i="${i}">
+        <i class="rad"></i>${o.ico?`<i class="ico">${ICONS[o.ico]}</i>`:""}<span><b>${o.label}</b>${o.sub?`<small>${o.sub}</small>`:""}</span></button>`).join("")+`</div>`;
+    if(s.trust) h+=`<div class="trust"><span><span class="st">★★★★★</span><b>5-star</b> reviews on Google</span><span><b>400+</b> clients helped</span><span>Licensed under <b>§34i</b></span></div>`;
+  }
+  if(s.type==="number"){
+    const v=A[s.key]!=null?Number(A[s.key]).toLocaleString("en-GB"):"";
+    h+=`<form id="nf" novalidate><div class="numrow"><label class="num"><input id="ni" inputmode="numeric" autocomplete="off" placeholder="${s.ph||""}" value="${v}" aria-label="${esc(R(s.q))}"><span class="unit">${s.unit||""}</span></label>
+      <button class="btn" id="nb" ${v===""?"disabled":""}>Continue</button></div></form><div class="err" id="ne" role="alert"></div>`;
+  }
+  if(s.type==="select"){
+    h+=`<form id="sf"><div class="numrow"><select class="sel" id="si" aria-label="${esc(s.q)}"><option value="">Choose a state</option>${R(s.options).map(o=>`<option ${A[s.key]===o?"selected":""}>${o}</option>`).join("")}</select><button class="btn">Continue</button></div></form>`;
+  }
+  stage.innerHTML=h+`</div>`;
+
+  if(s.type==="choice"){
+    stage.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+      const o=s.options[+b.dataset.i]; A[s.key]=o.value;
+      if(s.key==="track") hist.length=0;
+      stage.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel")); b.classList.add("sel");
+      setTimeout(()=>go(R(s.next)),160);
+    });
+  }
+  if(s.type==="number"){
+    const i=$("#ni"), b=$("#nb"), e=$("#ne");
+    i.oninput=()=>{ const d=i.value.replace(/\D/g,""); i.value=d?Number(d).toLocaleString("en-GB"):""; b.disabled=!d; e.textContent=""; };
+    $("#nf").onsubmit=ev=>{ ev.preventDefault(); if(!i.value) return;
+      const n=Number(i.value.replace(/\D/g,""));
+      if(n<s.min||n>s.max){ e.textContent=`Please enter an amount between ${s.min.toLocaleString("en-GB")} and ${s.max.toLocaleString("en-GB")}.`; return; }
+      A[s.key]=n; go(R(s.next)); };
+    setTimeout(()=>i.focus(),30);
+  }
+  if(s.type==="select"){
+    $("#sf").onsubmit=ev=>{ ev.preventDefault(); const v=$("#si").value; if(!v) return; A[s.key]=v; go(R(s.next)); };
+  }
+}
+
+function loading(){
+  const L={purchase:["Adding up your purchase costs","Checking this week's mortgage rates","Matching your profile to the banks","Preparing your offers"],
+           refinance:["Working out your loan-to-value","Checking this week's mortgage rates","Comparing with what you pay today","Preparing your offers"],
+           personal:["Checking this month's loan rates","Working out your monthly payments","Matching your profile to the banks","Preparing your offers"]}[A.track];
+  stage.innerHTML=`<div class="step"><h1>One moment, ${["purchase","refinance"].includes(A.track)?"we're working out your financing":"we're working out your loan"}.</h1><div style="height:14px"></div>
+    <ul class="checks">${L.map(t=>`<li><i class="c"></i>${t}</li>`).join("")}</ul></div>`;
+  const li=[...stage.querySelectorAll("li")]; let k=0;
+  (function t(){ if(k>0){li[k-1].className="done";} if(k<li.length){li[k].className="run";k++;setTimeout(t,700);} else ratesReady.then(()=>setTimeout(()=>go("result",false),300)); })();
+}
+
+/* ---------- Maths ---------- */
+const mPay=(loan,r)=>loan*(r/100+CONFIG.repayment)/12;
+const annuity=(P,r,n)=>{const i=r/100/12;return i?P*i/(1-Math.pow(1+i,-n)):P/n;};
+const monthName=iso=>{ if(!iso) return null; const [y,m]=iso.split("-").map(Number); return new Date(y,m-1,1).toLocaleDateString("en-GB",{month:"long",year:"numeric"}); };
+
+function calc(){
+  const r=rates||CONFIG.fallbackRates;
+  if(A.track==="purchase"){
+    const tax=(CONFIG.transferTax[A.state]||6)/100, ag=(+A.agentFee||0)/100;
+    const costs=A.price*(tax+CONFIG.notary+ag), loan=Math.max(0,A.price+costs-A.equity);
+    return {loan, facts:[["Purchase price",eur(A.price)],["Purchase costs",eur(costs)],["Your savings in",eur(A.equity)],["Loan you need",eur(loan)]],
+      rates:r.mortgage.rates, pay:x=>mPay(loan,x), cmp:A.budget, cmpLabel:"budget",
+      basis:`${CONFIG.fixedYears} years fixed, ${(CONFIG.repayment*100).toLocaleString("en-GB")} % repayment`, src:r.mortgage, kind:"mortgage",
+      costNote:`Purchase costs include ${String(CONFIG.transferTax[A.state]||6).replace(".",".")} % transfer tax for ${A.state}, about 2 % notary and land registry${ag?`, and ${(ag*100).toFixed(2)} % agent commission`:""}.`};
+  }
+  if(A.track==="refinance"){
+    const loan=A.balance, ltv=A.value?Math.round(loan/A.value*100):null;
+    return {loan, facts:[["Property value",eur(A.value)],["You owe",eur(A.balance)],["Loan-to-value",ltv+" %"],["New loan",eur(loan)]],
+      rates:r.mortgage.rates, pay:x=>mPay(loan,x), cmp:A.currentPayment, cmpLabel:"today",
+      basis:`${CONFIG.fixedYears} years fixed, ${(CONFIG.repayment*100).toLocaleString("en-GB")} % repayment`, src:r.mortgage, kind:"mortgage", costNote:""};
+  }
+  return {loan:A.amount, facts:[["For",STEPS.k_purpose.options.find(o=>o.value===A.purpose).label],["Paid back over",(A.term/12)+" years"],["You borrow",eur(A.amount)]],
+    rates:r.personal.rates, pay:x=>annuity(A.amount,x,A.term), cmp:null,
+    basis:`fixed rate, fully paid back in ${A.term/12} years`, src:r.personal, kind:"personal", costNote:""};
+}
+
+function result(){
+  const c=calc();
+  const asOf=c.src.asOf;
+  const when=c.kind==="mortgage"
+    ? (c.src.week ? `this week's rates (${c.src.week})` : (asOf?`rates for ${monthName(asOf)}`:"current market rates"))
+    : (asOf?`rates for ${monthName(asOf)}`:"current market rates");
+  const rows=CONFIG.banks.map(b=>{
+    const rate=c.rates[b.tier], pay=c.pay(rate);
+    let cmp="";
+    if(c.cmp){ const d=pay-c.cmp;
+      cmp=c.cmpLabel==="budget"
+        ? (d<=0?`<span class="down">Within budget</span>`:`<span class="up">${eur(d)} over</span>`)
+        : (d<=0?`<span class="down">${eur(-d)} less</span>`:`<span class="up">${eur(d)} more</span>`); }
+    return `<tr><td>${b.name}<small>${b.note}</small></td>
+      <td><span class="val">${pc(rate)}</span><span class="sub">interest p.a.</span></td>
+      <td><span class="val">${eur(pay)}</span><span class="sub">per month</span></td>
+      ${c.cmp?`<td class="delta hide-m"><span class="val">${cmp}</span><span class="sub">vs. ${c.cmpLabel==="budget"?"your budget":"today"}</span></td>`:""}</tr>`;
+  }).join("");
+
+  const title={purchase:"Your offers are ready",refinance:"Your refinancing offers are ready",personal:"Your loan offers are ready"}[A.track];
+  stage.innerHTML=`<div class="step res">
+    <h1>${title}</h1>
+    <p class="lead">Here is what your ${A.track==="personal"?"loan":"financing"} could cost with three of the banks we work with, based on ${when}.</p>
+    <div class="facts" style="--n:${c.facts.length}">${c.facts.map(f=>`<div><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
+
+    <section class="board locked" id="board" aria-label="Bank offers">
+      <div class="board-head"><h2>Estimated offers for you</h2><p>${c.basis}</p></div>
+      <table class="rows">
+        <thead><tr><th>Bank</th><th>Rate</th><th>Monthly</th>${c.cmp?`<th class="hide-m">Difference</th>`:""}</tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+      <div class="lockbar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Enter your details below to see the numbers.</div>
+      <div class="more">We also compare other banks for you, including banks that work with Blue Card holders and people new to Germany.</div>
+    </section>
+
+    <form class="unlock" id="unlock" novalidate>
+      <h3>See your offers</h3>
+      <p>We show the numbers right away. ${CONFIG.advisorName} will then call you ${CONFIG.callPromise} to check them against your full profile and get you the real offers from the banks.</p>
+      <div class="grid3">
+        <div class="fld"><label for="f-name">First and last name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+49 …" required></div>
+        <div class="fld wide"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label class="tick"><input type="checkbox" name="consent" required><span>${CONFIG.consentText} Details in our <a href="/privacy/" target="_blank">privacy policy</a>.</span></label>
+      <label class="tick news"><input type="checkbox" name="marketing"><span><b>Get the weekly Interest Rate Update</b>Every Monday: where mortgage rates are heading, plus new property deals and tips for expats. Free, unsubscribe anytime.<small>${CONFIG.marketingText}</small></span></label>
+      <input name="bot-field" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="err" id="ue" role="alert"></div>
+      <button class="btn gold" type="submit">Show my offers</button>
+      <div class="safe"><span>Free and non-binding</span><span>No SCHUFA check</span><span>Your data stays with us</span></div>
+    </form>
+
+    <div class="done-box" id="donebox"></div>
+
+    <p class="fine">Estimates, not binding offers. Nominal interest rates (Sollzins), ${c.basis}. The rates are worked out from ${when} for your type of loan. Which bank gives you which rate depends on your income, savings, residence status, SCHUFA and the property, and is confirmed in your personal comparison. ${c.costNote}</p>
+  </div>`;
+  $("#unlock").addEventListener("submit",e=>send(e,c));
+}
+
+function summary(c){
+  const lab=(id,v)=>{const s=STEPS[id];if(!s||!Array.isArray(s.options))return v;const o=s.options.find(o=>o.value===v);return o?o.label:v;};
+  const T={purchase:"Property purchase",refinance:"Refinancing",personal:"Personal loan"};
+  const m=[["stage","p_stage","Search stage"],["use",A.track==="refinance"?"r_use":"p_use","Use"],["residence","p_residence","Residence"],
+    ["employment","p_job","Employment"],["probationPassed",null,"Probation passed"],["selfEmployed2y",null,"Self-employed 2+ yrs"],
+    ["state",null,"State"],["propertyType",A.track==="refinance"?"r_type":"p_type","Property"],["price",null,"Price €"],
+    ["agentFee",null,"Agent %"],["equity",null,"Equity €"],["partner",null,"Partner"],["partnerIncome",null,"Partner net €"],
+    ["income",null,"Net income €"],["age",null,"Age"],["otherLoans",null,"Other loans €/mo"],["budget",null,"Budget €/mo"],
+    ["fixedEnds","r_end","Fixed rate ends"],["bank",null,"Current bank"],["value",null,"Value €"],["balance",null,"Balance €"],
+    ["currentPayment",null,"Current payment €/mo"],["purpose","k_purpose","Purpose"],["amount",null,"Amount €"],
+    ["term",null,"Term months"],["schufa","k_schufa","SCHUFA"]];
+  const L=["Track: "+T[A.track]];
+  m.forEach(([k,id,l])=>{ if(A[k]!=null&&A[k]!=="") L.push(`${l}: ${id?lab(id,A[k]):A[k]}`); });
+  L.push(`Loan (calc): ${Math.round(c.loan)} €`);
+  L.push("Shown: "+CONFIG.banks.map(b=>`${b.name} ${c.rates[b.tier]}% = ${Math.round(c.pay(c.rates[b.tier]))} €/mo`).join(" | "));
+  return L.join("\n");
+}
+
+function send(e,c){
+  e.preventDefault();
+  const f=e.target, err=$("#ue");
+  [...f.querySelectorAll("input")].forEach(i=>i.classList.remove("bad"));
+  const name=f.name.value.trim(), email=f.email.value.trim(), phone=f.phone.value.trim();
+  const bad=(el,msg)=>{ el.classList.add("bad"); el.focus(); err.textContent=msg; };
+  if(name.length<2) return bad(f.name,"Please enter your name.");
+  if((phone.match(/\d/g)||[]).length<7) return bad(f.phone,"Please enter a phone number we can reach you on.");
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad(f.email,"Please enter a valid email address.");
+  if(!f.consent.checked){ err.textContent="Please tick the first box so we can prepare and send your offers."; return; }
+  err.textContent="";
+  const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="One moment…";
+  const clean=Object.fromEntries(Object.entries(A).filter(([k])=>!k.startsWith("_")));
+  const data={"form-name":CONFIG.formName,"bot-field":f["bot-field"].value,track:A.track,name,email,phone,
+    consent:"yes",marketing:f.marketing.checked?"yes":"no",
+    consent_time:new Date().toISOString(), consent_version:CONFIG.consentVersion, page:location.href.split("?")[0],
+    consent_text:CONFIG.consentText, marketing_text:f.marketing.checked?CONFIG.marketingText:"",
+    summary:summary(c),answers:JSON.stringify(clean)};
+  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(data).toString()})
+    .then(r=>{ if(!r.ok) throw 0; reveal(name.split(" ")[0], phone, f.marketing.checked); })
+    .catch(()=>{ btn.disabled=false; btn.textContent="Show my offers";
+      err.innerHTML=`That didn't go through. Please try again, or call us on <a href="tel:+4917634498879">0176 34498879</a>.`; });
+}
+
+function reveal(first, phone, subscribed){
+  const board=$("#board"); board.classList.remove("locked"); board.classList.add("unlocked");
+  $("#unlock").remove();
+  const box=$("#donebox"); box.classList.add("show");
+  box.innerHTML=`<h3>Thanks, ${esc(first)}. Your offers are unlocked.</h3>
+    <p>${CONFIG.advisorName} will call you on ${esc(phone)} ${CONFIG.callPromise} to go through them and request the real offers from the banks. If you'd rather pick a time yourself, book a call now.</p>
+    ${subscribed?`<p style="font-size:15px;margin-top:-6px"><b>One more thing:</b> we've sent you an email to confirm your Interest Rate Update subscription. Please click the link in it.</p>`:""}
+    <div class="row"><a class="btn gold" href="${CONFIG.bookingUrl}" target="_blank" rel="noopener">Book a call</a>
+    <a class="btn line" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">Message us on WhatsApp</a></div>`;
+  board.scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+advisor();
+(function(){ const t=new URLSearchParams(location.search).get("track");
+  if(t && STEPS.start.options.some(o=>o.value===t)){ A.track=t; hist.push("start"); cur=STEPS.start.next(A); }
+  render(); })();
+</script>
+</body>
+</html>

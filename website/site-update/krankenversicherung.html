@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private health insurance check for expats | AR Finanz</title>
+<meta name="description" content="What would private health insurance cost you in Germany? Compare 23 insurers, pick your hospital, dental and deductible, and see what HanseMerkur, ARAG and others could charge you. Free, in English, Hindi or German.">
+<link rel="icon" href="/apple-touch-icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{
+    font-family:"Geist";
+    src:url("fonts/geist.woff2") format("woff2");
+    font-weight:100 900; font-style:normal; font-display:swap;
+  }
+  :root{
+    --navy:#003366;      /* brand */
+    --deep:#0A1E36;      /* panels */
+    --ink:#0F1E30;       /* text */
+    --slate:#5A6B80;     /* secondary text */
+    --line:#DCE3EC;
+    --mist:#EEF2F7;
+    --gold:#003366;      /* primary action = brand navy */
+    --tint:#F4F7FB;
+    --gold-ink:#7A4E00;
+    --green:#1F7A52;
+    --red:#B4321F;
+    --serif:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    --font:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{font-family:var(--font);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.5}
+  button,input,select{font:inherit;color:inherit}
+  button{cursor:pointer}
+  a{color:var(--navy)}
+  :focus-visible{outline:3px solid #F4A300;outline-offset:2px;border-radius:6px}
+
+  /* ---------- Frame ---------- */
+  .app{display:grid;grid-template-columns:minmax(300px,380px) 1fr;min-height:100vh}
+  aside{background:var(--tint);border-right:1px solid #E2E9F1;color:#4A5A6E;padding:34px 36px 30px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--navy)}
+  .brand img{display:block;height:58px;width:auto}
+  .brand .tag{font-size:13px;color:var(--slate);line-height:1.35;border-left:1px solid #D2DCE8;padding-left:14px}
+  .mark{width:40px;height:40px;border-radius:10px;background:var(--navy);border:1.5px solid rgba(244,163,0,.65);display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:-.3px;color:#fff}
+  .brand b{font-size:17px;font-weight:700;letter-spacing:-.2px}
+  .brand small{display:block;font-size:12.5px;color:#8FA3BA;font-weight:400}
+
+  .advisor{margin-top:44px;display:flex;gap:14px;align-items:center}
+  .photo{width:64px;height:64px;border-radius:50%;object-fit:cover;background:var(--navy);display:grid;place-items:center;font-weight:700;font-size:22px;color:#fff;flex:none;border:2px solid #fff;box-shadow:0 0 0 1px #D2DCE8}
+  .advisor p{margin:0;font-size:15px;line-height:1.4}
+  .advisor p strong{color:var(--ink);font-weight:600;display:block;font-size:16px}
+
+  .route{list-style:none;margin:46px 0 0;padding:0;position:relative}
+  .route::before{content:"";position:absolute;left:13px;top:14px;bottom:14px;width:2px;background:#DCE3EC}
+  .route li{display:flex;gap:16px;align-items:center;padding:11px 0;position:relative;color:#8A99AB;font-size:15.5px;transition:color .2s}
+  .route .dot{width:28px;height:28px;border-radius:50%;background:var(--tint);border:2px solid #C9D5E3;display:grid;place-items:center;font-size:12.5px;font-weight:700;flex:none;z-index:1}
+  .route li.now{color:var(--ink);font-weight:600}
+  .route li.now .dot{border-color:var(--navy);color:var(--navy);background:#fff}
+  .route li.done{color:#4A5A6E}
+  .route li.done .dot{background:var(--navy);border-color:var(--navy);color:#fff}
+
+  .proof{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:auto 0 26px;padding-top:28px}
+  .proof div{border-top:1px solid #DCE3EC;padding-top:12px}
+  .proof dt{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:-.03em;color:var(--ink);margin:0}
+  .proof dd{margin:2px 0 0;font-size:13px;color:var(--slate)}
+  .aside-foot{font-size:13.5px;line-height:1.55;color:var(--slate)}
+  .aside-foot a{color:var(--navy);text-decoration:none;font-weight:600}
+  .stars{color:#F4A300;letter-spacing:2px;margin-right:6px}
+  .aside-foot p{margin:0 0 10px}
+
+  /* Mobile top bar */
+  .mbar{display:none}
+
+  /* ---------- Main ---------- */
+  main{padding:72px clamp(24px,6vw,88px) 60px;display:flex;flex-direction:column;position:relative}
+  .dprog{position:absolute;left:0;right:0;top:0;height:4px;background:var(--mist)}
+  .dprog i{display:block;height:100%;width:4%;background:var(--gold);transition:width .35s ease}
+  .stagewrap{width:100%;max-width:600px}
+  .back{background:none;border:0;padding:6px 0;color:var(--slate);font-size:15px;margin-bottom:26px;display:inline-flex;gap:8px;align-items:center}
+  .back svg{width:16px;height:16px}
+  .back:hover{color:var(--navy)}
+  .back[hidden]{display:none}
+  .count{font-size:14px;color:var(--slate);margin:0 0 10px}
+  h1{font-family:var(--serif);font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.035em;font-weight:600;color:var(--navy);margin:0 0 12px;max-width:20ch}
+  .lead{color:var(--slate);margin:0 0 30px;max-width:52ch;font-size:16.5px}
+  .step{animation:in .22s ease-out}
+  @keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  /* Options as rows */
+  .opts{display:grid;gap:10px;max-width:520px}
+  .opts.two{grid-template-columns:1fr 1fr;max-width:600px}
+  .opt{display:flex;align-items:center;gap:16px;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:17px 18px;min-height:62px;transition:border-color .12s,background .12s}
+  .opt:hover{border-color:var(--navy)}
+  .opt .rad{width:20px;height:20px;border-radius:50%;border:2px solid #B5C1D0;flex:none;position:relative;transition:border-color .12s}
+  .opt.sel{border-color:var(--navy);background:#F2F6FB}
+  .opt.sel .rad{border-color:var(--navy)}
+  .opt.sel .rad::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--navy)}
+  .opt span{display:flex;flex-direction:column;line-height:1.3}
+  .opt .ico{width:44px;height:44px;border-radius:12px;background:var(--mist);display:grid;place-items:center;flex:none;color:var(--navy);transition:background .12s}
+  .opt .ico svg{width:24px;height:24px}
+  .opt:hover .ico,.opt.sel .ico{background:#E2EAF4}
+  .opts.big .opt{padding:18px 20px;min-height:80px}
+  .opts.big .rad{display:none}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--mist);font-size:14px;color:var(--slate);max-width:520px}
+  .trust b{color:var(--ink);font-weight:600}
+  .trust .st{color:var(--gold);letter-spacing:1.5px;margin-right:4px}
+  .opt b{font-weight:600;font-size:16.5px}
+  .opt small{color:var(--slate);font-size:14px;margin-top:3px}
+
+  /* Number input */
+  .numrow{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;max-width:560px}
+  .num{flex:1;min-width:240px;position:relative;border-bottom:2px solid var(--line);transition:border-color .15s}
+  .num:focus-within{border-color:var(--navy)}
+  .num input{width:100%;border:0;outline:none;background:transparent;font-size:clamp(34px,4.6vw,46px);font-weight:600;letter-spacing:-.02em;padding:6px 90px 8px 0;color:var(--navy)}
+  .num input::placeholder{color:#C3CDD9}
+  .num .unit{position:absolute;right:0;bottom:16px;font-size:18px;color:var(--slate);font-weight:500}
+  .btn{border:0;border-radius:12px;padding:16px 28px;font-weight:700;font-size:16px;background:var(--navy);color:#fff;transition:background .15s,opacity .15s}
+  .btn:hover{background:#0B4683}
+  .btn:disabled{opacity:.35;cursor:not-allowed}
+  .btn.gold{background:var(--navy);color:#fff}
+  .btn.gold:hover{background:#0B4683}
+  .btn.line{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+  .help{font-size:14px;color:var(--slate);margin-top:14px;max-width:52ch}
+  .err{font-size:14px;color:var(--red);margin-top:10px;min-height:20px}
+  select.sel{font-size:20px;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;min-width:280px}
+
+  .note{border-left:3px solid var(--navy);background:var(--tint);padding:18px 20px;border-radius:0 12px 12px 0;margin:0 0 26px;max-width:560px}
+  .note p{margin:0;color:#3B4A5C}
+
+  /* Loading */
+  .checks{list-style:none;padding:0;margin:8px 0 0;max-width:460px}
+  .checks li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--mist);color:#A4B0BF;transition:color .25s}
+  .checks li.done,.checks li.run{color:var(--ink)}
+  .checks .c{width:22px;height:22px;border-radius:50%;border:2px solid #C8D2DE;flex:none;display:grid;place-items:center}
+  .checks li.run .c{border-color:var(--navy);border-right-color:transparent;animation:spin .7s linear infinite}
+  .checks li.done .c{background:var(--navy);border-color:var(--navy)}
+  .checks li.done .c::after{content:"";width:8px;height:4px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- Results ---------- */
+  .res{max-width:720px}
+  .facts{display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:0;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;margin:6px 0 30px}
+  .facts div{padding:16px 18px;border-right:1px solid var(--line)}
+  .facts div:last-child{border-right:0;background:var(--navy);color:#fff}
+  .facts span{display:block;font-size:13.5px;color:var(--slate)}
+  .facts div:last-child span{color:#B9CBE0}
+  .facts b{font-size:21px;font-weight:700;letter-spacing:-.01em}
+
+  .board{border-radius:20px;background:var(--navy);color:#fff;padding:26px 26px 10px;position:relative;overflow:hidden}
+  .board-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+  .board-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:-.02em}
+  .board-head p{margin:0;color:#8FA3BA;font-size:14px}
+  .rows{width:100%;border-collapse:collapse}
+  .rows th{font-size:13.5px;font-weight:500;color:#8FA3BA;text-align:right;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .rows th:first-child{text-align:left}
+  .rows td{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.08);text-align:right;font-size:22px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+  .rows tr:last-child td{border-bottom:0}
+  .rows td:first-child{text-align:left;font-size:18px;font-weight:600;letter-spacing:0;white-space:normal}
+  .rows td:first-child small{display:block;font-size:13.5px;font-weight:400;color:#8FA3BA;margin-top:2px}
+  .rows td .sub{display:block;font-size:12.5px;font-weight:500;color:#8FA3BA;letter-spacing:0}
+  .rows td.delta{font-size:15px}
+  .up{color:#FF9B85}.down{color:#7FD8A8}
+  .val{transition:filter .9s ease, opacity .9s ease}
+  .locked .val{filter:blur(9px);opacity:.75;user-select:none}
+  .lockbar{display:flex;align-items:center;gap:10px;font-size:14px;color:#C9D5E3;padding:14px 0 18px}
+  .lockbar svg{width:16px;height:16px;flex:none}
+  .unlocked .lockbar{display:none}
+  .more{font-size:14px;color:#8FA3BA;padding:4px 0 18px}
+
+  .unlock{margin-top:22px;border:1.5px solid var(--line);border-radius:20px;padding:26px}
+  .unlock h3{margin:0 0 6px;font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.025em;color:var(--navy)}
+  .unlock>p{margin:0 0 20px;color:var(--slate);max-width:56ch}
+  .grid3{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .grid3 .wide{grid-column:1/-1}
+  .fld label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+  .fld input{width:100%;font-size:17px;padding:14px 15px;border:1.5px solid var(--line);border-radius:11px;outline:none;background:#fff}
+  .fld input:focus{border-color:var(--navy)}
+  .fld input.bad{border-color:var(--red)}
+  .tick{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#3B4A5C;margin:16px 0 0;line-height:1.45}
+  .tick input{width:19px;height:19px;margin-top:1px;flex:none;accent-color:var(--navy)}
+  .tick.news{border:1.5px solid #D6E2F0;background:var(--tint);border-radius:12px;padding:14px 16px;margin-top:14px;cursor:pointer}
+  .tick.news b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+  .tick.news small{display:block;margin-top:8px;font-size:12px;color:var(--slate);line-height:1.45}
+  .unlock .btn{margin-top:20px;width:100%;font-size:17px;padding:18px}
+  .safe{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--slate);margin-top:14px}
+  .safe span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:7px;vertical-align:1px}
+
+  .done-box{display:none;margin-top:22px;border-radius:20px;background:#F2F6FB;padding:26px}
+  .unlocked ~ .done-box,.done-box.show{display:block}
+  .done-box h3{margin:0 0 8px;color:var(--navy);font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.025em}
+  .done-box p{margin:0 0 18px;color:#3B4A5C;max-width:58ch}
+  .done-box .row{display:flex;gap:10px;flex-wrap:wrap}
+  .done-box a{text-decoration:none}
+
+  .fine{font-size:12.5px;color:var(--slate);margin:18px 0 0;max-width:72ch;line-height:1.55}
+
+  footer{margin-top:auto;padding-top:48px;font-size:13px;color:var(--slate)}
+  footer a{color:var(--slate)}
+
+  /* ---------- Mobile ---------- */
+  @media (max-width:900px){
+    .app{grid-template-columns:1fr}
+    aside{display:none}
+    .mbar{display:block;position:sticky;top:0;z-index:10;background:#fff;color:var(--ink);border-bottom:1px solid #E6ECF3}
+    .mbar .top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+    .mbar .brand b{font-size:16px}
+    .mbar .mark{width:34px;height:34px;font-size:13px}
+    .mbar a.call{color:var(--navy);font-size:14px;font-weight:600;text-decoration:none;border:1px solid #C9D5E3;border-radius:99px;padding:6px 12px}
+    .mbar .chap{display:flex;justify-content:space-between;font-size:13px;color:var(--slate);padding:0 18px 8px}
+    .mbar .chap b{color:var(--ink);font-weight:600}
+    .mbar .bar{height:3px;background:#E6ECF3}
+    .mbar .bar i{display:block;height:100%;background:var(--navy);width:4%;transition:width .3s}
+    main{padding:26px 20px 40px}
+    .dprog{display:none}
+    .opts.two{grid-template-columns:1fr}
+    .grid3{grid-template-columns:1fr}
+    .board{padding:20px 18px 6px;border-radius:16px}
+    .rows td{font-size:18px;padding:16px 0}
+    .rows td:first-child{font-size:16px}
+    .rows .hide-m{display:none}
+    .facts{grid-template-columns:1fr 1fr}
+    .facts div{border-bottom:1px solid var(--line)}
+    .facts div:last-child{grid-column:1/-1}
+    .unlock{padding:20px}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  /* Health check additions */
+  .rows td+td,.rows th+th{padding-left:22px}
+  .cover{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:6px 8px}
+  .cover li{font-size:13px;color:#DCE5EF;background:rgba(255,255,255,.08);border-radius:99px;padding:4px 11px}
+  .more b{color:#fff;font-weight:600}
+  @media (max-width:760px){ .rows td+td,.rows th+th{padding-left:10px} .rows td:first-child small{font-size:12.5px} .cover li{font-size:12px} }
+
+  .pickcell{width:1%;text-align:right}
+  .locked .pickcell,.locked .choose{display:none}
+  .choose{font:inherit;font-size:14px;font-weight:600;color:var(--navy);background:#fff;border:0;border-radius:99px;padding:9px 16px;cursor:pointer;white-space:nowrap}
+  .choose:hover{background:#E6EDF5}.choose:focus-visible{outline:2px solid #fff;outline-offset:2px}
+  .choose:disabled{cursor:default;opacity:.55}.choose.on{background:#7FD8A8;color:#04331C;opacity:1}
+  .rows tr.chosen td{background:rgba(127,216,168,.10)}
+  @media (max-width:760px){ .choose{padding:8px 12px;font-size:13px} }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <aside aria-label="Your progress">
+    <a class="brand" href="/"><img src="assets/logo-navy.png" alt="AR Finanz"><span class="tag">Arenja &amp; Raj Finanz<br>Health insurance for expats in Germany</span></a>
+
+    <div class="advisor" id="advisor"></div>
+
+    <ol class="route" id="route"></ol>
+
+    <dl class="proof">
+      <div><dt>23</dt><dd>private insurers compared</dd></div>
+      <div><dt>400+</dt><dd>expat clients advised</dd></div>
+    </dl>
+
+    <div class="aside-foot">
+      <p><a href="https://share.google/mY4TL6cUl56DhwtXn" target="_blank" rel="noopener"><span class="stars">★★★★★</span>Reviews on Google</a></p>
+      <p>Prefer to talk? <a href="tel:+4917634498879">0176 34498879</a></p>
+      <p>Arenja &amp; Raj Finanz GmbH, licensed insurance broker under §34d GewO</p>
+    </div>
+  </aside>
+
+  <div>
+    <div class="mbar">
+      <div class="top">
+        <a class="brand" href="/"><img src="assets/logo-navy.png" alt="AR Finanz" style="height:34px"></a>
+        <a class="call" href="tel:+4917634498879">Call us</a>
+      </div>
+      <div class="chap"><b id="mchap">About you</b></div>
+      <div class="bar"><i id="mbar"></i></div>
+    </div>
+
+    <main>
+      <div class="dprog" aria-hidden="true"><i id="dbar"></i></div>
+      <div class="stagewrap">
+        <button class="back" id="back" type="button" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg>Back
+        </button>
+        <div id="stage"></div>
+      </div>
+      <footer>
+        <a href="/imprint/">Impressum</a> &nbsp; <a href="/privacy/">Privacy</a>
+      </footer>
+    </main>
+  </div>
+</div>
+
+<!-- Static copy of the form for Netlify's form detection. Keep names in sync with the script. -->
+<form name="health-check" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field"><input name="track"><input name="name"><input name="email"><input name="phone">
+  <input name="consent"><input name="marketing"><input name="consent_time"><input name="consent_version"><input name="page"><textarea name="consent_text"></textarea><textarea name="marketing_text"></textarea><textarea name="summary"></textarea><textarea name="answers"></textarea>
+</form>
+
+<form name="health-check-choice" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field"><input name="name"><input name="email"><input name="phone"><input name="chosen_insurer"><input name="chosen_premium"><input name="chosen_cover"><input name="page"><textarea name="summary"></textarea><textarea name="answers"></textarea>
+</form>
+
+<script>
+/* =========================================================
+   SETTINGS
+   ========================================================= */
+const CONFIG = {
+  advisorName: "Mayur",
+  advisorRole: "Your insurance advisor",
+  advisorPhoto: "img/mayur.jpg",
+  languages: "English, Hindi and German",
+  bookingUrl: "https://outlook.office.com/book/ArenjaRaj@arfinanz.de/",
+  whatsapp: "4917634498879",
+  formName: "health-check",
+  choiceFormName: "health-check-choice",   // second notification when the client picks one of the three offers
+  callPromise: "within one business day",
+  consentVersion: "2026-12-07",
+  consentText: "I agree that Arenja & Raj Finanz GmbH uses my answers and contact details to prepare health insurance offers for me, and contacts me by phone, email and WhatsApp about this request. I can withdraw this consent at any time by email to info@arfinanz.de.",
+  marketingText: "Yes, send me new offers and money tips for expats in Germany, including the weekly Interest Rate Update, by email from Arenja & Raj Finanz GmbH. I can unsubscribe at any time with the link in every email or by writing to info@arfinanz.de.",
+
+  // Official values for 2027
+  threshold: 84150,          // Versicherungspflichtgrenze (JAEG) 2027
+  thresholdKept: 80550,      // JAEG for people already private on 31.12.2026
+  bbg: 76500,                // Beitragsbemessungsgrenze KV/PV 2027
+  gkvRate: 0.1978,           // total GKV + PV rate used by softfair (average Zusatzbeitrag, childless)
+  employerCap: 670,          // approx. maximum employer subsidy per month in 2027 (KV + PV)
+
+  employedSickPay: 100,     // €/day sick pay we include for employees (Krankentagegeld from day 43)
+  insurers: {HM:"HanseMerkur",AR:"ARAG",UN:"Universa",RV:"R+V",MV:"Münchener Verein",CO:"Continentale",WW:"Württembergische",
+    HA:"Hallesche",NB:"Nürnberger",LK:"LKH",SI:"Signal Iduna",DK:"DKV",SD:"SDK",AX:"AXA",AO:"Alte Oldenburger",GO:"Gothaer",
+    CC:"Concordia",DR:"Deutscher Ring",VK:"Versicherungskammer Bayern",UK:"Union Krankenversicherung",AZ:"Allianz",IN:"INTER",BA:"Barmenia"}
+};
+
+/* Monthly premiums measured in the softfair comparison (23 insurers, 7 Dec 2026, start 2027).
+   adult/civil: per age, premiums of the 3 cheapest insurers. Baseline = two-bed room + chief physician,
+   dental 60 %, deductible up to 1,000 €, sick pay 95 €/day. grid: per hospital_dental_deductible the factors (f),
+   the 3 cheapest insurers (n) and their deductible (sb, -1 = unknown). kidgrid: factors for children.
+   civil = Beamte with Beihilfe (Bund, 50 %), civil70 = factor with 70 % Beihilfe, civilKid = child of a Beamter.
+   Includes long-term care and the 10 % statutory surcharge. Rebuild with the scripts in /pkv when you recalibrate. */
+const MODEL = {"adult":{"21":[326,333,422],"25":[365,371,474],"30":[416,418,525],"35":[471,475,580],"40":[532,548,648],"45":[604,636,732],"50":[690,738,808],"55":[783,850,1029],"60":[1100,1199,1220]},"grid":{"mehr_60_1000":{"f":[0.913,1.0,0.958],"n":["HM","AR","SI"],"sb":[1000,900,480]},"mehr_60_300":{"f":[1.118,1.188,1.022],"n":["HM","AR","UN"],"sb":[0,300,300]},"mehr_60_0":{"f":[1.118,1.288,1.098],"n":["HM","AR","HA"],"sb":[0,0,0]},"mehr_80_1000":{"f":[0.913,1.0,0.958],"n":["HM","AR","SI"],"sb":[1000,900,480]},"mehr_80_300":{"f":[1.118,1.188,1.038],"n":["HM","AR","UN"],"sb":[0,300,300]},"mehr_80_0":{"f":[1.118,1.288,1.48],"n":["HM","AR","HA"],"sb":[0,0,0]},"mehr_90_1000":{"f":[1.157,1.44,1.262],"n":["SI","WW","UN"],"sb":[480,960,1000]},"mehr_90_300":{"f":[1.63,1.767,1.478],"n":["HM","UN","AR"],"sb":[0,300,300]},"mehr_90_0":{"f":[1.63,1.877,1.606],"n":["HM","AR","AZ"],"sb":[0,0,0]},"zwei_60_1000":{"f":[1.0,1.0,1.0],"n":["HM","AR","UN"],"sb":[1000,900,600]},"zwei_60_300":{"f":[1.193,1.197,1.09],"n":["AR","HM","UN"],"sb":[300,0,300]},"zwei_60_0":{"f":[1.203,1.288,1.386],"n":["HM","AR","HA"],"sb":[0,0,0]},"zwei_80_1000":{"f":[1.0,1.0,1.0],"n":["HM","AR","UN"],"sb":[1000,900,600]},"zwei_80_300":{"f":[1.193,1.197,1.106],"n":["AR","HM","UN"],"sb":[300,0,300]},"zwei_80_0":{"f":[1.203,1.288,1.48],"n":["HM","AR","HA"],"sb":[0,0,0]},"zwei_90_1000":{"f":[1.493,1.517,1.264],"n":["SI","UN","AR"],"sb":[960,1000,900]},"zwei_90_300":{"f":[1.715,1.767,1.478],"n":["HM","UN","AR"],"sb":[0,300,300]},"zwei_90_0":{"f":[1.715,1.877,1.606],"n":["HM","AR","AZ"],"sb":[0,0,0]},"ein_60_1000":{"f":[1.0,1.0,1.196],"n":["HM","AR","WW"],"sb":[1000,900,960]},"ein_60_300":{"f":[1.193,1.197,1.324],"n":["AR","HM","CO"],"sb":[300,0,300]},"ein_60_0":{"f":[1.203,1.288,1.544],"n":["HM","AR","AX"],"sb":[0,0,0]},"ein_80_1000":{"f":[1.0,1.0,1.23],"n":["HM","AR","CO"],"sb":[1000,900,600]},"ein_80_300":{"f":[1.193,1.197,1.324],"n":["AR","HM","CO"],"sb":[300,0,300]},"ein_80_0":{"f":[1.203,1.288,1.606],"n":["HM","AR","AZ"],"sb":[0,0,0]},"ein_90_1000":{"f":[1.524,1.519,1.296],"n":["UN","AR","WW"],"sb":[1000,900,960]},"ein_90_300":{"f":[1.715,1.767,1.478],"n":["HM","UN","AR"],"sb":[0,300,300]},"ein_90_0":{"f":[1.715,1.877,1.606],"n":["HM","AR","AZ"],"sb":[0,0,0]}},"kids":{"young":[115,117,121],"teen":[138,145,170]},"kidgrid":{"mehr_60_1000":[0.93,0.932,0.901],"mehr_60_300":[1.165,1.263,1.031],"mehr_60_0":[1.165,1.403,1.137],"mehr_80_1000":[0.878,1.0,0.941],"mehr_80_300":[1.165,1.263,1.053],"mehr_80_0":[1.443,1.59,1.736],"mehr_90_1000":[1.22,1.616,1.367],"mehr_90_300":[1.882,2.074,1.669],"mehr_90_0":[1.882,2.228,1.848],"zwei_60_1000":[1.0,1.0,1.0],"zwei_60_300":[1.27,1.325,1.289],"zwei_60_0":[1.443,1.59,1.777],"zwei_80_1000":[1.0,1.0,1.0],"zwei_80_300":[1.27,1.276,1.148],"zwei_80_0":[1.284,1.403,1.672],"zwei_90_1000":[1.69,1.724,1.37],"zwei_90_300":[1.348,1.744,1.942],"zwei_90_0":[2.001,2.228,1.848],"ein_60_1000":[1.052,1.12,1.14],"ein_60_300":[1.27,1.276,1.454],"ein_60_0":[1.284,1.403,1.762],"ein_80_1000":[1.0,1.0,1.322],"ein_80_300":[1.27,1.333,1.57],"ein_80_0":[1.284,1.403,1.848],"ein_90_1000":[1.734,1.727,1.414],"ein_90_300":[2.001,2.074,1.669],"ein_90_0":[1.617,2.145,2.157]},"civil":{"25":[270,303,305],"30":[285,322,322],"35":[300,334,336],"40":[321,353,354],"45":[349,380,382],"50":[386,411,419]},"civilV":{"base":{"f":[1.0,1.0,1.0],"n":["CO","CC","HA"],"sb":[-1,0,0]},"mehr":{"f":[0.954,0.935,0.941],"n":["CO","AZ","DK"],"sb":[-1,500,300]},"ein":{"f":[1.025,1.006,1.022],"n":["CO","HM","HA"],"sb":[-1,0,0]},"sb0":{"f":[1.13,1.0,1.006],"n":["CC","HA","HM"],"sb":[0,0,0]}},"civil70":0.747,"civilKid":[42,42,43]};
+
+/* =========================================================
+   QUESTIONS
+   ========================================================= */
+const CHAPTERS = ["About you","Your cover","Your offers"];
+const ICONS={
+  brief:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3.5" y="7.5" width="17" height="12" rx="2"/><path d="M9 7.5V5.5h6v2"/><path d="M3.5 12.5h17"/></svg>',
+  laptop:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="5" y="5.5" width="14" height="10" rx="1.5"/><path d="M3 18.5h18"/></svg>',
+  shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3.5 5 6v5.5c0 4.2 3 7.6 7 9 4-1.4 7-4.8 7-9V6z"/></svg>',
+  more:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="6" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="18" cy="12" r="1.2"/></svg>'
+};
+const fmt=n=>n.toLocaleString("en-GB");
+const STEPS = {
+  start:{ type:"choice", key:"track", ch:0, hello:true,
+    q:"Check what private health insurance would cost you",
+    lead:"We compare 23 German insurers for you. Answer a few questions to see three offers and what you'd save. It takes about a minute and is free.",
+    options:[
+      {label:"I'm employed", sub:"Salaried job in Germany", value:"employed", ico:"brief"},
+      {label:"I'm self-employed", sub:"Freelancer, founder, managing director of my own company", value:"self", ico:"laptop"},
+      {label:"I'm a civil servant", sub:"Beamter, with Beihilfe", value:"civil", ico:"shield"},
+      {label:"Something else", sub:"Student, job seeker, retired", value:"other", ico:"more"}
+    ], big:true, trust:true,
+    next:a=>({employed:"e_income",self:"s_income",civil:"age",other:"otherNote"})[a.track] },
+
+  e_income:{ type:"number", key:"salary", ch:0, unit:"€ / year", min:10000, max:2000000, ph:"90,000",
+    q:"What is your gross yearly salary?",
+    lead:`Before tax, including bonuses you get every year. From 2027 you can go private above ${fmt(CONFIG.threshold)} €.`,
+    next:a=>a.salary>=CONFIG.threshold?"current":"e_below" },
+  e_below:{ type:"choice", key:"belowPlan", ch:0, q:"You're below the 2027 limit for private cover",
+    lead:`Employees can switch from ${fmt(CONFIG.threshold)} € a year. If you're already private before 2027, ${fmt(CONFIG.thresholdKept)} € is enough to stay. There are still good options.`,
+    options:[{label:"I'm already privately insured", value:"alreadyPrivate"},
+             {label:"I expect a raise or new job soon", value:"raise"},
+             {label:"Show me top-ups for public insurance", sub:"Dental, hospital, travel", value:"topup"}],
+    next:a=>a.belowPlan==="topup"?"topupNote":"current" },
+  topupNote:{ type:"note", q:"Top-ups are the smart move for you.",
+    text:"With public insurance you can still get private-level care for a few euros a month: a private room and chief physician in hospital, better dental cover, and travel cover for trips home. Leave your details at the end and we'll put together the best options.",
+    next:"age" },
+
+  s_income:{ type:"number", key:"profit", ch:0, unit:"€ / year", min:0, max:5000000, ph:"70,000",
+    q:"What is your yearly profit before tax?",
+    lead:"Public insurance charges self-employed people a share of their profit. We use this to show what you'd save.",
+    next:"current" },
+
+  current:{ type:"choice", key:"current", ch:0, q:"How are you insured today?", two:true,
+    options:[{label:"Public insurance", sub:"TK, AOK, Barmer and others", value:"gkv"},
+             {label:"Private insurance", value:"pkv"},
+             {label:"Expat or travel insurance", sub:"For example when you just arrived", value:"expat"},
+             {label:"Not insured in Germany yet", value:"none"}],
+    next:"age" },
+
+  age:{ type:"number", key:"age", ch:0, unit:"years", min:18, max:75, ph:"32",
+    q:"How old are you?", lead:"Premiums are set by your age when you join. The younger you start, the lower it stays.",
+    next:"kids" },
+
+  kids:{ type:"choice", key:"kids", ch:1, q:"Should children be insured too?", two:true,
+    lead:"In private insurance every child gets its own small contract.",
+    options:[{label:"No children", value:0},{label:"1 child", value:1},{label:"2 children", value:2},{label:"3 or more", value:3}],
+    next:a=>a.kids>0?"kidAge":"mode" },
+  kidAge:{ type:"choice", key:"kidAge", ch:1, q:a=>a.kids>1?"How old are the children?":"How old is your child?", two:true,
+    options:[{label:"Under 15", value:"young"},{label:"15 or older", sub:"Until they finish school or studies", value:"teen"}],
+    next:"mode" },
+
+  mode:{ type:"choice", key:"mode", ch:1, q:"How do you want to set up your cover?",
+    lead:"Most people go with our recommendation. You can also pick each part yourself.",
+    options:[{label:"Use your recommendation", sub:"Two-bed room with chief physician, good dental, small deductible", value:"rec"},
+             {label:"I'll choose myself", sub:"Hospital, dental and deductible", value:"custom"}],
+    next:a=>{ if(a.mode==="rec"){ a.hosp="zwei"; a.dental=a.track==="civil"?"60":"80"; a.ded="300"; return a.track==="self"?"sickpay":"startWhen"; } return "hosp"; } },
+  hosp:{ type:"choice", key:"hosp", ch:1, q:"What do you want in hospital?",
+    options:[{label:"Single room and chief physician", sub:"Your own room, treated by the head doctor", value:"ein"},
+             {label:"Two-bed room and chief physician", sub:"The most popular choice", value:"zwei"},
+             {label:"Standard room", sub:"Like public insurance, lowest price", value:"mehr"}],
+    next:a=>a.track==="civil"?"ded":"dental" },
+  dental:{ type:"choice", key:"dental", ch:1, q:"How much dental cover do you want?",
+    lead:"How much of the cost of crowns, implants and treatment the insurer pays.",
+    options:[{label:"Top: 90 % or more", sub:"Implants and crowns almost fully covered", value:"90"},
+             {label:"High: 80 % or more", sub:"Our usual recommendation", value:"80"},
+             {label:"Standard: 60 % or more", sub:"Lowest price", value:"60"}],
+    next:"ded" },
+  ded:{ type:"choice", key:"ded", ch:1, q:"How much would you pay yourself each year?",
+    lead:"A deductible lowers your premium. You only pay it in years when you see a doctor.",
+    options:[{label:"Nothing", sub:"Every bill is covered", value:"0"},
+             {label:"Up to 300 € a year", value:"300"},
+             {label:"Up to 1,000 € a year", sub:"Lowest premium, good if you're rarely ill", value:"1000"}],
+    next:a=>a.track==="self"?"sickpay":"startWhen" },
+
+  sickpay:{ type:"choice", key:"sickpay", ch:1, q:"How much sick pay do you need?",
+    lead:"Self-employed people get no sick pay from anyone else. This is paid per day you can't work, from day 43.",
+    options:[{label:"100 € a day", value:100},{label:"150 € a day", value:150},{label:"200 € a day", value:200},{label:"No sick pay", value:0}],
+    two:true, next:"startWhen" },
+
+  startWhen:{ type:"choice", key:"start", ch:1, q:"When should your new cover start?", two:true,
+    options:[{label:"As soon as possible", value:"asap"},{label:"Within 3 months", value:"3m"},
+             {label:"Later this year", value:"later"},{label:"I'm just comparing", value:"comparing"}],
+    next:"loading" },
+
+  otherNote:{ type:"note", q:"Let's look at your case together.",
+    text:"Students, job seekers and retirees have special rules, and sometimes private insurance is cheaper than you'd think, sometimes it isn't allowed at all. Leave your details at the end and we'll tell you exactly what applies to you.",
+    next:"age" },
+
+  loading:{ type:"loading" }, result:{ type:"result" }
+};
+
+/* =========================================================
+   ENGINE
+   ========================================================= */
+const $=s=>document.querySelector(s);
+const stage=$("#stage"), back=$("#back");
+const A={}; const hist=[]; let cur="start";
+const eur=n=>new Intl.NumberFormat("en-GB",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(Math.round(n));
+const R=v=>typeof v==="function"?v(A):v;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function advisor(){
+  const ph=CONFIG.advisorPhoto
+    ?`<img class="photo" src="${CONFIG.advisorPhoto}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo',textContent:'${CONFIG.advisorName[0]}'}))">`
+    :`<div class="photo">${CONFIG.advisorName[0]}</div>`;
+  $("#advisor").innerHTML=`${ph}<p><strong>${CONFIG.advisorName}</strong>${CONFIG.advisorRole}. Speaks ${CONFIG.languages}.</p>`;
+}
+
+function chapters(){
+  let ch=(STEPS[cur]&&STEPS[cur].ch);
+  if(ch==null){ for(let i=hist.length-1;i>=0;i--){ if(STEPS[hist[i]].ch!=null){ch=STEPS[hist[i]].ch;break;} } ch=ch||0; }
+  if(cur==="loading"||cur==="result") ch=CHAPTERS.length-1;
+  $("#route").innerHTML=CHAPTERS.map((t,i)=>`<li class="${i<ch?"done":i===ch?"now":""}"><span class="dot">${i<ch?"✓":i+1}</span>${t}</li>`).join("");
+  $("#mchap").textContent=CHAPTERS[ch];
+  const total=A.track==="self"?8:7;
+  const p=cur==="start"?0.04:(cur==="loading"||cur==="result")?1:Math.min(.95,hist.length/(total+1));
+  $("#mbar").style.width=(p*100)+"%"; $("#dbar").style.width=(p*100)+"%";
+}
+
+function go(id,push=true){ if(push) hist.push(cur); cur=id; render(); }
+back.addEventListener("click",()=>{ if(hist.length){ cur=hist.pop(); render(); } });
+
+function render(){
+  const s=STEPS[cur];
+  back.hidden=!hist.length||cur==="loading"||cur==="result";
+  chapters(); window.scrollTo({top:0});
+  if(s.type==="loading") return loading();
+  if(s.type==="result") return result();
+  let h=`<div class="step">`;
+  if(s.type==="note"){
+    h+=`<h1>${s.q}</h1><div class="note"><p>${s.text}</p></div><button class="btn" id="cont" type="button">Continue</button></div>`;
+    stage.innerHTML=h; $("#cont").onclick=()=>go(R(s.next)); $("#cont").focus(); return;
+  }
+  h+=`<h1>${R(s.q)}</h1>${s.lead?`<p class="lead">${R(s.lead)}</p>`:`<div style="height:18px"></div>`}`;
+  if(s.type==="choice"){
+    h+=`<div class="opts ${s.two?"two":""} ${s.big?"big":""}" role="radiogroup">`+s.options.map((o,i)=>
+      `<button type="button" role="radio" aria-checked="${A[s.key]===o.value}" class="opt ${A[s.key]===o.value&&cur!=="start"?"sel":""}" data-i="${i}">
+        <i class="rad"></i>${o.ico?`<i class="ico">${ICONS[o.ico]}</i>`:""}<span><b>${o.label}</b>${o.sub?`<small>${o.sub}</small>`:""}</span></button>`).join("")+`</div>`;
+    if(s.trust) h+=`<div class="trust"><span><span class="st">★★★★★</span><b>5-star</b> reviews on Google</span><span><b>23</b> insurers compared</span><span>Licensed under <b>§34d</b></span></div>`;
+  }
+  if(s.type==="number"){
+    const v=A[s.key]!=null?Number(A[s.key]).toLocaleString("en-GB"):"";
+    h+=`<form id="nf" novalidate><div class="numrow"><label class="num"><input id="ni" inputmode="numeric" autocomplete="off" placeholder="${s.ph||""}" value="${v}" aria-label="${esc(R(s.q))}"><span class="unit">${s.unit||""}</span></label>
+      <button class="btn" id="nb" ${v===""?"disabled":""}>Continue</button></div></form><div class="err" id="ne" role="alert"></div>`;
+  }
+  stage.innerHTML=h+`</div>`;
+  if(s.type==="choice"){
+    stage.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+      const o=s.options[+b.dataset.i]; A[s.key]=o.value;
+      if(s.key==="track") hist.length=0;
+      stage.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel")); b.classList.add("sel");
+      setTimeout(()=>go(R(s.next)),160);
+    });
+  }
+  if(s.type==="number"){
+    const i=$("#ni"), b=$("#nb"), e=$("#ne");
+    i.oninput=()=>{ const d=i.value.replace(/\D/g,""); i.value=d?Number(d).toLocaleString("en-GB"):""; b.disabled=!d; e.textContent=""; };
+    $("#nf").onsubmit=ev=>{ ev.preventDefault(); if(!i.value) return;
+      const n=Number(i.value.replace(/\D/g,""));
+      if(n<s.min||n>s.max){ e.textContent=`Please enter a number between ${fmt(s.min)} and ${fmt(s.max)}.`; return; }
+      A[s.key]=n; go(R(s.next)); };
+    setTimeout(()=>i.focus(),30);
+  }
+}
+
+function loading(){
+  const L=["Comparing 23 private insurers","Applying your age and job","Working out what you'd save","Preparing your offers"];
+  stage.innerHTML=`<div class="step"><h1>One moment, we're comparing insurers for you.</h1><div style="height:14px"></div>
+    <ul class="checks">${L.map(t=>`<li><i class="c"></i>${t}</li>`).join("")}</ul></div>`;
+  const li=[...stage.querySelectorAll("li")]; let k=0;
+  (function t(){ if(k>0){li[k-1].className="done";} if(k<li.length){li[k].className="run";k++;setTimeout(t,650);} else setTimeout(()=>go("result",false),300); })();
+}
+
+/* ---------- Maths ---------- */
+function interp(T, age){
+  const ages=Object.keys(T).map(Number).sort((x,y)=>x-y), lo=ages[0], hi=ages[ages.length-1];
+  if(age<=lo) return T[lo].map(v=>v*Math.max(.9,1-(lo-age)*0.015));
+  if(age>=hi) return T[hi].map(v=>v*(1+(age-hi)*0.045));
+  for(let k=0;k<ages.length-1;k++){ const a1=ages[k], a2=ages[k+1];
+    if(age>=a1&&age<=a2){ const t=(age-a1)/(a2-a1); return T[a1].map((v,i)=>v+(T[a2][i]-v)*t); } }
+}
+const covKey=()=>`${A.hosp||"zwei"}_${A.dental||"80"}_${A.ded||"300"}`;
+// sick pay: price per € of daily benefit, rises with age (measured: 0.34 at 30, 0.44 at 40)
+const ktRate=age=>Math.min(.8,Math.max(.25,.34+.01*(age-30)));
+
+function calc(){
+  const age=A.age, kids=+A.kids||0, key=covKey();
+  let adult, child, names, sbs;
+  if(A.track==="civil"){
+    const V=MODEL.civilV, h=A.hosp||"zwei", d=A.ded||"300";
+    const hf=h==="zwei"?[1,1,1]:V[h].f;
+    const df=d==="1000"?[1,1,1]:d==="0"?V.sb0.f:V.sb0.f.map(x=>1+(x-1)/2);
+    const pickV=h!=="zwei"?V[h]:d==="0"?V.sb0:V.base;
+    names=pickV.n; sbs=pickV.sb;
+    adult=interp(MODEL.civil,age).map((v,i)=>v*hf[i]*df[i]*(kids>=2?MODEL.civil70:1));
+    child=MODEL.civilKid.map((v,i)=>v*hf[i]*df[i]);
+  } else {
+    const damp=Math.max(.6,Math.min(1.15,1-0.013*(age-30)));
+    const g=MODEL.grid[key];
+    names=g.n; sbs=g.sb;
+    adult=interp(MODEL.adult,age).map((v,i)=>v*(1+(g.f[i]-1)*damp));
+    const kt=A.track==="self"?(A.sickpay??100):CONFIG.employedSickPay;
+    adult=adult.map(v=>v+(kt-95)*ktRate(age));
+    child=MODEL.kids[A.kidAge==="teen"?"teen":"young"].map((v,i)=>v*MODEL.kidgrid[key][i]);
+  }
+  let total=adult.map((v,i)=>v+kids*child[i]);
+  // sort the three offers by price, keeping each insurer with its premium
+  let offers=total.map((v,i)=>({v,n:names[i],sb:sbs[i]})).sort((x,y)=>x.v-y.v);
+  total=offers.map(o=>o.v);
+  let own=total.slice(), employer=null, gkv=null, gkvLabel="";
+  if(A.track==="employed"){
+    employer=total.map(v=>Math.min(v/2,CONFIG.employerCap));
+    own=total.map((v,i)=>v-employer[i]);
+    gkv=Math.min(A.salary,CONFIG.bbg)/12*CONFIG.gkvRate/2; gkvLabel="Your share in public insurance";
+  } else if(A.track==="self"){
+    gkv=Math.max(Math.min(A.profit||0,CONFIG.bbg),14000)/12*CONFIG.gkvRate; gkvLabel="Public insurance for you";
+  }
+  return {total,own,employer,gkv,gkvLabel,kids,offers};
+}
+
+const COVER={
+  hosp:{ein:"Single room + chief physician",zwei:"Two-bed room + chief physician",mehr:"Standard hospital room"},
+  dental:{"90":"Dental 90 %","80":"Dental 80 %","60":"Dental 60 %"},
+  ded:{"0":"No deductible","300":"Deductible up to €300","1000":"Deductible up to €1,000"}
+};
+function coverLine(){
+  const p=[COVER.hosp[A.hosp||"zwei"]];
+  if(A.track!=="civil") p.push(COVER.dental[A.dental||"80"]);
+  p.push(COVER.ded[A.ded||"300"]);
+  if(A.track==="self") p.push(A.sickpay?`Sick pay €${A.sickpay}/day`:"No sick pay");
+  if(A.track==="employed") p.push(`Sick pay €${CONFIG.employedSickPay}/day`);
+  return p;
+}
+
+function result(){
+  const c=calc();
+  const tooOld=A.age>60;
+  const facts=[["Your age",A.age+" years"]];
+  if(A.track==="employed") facts.push(["Salary",eur(A.salary)+" / year"]);
+  if(A.track==="self") facts.push(["Profit",eur(A.profit)+" / year"]);
+  if(c.kids) facts.push(["Children",c.kids===3?"3+":c.kids]);
+  if(c.gkv) facts.push([c.gkvLabel,eur(c.gkv)+" / month"]);
+  const unit=A.track==="employed"?"your share / month":"per month";
+  const rows=c.offers.map((o,i)=>{
+    const pay=c.own[i], save=c.gkv?c.gkv-pay:null;
+    const ded=o.sb>0?`Deductible €${fmt(o.sb)} a year`:o.sb===0?"No deductible":"Deductible depends on tariff";
+    return `<tr><td>${CONFIG.insurers[o.n]||o.n}<small>${ded}</small></td>
+      <td><span class="val">${eur(pay)}</span><span class="sub">${unit}</span></td>
+      ${c.gkv?`<td class="delta hide-m"><span class="val">${save>0?`<span class="down">${eur(save)} less</span>`:`<span class="up">${eur(-save)} more</span>`}</span><span class="sub">vs. public</span></td>`:""}
+      <td class="pickcell"><button type="button" class="choose" data-i="${i}">Choose</button></td></tr>`;
+  }).join("");
+  const empNote=A.track==="employed"?` Your employer pays half of the premium, up to about ${eur(CONFIG.employerCap)} a month, so the amounts shown are your share.`:"";
+  const lead=tooOld
+    ? "Above 60, switching is only worth it in some cases. Here is a first estimate, and we'll check your case in person."
+    : A.belowPlan==="topup" ? "Here is what full private cover would cost you, so you can compare. We'll also send you the best top-ups for public insurance."
+    : "These three insurers currently offer the lowest premiums for the cover you chose.";
+  stage.innerHTML=`<div class="step res">
+    <h1>Your offers are ready</h1>
+    <p class="lead">${lead}</p>
+    <div class="facts" style="--n:${facts.length}">${facts.map(f=>`<div><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
+
+    <section class="board locked" id="board" aria-label="Insurance offers">
+      <div class="board-head"><h2>Your expected offers</h2><p>Full cover incl. long-term care, start 2027</p></div>
+      <ul class="cover">${coverLine().map(x=>`<li>${x}</li>`).join("")}</ul>
+      <table class="rows">
+        <thead><tr><th>Insurer</th><th>Expected premium</th>${c.gkv?`<th class="hide-m">Difference</th>`:""}<th class="pickcell"></th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+      <div class="lockbar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Enter your details below to see the numbers.</div>
+      <div class="more"><b>We compare 23 insurers for you, not just these three.</b> These are expected premiums. Your final premium is set once we have gone through the health questions with you by phone.</div>
+    </section>
+
+    <form class="unlock" id="unlock" novalidate>
+      <h3>See your offers</h3>
+      <p>We show the numbers right away. ${CONFIG.advisorName} will then call you ${CONFIG.callPromise}, go through the health questions with you and get the real offers from the insurers.</p>
+      <div class="grid3">
+        <div class="fld"><label for="f-name">First and last name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+49 …" required></div>
+        <div class="fld wide"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label class="tick"><input type="checkbox" name="consent" required><span>${CONFIG.consentText} Details in our <a href="/privacy/" target="_blank">privacy policy</a>.</span></label>
+      <label class="tick news"><input type="checkbox" name="marketing"><span><b>Get money tips for expats by email</b>New offers, savings tips and the weekly Interest Rate Update. Free, unsubscribe anytime.<small>${CONFIG.marketingText}</small></span></label>
+      <input name="bot-field" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="err" id="ue" role="alert"></div>
+      <button class="btn gold" type="submit">Show my offers</button>
+      <div class="safe"><span>Free and non-binding</span><span>No health questions online</span><span>Your data stays with us</span></div>
+    </form>
+
+    <div class="done-box" id="donebox"></div>
+
+    <p class="fine">Expected premiums, not binding offers. Insurers and amounts come from our comparison of 23 private health insurers in December 2026 for a start in 2027, including long-term care insurance and the 10 % statutory surcharge.${empNote}${c.kids?" Children are included with their own contracts.":""}${A.track==="civil"?` For civil servants we calculate with federal Beihilfe (${c.kids>=2?"70":"50"} % paid by your employer, 80 % for children); state rules differ slightly.`:""}${A.age>55?" Above 55 fewer insurers accept new customers.":""} Your final premium depends on your health questions, which can lead to surcharges or exclusions, and on the exact tariff. Public insurance is calculated with the 2027 limit of ${fmt(CONFIG.bbg)} € and the average additional contribution.</p>
+  </div>`;
+  window.__calc=c;
+  $("#unlock").addEventListener("submit",e=>send(e,c));
+}
+
+function summary(c){
+  const lab=(id,v)=>{const s=STEPS[id];if(!s||!Array.isArray(s.options))return v;const o=s.options.find(o=>o.value===v);return o?o.label:v;};
+  const m=[["track","start","Status"],["salary",null,"Gross salary €/yr"],["belowPlan","e_below","Below limit"],["profit",null,"Profit €/yr"],
+    ["current","current","Insured today"],["age",null,"Age"],["kids","kids","Children"],["kidAge","kidAge","Children age"],["mode","mode","Setup"],["hosp","hosp","Hospital"],["dental","dental","Dental"],["ded","ded","Deductible"],
+    ["sickpay","sickpay","Sick pay"],["start","startWhen","Start"]];
+  const L=["Track: Health insurance check"];
+  m.forEach(([k,id,l])=>{ if(A[k]!=null&&A[k]!=="") L.push(`${l}: ${id?lab(id,A[k]):A[k]}`); });
+  L.push("Shown: "+c.offers.map((o,i)=>`${CONFIG.insurers[o.n]||o.n} ${Math.round(c.own[i])} €/mo`).join(" | ")+(c.gkv?` | GKV ${Math.round(c.gkv)} €/mo`:""));
+  return L.join("\n");
+}
+
+function send(e,c){
+  e.preventDefault();
+  const f=e.target, err=$("#ue");
+  [...f.querySelectorAll("input")].forEach(i=>i.classList.remove("bad"));
+  const name=f.name.value.trim(), email=f.email.value.trim(), phone=f.phone.value.trim();
+  const bad=(el,msg)=>{ el.classList.add("bad"); el.focus(); err.textContent=msg; };
+  if(name.length<2) return bad(f.name,"Please enter your name.");
+  if((phone.match(/\d/g)||[]).length<7) return bad(f.phone,"Please enter a phone number we can reach you on.");
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad(f.email,"Please enter a valid email address.");
+  if(!f.consent.checked){ err.textContent="Please tick the first box so we can prepare and send your offers."; return; }
+  err.textContent="";
+  const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="One moment…";
+  const data={"form-name":CONFIG.formName,"bot-field":f["bot-field"].value,track:"health",name,email,phone,
+    consent:"yes",marketing:f.marketing.checked?"yes":"no",
+    consent_time:new Date().toISOString(), consent_version:CONFIG.consentVersion, page:location.href.split("?")[0],
+    consent_text:CONFIG.consentText, marketing_text:f.marketing.checked?CONFIG.marketingText:"",
+    summary:summary(c),answers:JSON.stringify(A)};
+  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(data).toString()})
+    .then(r=>{ if(!r.ok) throw 0; window.__lead={name,email,phone,summary:data.summary,answers:data.answers}; reveal(name.split(" ")[0], phone, f.marketing.checked); })
+    .catch(()=>{ btn.disabled=false; btn.textContent="Show my offers";
+      err.innerHTML=`That didn't go through. Please try again, or call us on <a href="tel:+4917634498879">0176 34498879</a>.`; });
+}
+
+function reveal(first, phone, subscribed){
+  const board=$("#board"); board.classList.remove("locked"); board.classList.add("unlocked");
+  $("#unlock").remove();
+  const box=$("#donebox"); box.classList.add("show");
+  box.innerHTML=`<h3>Thanks, ${esc(first)}. Which offer do you like best?</h3>
+    <p>Tap <b>Choose</b> next to the insurer you prefer. ${CONFIG.advisorName} will then call you on ${esc(phone)} ${CONFIG.callPromise}, go through the health questions with you and prepare your application. Not sure yet? Just wait for the call and we'll decide together.</p>
+    ${subscribed?`<p style="font-size:15px;margin-top:-6px"><b>One more thing:</b> we've sent you an email to confirm your subscription. Please click the link in it.</p>`:""}
+    <div class="row"><a class="btn line" href="${CONFIG.bookingUrl}" target="_blank" rel="noopener">Book a call instead</a>
+    <a class="btn line" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">Message us on WhatsApp</a></div>`;
+  board.querySelectorAll(".choose").forEach(btn=>btn.onclick=()=>choose(+btn.dataset.i, first, phone));
+  board.scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+function choose(i, first, phone){
+  const c=window.__calc, o=c.offers[i], L=window.__lead||{}, insurer=CONFIG.insurers[o.n]||o.n;
+  const btns=[...document.querySelectorAll(".choose")]; btns.forEach(b=>b.disabled=true);
+  const data={"form-name":CONFIG.choiceFormName,"bot-field":"",name:L.name,email:L.email,phone:L.phone,
+    chosen_insurer:insurer, chosen_premium:`${Math.round(c.own[i])} €/month${A.track==="employed"?" (own share), total "+Math.round(c.total[i])+" €":""}`,
+    chosen_cover:coverLine().join(", ")+(o.sb>=0?`, tariff deductible ${o.sb} €`:""),
+    page:location.href.split("?")[0], summary:L.summary, answers:L.answers};
+  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(data).toString()})
+    .then(r=>{ if(!r.ok) throw 0;
+      document.querySelectorAll(".rows tbody tr").forEach((tr,k)=>tr.classList.toggle("chosen",k===i));
+      btns.forEach((b,k)=>{ b.textContent=k===i?"Chosen ✓":"Choose"; b.classList.toggle("on",k===i); });
+      $("#donebox").innerHTML=`<h3>Great choice: ${esc(insurer)}.</h3>
+        <p>We've got everything we need. ${CONFIG.advisorName} will call you on ${esc(phone)} ${CONFIG.callPromise} about your ${esc(insurer)} offer. Together you'll go through the health questions, and then we finish the application for you.</p>
+        <div class="row"><a class="btn gold" href="${CONFIG.bookingUrl}" target="_blank" rel="noopener">Pick a time for the call</a>
+        <a class="btn line" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">Message us on WhatsApp</a></div>`;
+      $("#donebox").scrollIntoView({behavior:"smooth",block:"center"}); })
+    .catch(()=>{ btns.forEach(b=>b.disabled=false);
+      $("#donebox").insertAdjacentHTML("beforeend",`<p class="err">That didn't go through. Please try again, or call us on <a href="tel:+4917634498879">0176 34498879</a>.</p>`); });
+}
+
+advisor();
+(function(){ const t=new URLSearchParams(location.search).get("track");
+  if(t && STEPS.start.options.some(o=>o.value===t)){ A.track=t; hist.push("start"); cur=STEPS.start.next(A); }
+  render(); })();
+</script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+# Weekly interest rates: Netlify fetches the file from GitHub on the server side (visitors never connect to GitHub).
+/api/rates  https://raw.githubusercontent.com/KashishArenja/arfinanz-reels/main/website/rates.json  200!
