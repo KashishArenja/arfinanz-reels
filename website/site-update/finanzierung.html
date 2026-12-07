@@ -310,9 +310,16 @@ const CONFIG = {
     {name:"Volksbank",   note:"Local cooperative bank",    tier:1},
     {name:"Sparkasse",   note:"Local savings bank",        tier:2}
   ],
+  // Personal loans: other banks than for mortgages. tier = position in personal rates, 0 = best.
+  personalBanks: [
+    {name:"ING",           note:"Direct bank",                tier:0},
+    {name:"Postbank",      note:"Nationwide retail bank",     tier:1},
+    {name:"Deutsche Bank", note:"Major German bank",          tier:2},
+    {name:"TARGOBANK",     note:"Consumer credit specialist", tier:3}
+  ],
   fallbackRates: {
     mortgage: {rates:[4.17,4.37,4.57], asOf:null},   // only used if rates.json is older than 10 days
-    personal: {rates:[6.9,7.9,8.9], asOf:null}
+    personal: {rates:[7.22,7.72,8.22,8.72], asOf:"2026-12"}   // effective p.a.; ING 2/3 rate 7.22 % (Soll 6.99 %), then +0.5 per bank
   },
   repayment: 0.015,          // 1.5 % initial repayment
   maxShare: 0.40,            // affordability: max. share of household net income for the loan payment
@@ -512,7 +519,7 @@ function toRates(d){
     if(age>10) throw 0;                       // older than 10 days: use the fallback
     const band=(x,st)=>[+(x-st).toFixed(2),+x.toFixed(2),+(x+st).toFixed(2)];   // exact weekly value in the middle
     return {mortgage:{rates:band(d.mortgage10y,0.2),asOf:d.updated||null,week:d.week||null},
-            personal:typeof d.personal==="number"?{rates:band(d.personal,1),asOf:d.updated||null}:CONFIG.fallbackRates.personal};
+            personal:typeof d.personal==="number"?{rates:[0,0.5,1,1.5].map(x=>+(d.personal+x).toFixed(2)),asOf:d.updated||null}:CONFIG.fallbackRates.personal};
   }
   throw 0;
 }
@@ -665,11 +672,12 @@ function result(){
   const when=c.kind==="mortgage"
     ? (c.src.week ? `this week's rates (${c.src.week})` : (asOf?`rates for ${monthName(asOf)}`:"current market rates"))
     : (asOf?`rates for ${monthName(asOf)}`:"current market rates");
+  const BANKS=c.kind==="personal"?CONFIG.personalBanks:CONFIG.banks;
   const rows=c.afford ? CONFIG.banks.map(b=>{ const rate=c.rates[b.tier];
     return `<tr><td>${b.name}<small>${b.note}</small></td>
       <td><span class="val">${pc(rate)}</span><span class="sub">interest p.a.</span></td>
       <td><span class="val">${eur(c.f.maxLoan(rate))}</span><span class="sub">max. loan</span></td>
-      <td><span class="val">${eur(c.f.maxPrice(rate))}</span><span class="sub">max. price</span></td></tr>`; }).join("") : CONFIG.banks.map(b=>{
+      <td><span class="val">${eur(c.f.maxPrice(rate))}</span><span class="sub">max. price</span></td></tr>`; }).join("") : BANKS.map(b=>{
     const rate=c.rates[b.tier], pay=c.pay(rate);
     let cmp="";
     if(c.cmp){ const d=pay-c.cmp;
@@ -677,7 +685,7 @@ function result(){
         ? (d<=0?`<span class="down">Within budget</span>`:`<span class="up">${eur(d)} over</span>`)
         : (d<=0?`<span class="down">${eur(-d)} less</span>`:`<span class="up">${eur(d)} more</span>`); }
     return `<tr><td>${b.name}<small>${b.note}</small></td>
-      <td><span class="val">${pc(rate)}</span><span class="sub">interest p.a.</span></td>
+      <td><span class="val">${pc(rate)}</span><span class="sub">${c.kind==="personal"?"effective p.a.":"interest p.a."}</span></td>
       <td><span class="val">${eur(pay)}</span><span class="sub">per month</span></td>
       ${c.cmp?`<td class="delta hide-m"><span class="val">${cmp}</span><span class="sub">vs. ${c.cmpLabel==="budget"?"your budget":"today"}</span></td>`:""}</tr>`;
   }).join("");
@@ -687,7 +695,7 @@ function result(){
   const title={afford:"Your price range is ready",purchase:"Your offers are ready",refinance:"Your refinancing offers are ready",personal:"Your loan offers are ready"}[A.track];
   stage.innerHTML=`<div class="step res">
     <h1>${title}</h1>
-    <p class="lead">${c.afford?`Here is how much the banks we work with would likely lend you, and the property price that means for you, based on ${when}.`:`Here is what your ${A.track==="personal"?"loan":"financing"} could cost with three of the banks we work with, based on ${when}.`}</p>
+    <p class="lead">${c.afford?`Here is how much the banks we work with would likely lend you, and the property price that means for you, based on ${when}.`:`Here is what your ${A.track==="personal"?"loan":"financing"} could cost with ${A.track==="personal"?"four":"three"} of the banks we work with, based on ${when}.`}</p>
     <div class="facts" style="--n:${c.facts.length}">${c.facts.map(f=>`<div><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
 
     <section class="board locked" id="board" aria-label="Bank offers">
@@ -720,7 +728,7 @@ function result(){
 
     <div class="done-box" id="donebox"></div>
 
-    <p class="fine">Estimates, not binding offers. Nominal interest rates (Sollzins), ${c.basis}. The rates are worked out from ${when} for your type of loan. Which bank gives you which rate depends on your income, savings, residence status, SCHUFA and the property, and is confirmed in your personal comparison.${(c.afford||c.f)?` The lending estimate uses a household budget like banks do: at most ${Math.round(CONFIG.maxShare*100)} % of your net income for the loan, after a living allowance and your other loans.`:""} ${c.costNote}</p>
+    <p class="fine">Estimates, not binding offers. ${c.kind==="personal"?`Effective annual interest rates (effektiver Jahreszins), ${c.basis}. Personal loans depend on your credit score: at ING, for example, two out of three customers get 7.22 % effective (6.99 % Sollzins) or less for €15,000 over 120 months; the full range is 3.99 % to 10.99 %.`:`Nominal interest rates (Sollzins), ${c.basis}.`} The rates are worked out from ${when} for your type of loan. Which bank gives you which rate depends on your income, savings, residence status, SCHUFA and the property, and is confirmed in your personal comparison.${(c.afford||c.f)?` The lending estimate uses a household budget like banks do: at most ${Math.round(CONFIG.maxShare*100)} % of your net income for the loan, after a living allowance and your other loans.`:""} ${c.costNote}</p>
   </div>`;
   $("#unlock").addEventListener("submit",e=>send(e,c));
 }
@@ -740,7 +748,7 @@ function summary(c){
   m.forEach(([k,id,l])=>{ if(A[k]!=null&&A[k]!=="") L.push(`${l}: ${id?lab(id,A[k]):A[k]}`); });
   L.push(`Loan (calc): ${Math.round(c.loan)} €`);
   if(c.afford) L.push("Shown: max. payment "+Math.round(c.f.maxPay)+" €/mo | "+CONFIG.banks.map(b=>`${b.name} ${c.rates[b.tier]}%: loan ${Math.round(c.f.maxLoan(c.rates[b.tier]))} €, price ${Math.round(c.f.maxPrice(c.rates[b.tier]))} €`).join(" | "));
-  else L.push("Shown: "+CONFIG.banks.map(b=>`${b.name} ${c.rates[b.tier]}% = ${Math.round(c.pay(c.rates[b.tier]))} €/mo`).join(" | "));
+  else L.push("Shown: "+(c.kind==="personal"?CONFIG.personalBanks:CONFIG.banks).map(b=>`${b.name} ${c.rates[b.tier]}% = ${Math.round(c.pay(c.rates[b.tier]))} €/mo`).join(" | "));
   if(c.f&&!c.afford) L.push("Banks would likely lend: "+Math.round(c.f.maxLoan(c.rates[1]))+" €");
   return L.join("\n");
 }
