@@ -319,7 +319,7 @@ const CONFIG = {
   ],
   fallbackRates: {
     mortgage: {rates:[4.17,4.37,4.57], asOf:null},   // only used if rates.json is older than 10 days
-    personal: {rates:[7.22,7.72,8.22,8.72], asOf:"2026-12"}   // effective p.a.; ING 2/3 rate 7.22 % (Soll 6.99 %), then +0.5 per bank
+    personal: {rates:[5.9,6.4,6.9,7.4], asOf:"2026-12"}   // effective p.a.; ING 5.9 % (set by AR Finanz), then +0.5 per bank
   },
   repayment: 0.015,          // 1.5 % initial repayment
   maxShare: 0.40,            // affordability: max. share of household net income for the loan payment
@@ -728,7 +728,7 @@ function result(){
 
     <div class="done-box" id="donebox"></div>
 
-    <p class="fine">Estimates, not binding offers. ${c.kind==="personal"?`Effective annual interest rates (effektiver Jahreszins), ${c.basis}. Personal loans depend on your credit score: at ING, for example, two out of three customers get 7.22 % effective (6.99 % Sollzins) or less for €15,000 over 120 months; the full range is 3.99 % to 10.99 %.`:`Nominal interest rates (Sollzins), ${c.basis}.`} The rates are worked out from ${when} for your type of loan. Which bank gives you which rate depends on your income, savings, residence status, SCHUFA and the property, and is confirmed in your personal comparison.${(c.afford||c.f)?` The lending estimate uses a household budget like banks do: at most ${Math.round(CONFIG.maxShare*100)} % of your net income for the loan, after a living allowance and your other loans.`:""} ${c.costNote}</p>
+    <p class="fine">Estimates, not binding offers. ${c.kind==="personal"?`Effective annual interest rates (effektiver Jahreszins), ${c.basis}. Personal loan rates depend on your credit score, the amount and the term; depending on credit score, banks offer roughly 3.5 % to 11 % effective.`:`Nominal interest rates (Sollzins), ${c.basis}.`} The rates are worked out from ${when} for your type of loan. Which bank gives you which rate depends on your income, savings, residence status, SCHUFA and the property, and is confirmed in your personal comparison.${(c.afford||c.f)?` The lending estimate uses a household budget like banks do: at most ${Math.round(CONFIG.maxShare*100)} % of your net income for the loan, after a living allowance and your other loans.`:""} ${c.costNote}</p>
   </div>`;
   $("#unlock").addEventListener("submit",e=>send(e,c));
 }
