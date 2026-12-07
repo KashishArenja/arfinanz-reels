@@ -326,9 +326,11 @@ const CONFIG = {
     {name:"Deutsche Bank", note:"Major German bank",          tier:2},
     {name:"TARGOBANK",     note:"Consumer credit specialist", tier:3}
   ],
+  mortgageSpread: [-0.17, 0, 0.26],          // Sparda / Volksbank (= weekly value) / Sparkasse
+  personalSpread: [0, 0.39, 0.84, 1.49],     // ING / Postbank / Deutsche Bank / TARGOBANK
   fallbackRates: {
-    mortgage: {rates:[4.17,4.37,4.57], asOf:null},   // only used if rates.json is older than 10 days
-    personal: {rates:[5.9,6.4,6.9,7.4], asOf:"2026-12"}   // effective p.a.; ING 5.9 % (set by AR Finanz), then +0.5 per bank
+    mortgage: {rates:[4.2,4.37,4.63], asOf:null},   // only used if rates.json is older than 10 days
+    personal: {rates:[5.9,6.29,6.74,7.39], asOf:"2026-12"}   // effective p.a.; ING 5.9 % (set by AR Finanz), uneven steps
   },
   repayment: 0.015,          // 1.5 % initial repayment
   maxShare: 0.40,            // affordability: max. share of household net income for the loan payment
@@ -517,7 +519,7 @@ const STEPS = {
     options:[{label:"Yes", value:"yes"},{label:"Not yet", value:"no"}],
     next:a=>a.probationPassed==="no"?"probationNote":STEPS[a._job].resume },
   probationNote:{ type:"note", q:"That's no reason to stop here.",
-    text:"Fewer banks lend during probation, but some do, especially with a permanent contract. We know which ones.",
+    text:"Not every bank lends during probation, but we work with more than 600 banks and know which ones will finance you before your probation ends, especially with a permanent contract.",
     next:a=>STEPS[a._job].resume },
   selfYears:{ type:"choice", key:"selfEmployed2y", q:"Have you been self-employed for two years or more?", two:true,
     lead:"Banks usually ask for two years of tax returns.",
@@ -551,9 +553,9 @@ function toRates(d){
   if(d&&typeof d.mortgage10y==="number"){
     const age=d.updated?(Date.now()-Date.parse(d.updated))/864e5:0;
     if(age>10) throw 0;                       // older than 10 days: use the fallback
-    const band=(x,st)=>[+(x-st).toFixed(2),+x.toFixed(2),+(x+st).toFixed(2)];   // exact weekly value in the middle
-    return {mortgage:{rates:band(d.mortgage10y,0.2),asOf:d.updated||null,week:d.week||null},
-            personal:typeof d.personal==="number"?{rates:[0,0.5,1,1.5].map(x=>+(d.personal+x).toFixed(2)),asOf:d.updated||null}:CONFIG.fallbackRates.personal};
+    const off=(x,o)=>o.map(k=>+(x+k).toFixed(2));   // exact weekly value in the middle, uneven spreads like real bank offers
+    return {mortgage:{rates:off(d.mortgage10y,CONFIG.mortgageSpread),asOf:d.updated||null,week:d.week||null},
+            personal:typeof d.personal==="number"?{rates:off(d.personal,CONFIG.personalSpread),asOf:d.updated||null}:CONFIG.fallbackRates.personal};
   }
   throw 0;
 }
