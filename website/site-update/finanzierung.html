@@ -306,7 +306,7 @@ const CONFIG = {
     {name:"Sparkasse",   note:"Local savings bank",        tier:2}
   ],
   fallbackRates: {
-    mortgage: {rates:[4.2,4.4,4.6], asOf:null},
+    mortgage: {rates:[4.17,4.37,4.57], asOf:null},   // only used if rates.json is older than 10 days
     personal: {rates:[6.9,7.9,8.9], asOf:null}
   },
   repayment: 0.015,          // 1.5 % initial repayment
@@ -495,8 +495,8 @@ function toRates(d){
   if(d&&d.mortgage&&d.mortgage.rates&&d.personal) return d;
   if(d&&typeof d.mortgage10y==="number"){
     const age=d.updated?(Date.now()-Date.parse(d.updated))/864e5:0;
-    if(age>21) throw 0;                       // older than 3 weeks: use the fallback
-    const band=(x,st)=>{ const m=Math.round(x*10)/10; return [+(m-st).toFixed(2),m,+(m+st).toFixed(2)]; };
+    if(age>10) throw 0;                       // older than 10 days: use the fallback
+    const band=(x,st)=>[+(x-st).toFixed(2),+x.toFixed(2),+(x+st).toFixed(2)];   // exact weekly value in the middle
     return {mortgage:{rates:band(d.mortgage10y,0.2),asOf:d.updated||null,week:d.week||null},
             personal:typeof d.personal==="number"?{rates:band(d.personal,1),asOf:d.updated||null}:CONFIG.fallbackRates.personal};
   }

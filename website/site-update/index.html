@@ -234,19 +234,79 @@
     .band b{font-size:22px}
   }
   @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+  /* ---------- Short homepage (Dec 2026) ---------- */
+  .hero{padding:64px 0 72px}
+  .hero .wrap{grid-template-columns:1.15fr .85fr}
+  .duo{background:#fff;border:1px solid #E2E9F1;border-radius:24px;padding:18px;box-shadow:0 24px 60px -28px rgba(0,51,102,.28)}
+  .duo .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .duo figure{margin:0}
+  .duo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:16px;background:var(--mist)}
+  .duo figcaption{font-size:14px;color:var(--slate);margin-top:8px}
+  .duo figcaption b{display:block;color:var(--ink);font-size:16px}
+  .duo-note{margin:16px 4px 4px;font-weight:500;color:var(--navy);font-size:16px;line-height:1.45}
+  .duo q{display:block;margin:16px 4px 4px;font-weight:500;color:var(--navy);font-size:16.5px;line-height:1.45;quotes:"\201C" "\201D"}
+  .checks-sec{padding:0 0 88px}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+  .sec-head h2{font-size:clamp(28px,3vw,40px)}
+  .sec-head p{margin:8px 0 0;color:var(--slate)}
+  .cards{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:auto auto;gap:16px}
+  .card{border:1.5px solid #E2E9F1;border-radius:20px;padding:24px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px;transition:border-color .12s,background .12s;background:#fff}
+  a.card:hover{border-color:var(--navy);background:#F8FAFD}
+  .card h3{font-size:21px;letter-spacing:-.02em}
+  .card p{margin:0;color:var(--slate);font-size:15px}
+  .card .go{margin-top:auto;padding-top:12px;font-weight:600;color:var(--navy);font-size:15px}
+  .card.big{grid-row:1/3;background:var(--navy);border-color:var(--navy);color:#C9D5E3}
+  .card.big h3{color:#fff;font-size:28px}
+  .card.big p{color:#C9D5E3}
+  .rates{margin:18px 0 6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px}
+  .rates .rh{display:flex;justify-content:space-between;font-size:13.5px;color:#B9CBE0;margin-bottom:10px}
+  .rates .rh .live{color:#7FD8A8}.rates .rh .live::before{background:#7FD8A8;box-shadow:0 0 0 4px rgba(127,216,168,.18)}
+  .rates .band{border-color:rgba(255,255,255,.15)}
+  .rates .band div{border-color:rgba(255,255,255,.12)}
+  .rates .band b{color:#fff;font-size:24px}
+  .rates .band small{color:#B9CBE0}
+  .rates .band .mid{background:#fff}.rates .band .mid b{color:var(--navy)}.rates .band .mid small{color:var(--slate)}
+  .rates .ex{font-size:13.5px;color:#B9CBE0;margin:10px 0 0}
+  .rates .ex b{color:#fff}
+  .tracks{display:grid;gap:8px;margin-top:14px}
+  .tracks a{display:flex;justify-content:space-between;align-items:center;background:#fff;color:var(--navy);text-decoration:none;font-weight:600;border-radius:12px;padding:13px 16px}
+  .tracks a:hover{background:#E8F1FB}
+  .tracks a em{font-style:normal;font-weight:400;color:var(--slate);font-size:14px}
+  .advice{background:var(--tint);padding:80px 0}
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .tile{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1.5px solid #E2E9F1;border-radius:16px;padding:18px;text-decoration:none;color:var(--ink)}
+  .tile:hover{border-color:var(--navy)}
+  .tile .ic{width:44px;height:44px;border-radius:12px;background:var(--mist);display:grid;place-items:center;color:var(--navy);flex:none}
+  .tile .ic svg{width:24px;height:24px}
+  .tile b{display:block;color:var(--navy);font-size:17px}
+  .tile span{font-size:14.5px;color:var(--slate)}
+  .closing{padding:80px 0}
+  .closing .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .closing .cta{background:var(--navy);color:#C9D5E3;border-radius:24px;padding:36px}
+  .closing .cta h2{color:#fff;font-size:clamp(26px,2.6vw,34px)}
+  .closing .cta p{margin:10px 0 22px}
+  .closing .newsbox{grid-template-columns:1fr;gap:18px;padding:32px}
+  .subhero{padding:56px 0 8px;background:linear-gradient(180deg,var(--tint),#fff)}
+  .subhero h1{font-size:clamp(36px,4.4vw,56px);color:#0A1E36;letter-spacing:-.04em;line-height:1.05}
+  @media (max-width:1020px){ .cards{grid-template-columns:1fr 1fr} .card.big{grid-column:1/-1;grid-row:auto} .tiles{grid-template-columns:1fr 1fr} .closing .wrap{grid-template-columns:1fr} }
+  @media (max-width:1020px){
+    .hero .wrap{display:flex;flex-direction:column;gap:22px;align-items:stretch}
+    .hero .wrap>div{display:contents}
+    .hero h1{order:1}.hero .lede{order:2;margin-top:0}.hero .ctas{order:3;margin-top:4px}.duo{order:4}.proofs{order:5;margin-top:4px}
+  }
+  @media (max-width:680px){ .rates .band b{font-size:19px;white-space:nowrap} .rates .band div{padding:12px 6px} .rates .band small{font-size:11.5px} .hero .ctas .btn{width:100%} .duo{padding:12px} .duo figcaption{font-size:13px} .duo figcaption b{font-size:14.5px} .cards,.tiles{grid-template-columns:1fr} .hero{padding:36px 0 48px} .duo q{font-size:15px} .checks-sec{padding-bottom:64px} .advice,.closing{padding:60px 0} }
 </style>
 </head>
 <body>
-
 <header class="top">
   <div class="wrap">
     <a class="logo" href="/"><img src="assets/logo-navy.png" alt="AR Finanz – Arenja &amp; Raj Finanz"></a>
     <nav class="nav" id="nav" aria-label="Main">
-      <a href="#topics">What we advise on</a>
-      <a href="#tools">Calculators</a>
+      <a href="/#checks">Calculators</a>
+      <a href="advice.html">What we advise on</a>
       <a href="guides/">Guides</a>
-      <a href="#team">About us</a>
-      <a href="#faq">FAQ</a>
+      <a href="about.html">About us</a>
     </nav>
     <a class="btn gold" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="sheet" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Menu</button>
@@ -260,22 +320,22 @@
   </div>
   <a class="sheet-cta" href="finanzierung.html"><span><b>Financing check</b><small>See your rates in 2 minutes</small></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></a>
   <div class="sheet-group">
-    <h6>What we advise on</h6>
-    <div class="sheet-grid">
-      <a href="#buy">Buying a home</a><a href="#invest">Property investment</a>
-      <a href="#health">Health insurance</a><a href="#retirement">Retirement</a>
-      <a href="#saving">Investing</a><a href="#protection">Insurance cover</a>
-    </div>
-  </div>
-  <div class="sheet-group">
     <h6>Calculators</h6>
     <div class="sheet-grid">
       <a href="finanzierung.html?track=purchase">Buy a property</a><a href="finanzierung.html?track=refinance">Fixed rate ending</a>
-      <a href="finanzierung.html?track=personal">Personal loan</a><a href="krankenversicherung.html">GKV vs PKV</a>
-      <a href="basisrente.html">Pension gap</a><a href="rental/">Rental property</a>
+      <a href="finanzierung.html?track=personal">Personal loan</a><a href="krankenversicherung.html">Health insurance</a>
+      <a href="basisrente.html">Pension and tax</a><a href="rental/">Rental property</a>
     </div>
   </div>
-  <div class="sheet-links"><a href="guides/">Guides</a><a href="#team">About us</a><a href="#faq">FAQ</a></div>
+  <div class="sheet-group">
+    <h6>What we advise on</h6>
+    <div class="sheet-grid">
+      <a href="advice.html#buy">Buying a home</a><a href="advice.html#invest">Property investment</a>
+      <a href="advice.html#health">Health insurance</a><a href="advice.html#retirement">Retirement</a>
+      <a href="advice.html#saving">Investing</a><a href="advice.html#protection">Insurance cover</a>
+    </div>
+  </div>
+  <div class="sheet-links"><a href="guides/">Guides</a><a href="about.html">About us</a><a href="about.html#faq">FAQ</a></div>
   <div class="sheet-foot">
     <a class="btn gold" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a>
     <a class="btn ghost" href="https://wa.me/4917634498879" target="_blank" rel="noopener">WhatsApp</a>
@@ -287,10 +347,10 @@
   <div class="wrap">
     <div>
       <h1>Your money in Germany, sorted.</h1>
-      <p class="lede">Your home, your health insurance, your pension and your protection, explained in English, Hindi or German. Independent advice for internationals, from two founders with Indian roots who know both systems.</p>
+      <p class="lede">Mortgages, health insurance, pensions and protection, explained in English, Hindi or German by two founders with Indian roots who know both systems.</p>
       <div class="ctas">
         <a class="btn gold" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free 15-minute call</a>
-        <a class="btn ghost" href="#topics">See what we advise on</a>
+        <a class="btn ghost" href="#checks">Try a free calculator</a>
       </div>
       <div class="proofs">
         <div><span class="g">★★★★★</span><span>Reviews on Google</span></div>
@@ -299,191 +359,64 @@
         <div><b>3</b><span>languages we advise in</span></div>
       </div>
     </div>
-
-    <aside class="ratecard" aria-label="This week's mortgage rates">
-      <div class="head"><span class="live">Updated every Monday</span><span id="rc-week">This week</span></div>
-      <h2>Mortgage rates this week</h2>
-      <div class="band" id="rc-band">
-        <div><b>4.2 %</b><small>good offer</small></div>
-        <div class="mid"><b>4.4 %</b><small>typical</small></div>
-        <div><b>4.6 %</b><small>higher</small></div>
+    <aside class="duo" aria-label="Your advisors">
+      <div class="pics">
+        <figure><img src="img/kashish.jpg" alt="Kashish Arenja"><figcaption><b>Kashish Arenja</b>Managing director</figcaption></figure>
+        <figure><img src="img/mayur.jpg" alt="Mayur Raj"><figcaption><b>Mayur Raj</b>Managing director</figcaption></figure>
       </div>
-      <p class="ex" id="rc-ex">On a <b>€400,000</b> loan that is about <b>€1,967 to €2,033</b> a month.</p>
-      <div class="choose">
-        <a href="finanzierung.html?track=purchase"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg>I want to buy a property<em>2 min</em></a>
-        <a href="finanzierung.html?track=refinance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M19.5 12a7.5 7.5 0 0 1-13.2 4.9"/><path d="M4.5 12a7.5 7.5 0 0 1 13.2-4.9"/><path d="M18 3.5v4h-4M6 20.5v-4h4"/></svg>My fixed rate is ending<em>2 min</em></a>
-        <a href="finanzierung.html?track=personal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3.5" y="6.5" width="17" height="12" rx="2.5"/><path d="M3.5 10h17"/><path d="M15.5 14.5h2"/></svg>I need a personal loan<em>1 min</em></a>
-      </div>
-      <p class="fine">10 years fixed, 100 % financing, 1.5 % repayment. Market estimate, not an offer.</p>
+      <p class="duo-note">You always speak to one of us, in English, Hindi or German. No call centre, no hand-offs.</p>
     </aside>
   </div>
 </section>
 
-<!-- ================= TOPICS ================= -->
-<section id="topics">
-  <div class="wrap">
-    <div class="topics-head">
-      <div>
-        <h2>Six things we help internationals get right</h2>
-        <p class="lede">Most of our clients come with one question and leave with a plan for the rest. Start wherever you are.</p>
-      </div>
-      <a class="btn line" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Talk it through with us</a>
-    </div>
-
-    <div class="topics">
-      <article class="topic" id="buy">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg></div>
-        <div>
-          <h3>Buying your home</h3>
-          <p>From "how much can I afford" to the keys, with lenders that accept a Blue Card or a short SCHUFA history.</p>
-          <ul><li>Mortgage comparison across hundreds of lenders</li><li>Financing certificate to show the seller</li><li>Refinancing when your fixed rate ends</li></ul>
-          <div class="links"><a href="finanzierung.html?track=purchase">Check your financing</a><a href="guides/">Read the guides</a></div>
-        </div>
-      </article>
-
-      <article class="topic" id="invest">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 20V9l5-4 5 4v11"/><path d="M14 20v-7l3-2.5 3 2.5v7"/><path d="M3 20h18"/><path d="M7.5 12h3M7.5 15.5h3"/></svg></div>
-        <div>
-          <h3>Property as an investment</h3>
-          <p>Buy a flat to rent out and let the tenant and the tax office pay for a large part of it.</p>
-          <ul><li>Cash flow before and after tax</li><li>Depreciation (AfA) explained in plain English</li><li>Financing built for investors</li></ul>
-          <div class="links"><a href="rental/">Does a rental pay off?</a></div>
-        </div>
-      </article>
-
-      <article class="topic" id="health">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/><path d="M12 9.5v5M9.5 12h5"/></svg></div>
-        <div>
-          <h3>Private health insurance</h3>
-          <p>Public or private? What each costs you, whether you may switch at all, and what happens when you have a family.</p>
-          <ul><li>GKV and PKV compared on your income</li><li>Tariffs for employees and the self-employed</li><li>What changes if you leave Germany</li></ul>
-          <div class="links"><a href="krankenversicherung.html">Compare GKV and PKV</a></div>
-        </div>
-      </article>
-
-      <article class="topic" id="retirement">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 19h16"/><path d="M6 16V11M10 16V8M14 16v-5M18 16V5"/></svg></div>
-        <div>
-          <h3>Retirement and Basisrente</h3>
-          <p>See what the German state will actually pay you, how big your gap is, and how to close it with tax relief.</p>
-          <ul><li>Your pension gap in euros</li><li>Basisrente (Rürup) with tax savings</li><li>Company pension through your employer</li></ul>
-          <div class="links"><a href="basisrente.html">Check your pension gap</a></div>
-        </div>
-      </article>
-
-      <article class="topic" id="saving">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/></svg></div>
-        <div>
-          <h3>Investing and saving</h3>
-          <p>Long-term saving that fits the German tax system, including the new state-supported pension depot from 2027.</p>
-          <ul><li>ETF savings plans, set up properly</li><li>Altersvorsorgedepot and state bonuses</li><li>Capital-formation benefits (VL) from your employer</li></ul>
-          <div class="links"><a href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Ask us about it</a></div>
-        </div>
-      </article>
-
-      <article class="topic" id="protection">
-        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3.5 5 6v5.5c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6l-7-2.5Z"/><path d="m9 12 2 2 4-4"/></svg></div>
-        <div>
-          <h3>Insurance protection</h3>
-          <p>The cover most expats are missing: what happens to your income, your family and your loan if something goes wrong.</p>
-          <ul><li>Disability insurance (Berufsunfähigkeit)</li><li>Term life cover for your mortgage and family</li><li>Liability and household insurance</li></ul>
-          <div class="links"><a href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Get your cover checked</a></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
 <!-- ================= CALCULATORS ================= -->
-<section class="tools" id="tools">
+<section class="checks-sec" id="checks">
   <div class="wrap">
-    <h2>Run your numbers first</h2>
-    <p class="lede">Free calculators built on this year's German figures. Answer a few questions and see where you stand before you speak to anyone.</p>
-
-    <div class="tools-grid">
-      <div class="feature on-dark">
+    <div class="sec-head">
+      <div><h2>Start with a free check</h2><p>Two minutes, this year's German figures, no obligation.</p></div>
+    </div>
+    <div class="cards">
+      <div class="card big">
         <h3>Financing check</h3>
-        <p>Buying, refinancing or a personal loan: see what Sparkasse, Volksbank and Sparda-Bank could charge you, worked out from this week's rates.</p>
-        <div class="mock" aria-hidden="true">
-          <div><b>Sparda-Bank</b><i>4.20 % · €1,994</i></div>
-          <div><b>Volksbank</b><i>4.40 % · €2,064</i></div>
-          <div><b>Sparkasse</b><i>4.60 % · €2,134</i></div>
+        <p>Buying, refinancing or a personal loan. See what your financing could cost with this week's rates.</p>
+        <div class="rates" id="rates" hidden>
+          <div class="rh"><span class="live">This week's rates</span><span id="rc-week"></span></div>
+          <div class="band" id="rc-band"></div>
+          <p class="ex" id="rc-ex"></p>
         </div>
-        <div class="row">
-          <a class="btn gold" href="finanzierung.html">Start the financing check</a>
+        <div class="tracks">
+          <a href="finanzierung.html?track=purchase">I want to buy a property<em>2 min</em></a>
+          <a href="finanzierung.html?track=refinance">My fixed rate is ending<em>2 min</em></a>
+          <a href="finanzierung.html?track=personal">I need a personal loan<em>1 min</em></a>
         </div>
       </div>
-
-      <div class="minis">
-        <a class="mini" href="krankenversicherung.html"><div><h4>Health insurance check</h4><p>Public or private, and what each would cost you a month.</p></div><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></span></a>
-        <a class="mini" href="basisrente.html"><div><h4>Retirement and Basisrente check</h4><p>Your pension gap, and what closing it costs after tax relief.</p></div><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></span></a>
-        <a class="mini" href="rental/"><div><h4>Rental property check</h4><p>Monthly cash flow before and after tax, with depreciation.</p></div><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></span></a>
-        <a class="mini" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener"><div><h4>Income protection check <span class="tag">Coming soon</span></h4><p>What you'd get from the state if you couldn't work, and the gap.</p></div><span class="go"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></span></a>
-      </div>
+      <a class="card" href="krankenversicherung.html"><h3>Health insurance check</h3><p>Public or private, and what 23 private insurers would charge you.</p><span class="go">Compare now</span></a>
+      <a class="card" href="basisrente.html"><h3>Pension and tax check</h3><p>Your pension gap, and how much the tax office pays towards closing it.</p><span class="go">See your pension</span></a>
+      <a class="card" href="rental/"><h3>Rental property check</h3><p>Monthly cash flow of a buy-to-let, before and after tax.</p><span class="go">Run the numbers</span></a>
+      <a class="card" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener"><h3>Not sure which?</h3><p>Fifteen minutes with us and you know your options.</p><span class="go">Book a free call</span></a>
     </div>
   </div>
 </section>
 
-<!-- ================= WHY ================= -->
-<section class="why">
+<!-- ================= ADVICE ================= -->
+<section class="advice">
   <div class="wrap">
-    <div>
-      <h2>Brokers, not a bank. That changes the advice you get.</h2>
-      <p class="lede">A bank advisor can only offer what their own bank sells. We are independent, so we compare the market for you and show you the reasoning, not just a recommendation.</p>
+    <div class="sec-head">
+      <div><h2>What we advise on</h2><p>One contact for everything money-related in Germany.</p></div>
+      <a class="btn line" href="advice.html">All topics in detail</a>
     </div>
-    <ul>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4.5 4.5L19 7"/></svg><div><b>Hundreds of lenders compared</b><span>Rates, fixed periods and repayment options side by side, including lenders that accept a Blue Card or a fixed-term permit.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4.5 4.5L19 7"/></svg><div><b>Built for internationals</b><span>Residence permits, a short SCHUFA history, income from abroad, a partner who hasn't moved yet. We deal with these every week.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4.5 4.5L19 7"/></svg><div><b>No cost to you for a mortgage</b><span>The lender pays our commission once the loan is paid out, and the rate is the same whichever lender you choose.</span></div></li>
-      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4.5 4.5L19 7"/></svg><div><b>Licensed and registered</b><span>Registered intermediaries for mortgages, insurance and investments, licensed by the IHK zu Lübeck.</span></div></li>
-    </ul>
+    <div class="tiles"><a class="tile" href="advice.html#buy"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg></i><div><b>Buying your home</b><span>Mortgages for Blue Card holders and new arrivals</span></div></a><a class="tile" href="advice.html#invest"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4 20V9l5-4 5 4v11"/><path d="M14 20v-7l3-2.5 3 2.5v7"/><path d="M3 20h18"/></svg></i><div><b>Property as an investment</b><span>Let the tenant and tax office pay for it</span></div></a><a class="tile" href="advice.html#health"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/><path d="M12 9.5v5M9.5 12h5"/></svg></i><div><b>Private health insurance</b><span>Public or private, and what each costs you</span></div></a><a class="tile" href="advice.html#retirement"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 19h16"/><path d="M6 16V11M10 16V8M14 16v-5M18 16V5"/></svg></i><div><b>Retirement and Basisrente</b><span>Close your pension gap with tax relief</span></div></a><a class="tile" href="advice.html#saving"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 18l5-6 4 3 7-9"/><path d="M15 6h5v5"/></svg></i><div><b>Investing and saving</b><span>ETF plans and the new pension depot</span></div></a><a class="tile" href="advice.html#protection"><i class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M12 3.5 5 6v5.5c0 4.4 3 7.6 7 9 4-1.4 7-4.6 7-9V6l-7-2.5Z"/><path d="m9 12 2 2 4-4"/></svg></i><div><b>Insurance protection</b><span>Income, family and liability cover</span></div></a></div>
   </div>
 </section>
 
-<!-- ================= STEPS ================= -->
-<section class="steps">
+<!-- ================= CLOSING ================= -->
+<section class="closing">
   <div class="wrap">
-    <h2>From first question to the keys</h2>
-    <ol>
-      <li><b>A free first call</b>Fifteen minutes on where you stand. Nothing to prepare, nothing to sign.</li>
-      <li><b>We take your case to the market</b>Hundreds of lenders or insurers instead of one, with a clear comparison.</li>
-      <li><b>Paperwork and signing</b>We handle the documents and the bank's questions, right through to the notary and payout.</li>
-      <li><b>And afterwards</b>We're still the people you call when your fixed rate ends or your life changes.</li>
-    </ol>
-  </div>
-</section>
-
-<!-- ================= TEAM ================= -->
-<section class="founders" id="team">
-  <div class="wrap">
-    <h2>Two founders, not a call centre</h2>
-    <p class="lede">Both of us have Indian roots and built our careers in German finance. We take the time to explain things properly instead of handing you a form.</p>
-    <div class="grid">
-      <div class="person">
-        <img src="img/kashish.jpg" alt="Kashish Arenja">
-        <div>
-          <h3>Kashish Arenja</h3>
-          <div class="role">Managing director. German, English, Hindi</div>
-          <p>More than eight years in German finance and over 400 clients guided into a home of their own. Grew up in Germany.</p>
-          <q>What matters to me is finding a solution that genuinely fits what someone wants.</q>
-        </div>
-      </div>
-      <div class="person">
-        <img src="img/mayur.jpg" alt="Mayur Raj">
-        <div>
-          <h3>Mayur Raj</h3>
-          <div class="role">Managing director. German, English, Hindi</div>
-          <p>Trained bank clerk and mortgage specialist with many years in the industry. Lives in Hamburg.</p>
-          <q>I enjoy helping people turn the dream of their own home into something real.</q>
-        </div>
-      </div>
+    <div class="cta">
+      <h2>Not sure where to start?</h2>
+      <p>Book fifteen minutes with us. At worst, you'll know your options and can think about them in peace.</p>
+      <a class="btn gold" style="background:#fff;color:var(--navy)" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a>
     </div>
-  </div>
-</section>
-
-<!-- ================= NEWSLETTER ================= -->
-<section class="news">
-  <div class="wrap">
     <div class="newsbox">
       <div>
         <h2>The Interest Rate Update, every Monday</h2>
@@ -500,35 +433,7 @@
         <label><input type="checkbox" name="marketing" required><span id="mtext">Yes, send me the weekly Interest Rate Update, new property and financing offers, and money tips for expats in Germany by email from Arenja &amp; Raj Finanz GmbH. I can unsubscribe at any time with the link in every email or by writing to info@arfinanz.de. <a href="/privacy/">Privacy policy</a></span></label>
         <div class="nmsg" id="nmsg" role="status"></div>
       </form>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FAQ ================= -->
-<section class="faq" id="faq" style="padding-top:0">
-  <div class="wrap">
-    <div>
-      <h2>Questions we get asked most</h2>
-      <p class="lede">Something else on your mind? Ask it on the first call.</p>
-    </div>
-    <div>
-      <details><summary>What does your advice cost?</summary><p>For a mortgage, nothing. The lender pays us a commission once the loan is paid out, and the rate is the same whichever lender you choose. For insurance, the insurer pays us. The first call is always free and there's nothing to sign.</p></details>
-      <details><summary>Can I get a mortgage without a German passport?</summary><p>Yes. Many lenders finance EU citizens, permanent residents and Blue Card holders. With other permits it depends on the lender and how long your permit runs. That's exactly what we check for you.</p></details>
-      <details><summary>How much equity do I need?</summary><p>Ideally the purchase costs (roughly 8 to 15 % of the price, depending on the state and agent) plus some savings. Buying with less is possible with some lenders, at a higher rate.</p></details>
-      <details><summary>Should I switch to private health insurance?</summary><p>It depends on your income, your age, your family plans and how long you'll stay in Germany. Our health insurance check gives you a first answer; on the call we go through the details.</p></details>
-      <details><summary>Do you advise in English?</summary><p>In English, Hindi and German. Documents from the bank are in German, and we explain every line.</p></details>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FINAL CTA ================= -->
-<section class="final">
-  <div class="wrap">
-    <div>
-      <h2>Not sure where to start?</h2>
-      <p>Book fifteen minutes with us. At worst, you'll know your options and can think about them in peace.</p>
-    </div>
-    <a class="btn gold" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a>
+    
   </div>
 </section>
 
@@ -540,8 +445,8 @@
         <p style="margin:0;max-width:34ch">Independent advice on mortgages, property, insurance and retirement for internationals in Germany.</p>
       </div>
       <div><h5>Calculators</h5><a href="finanzierung.html">Financing check</a><a href="krankenversicherung.html">Health insurance</a><a href="basisrente.html">Retirement and Basisrente</a><a href="rental/">Rental property</a></div>
-      <div><h5>Learn</h5><a href="guides/">All guides</a><a href="#topics">What we advise on</a><a href="#faq">FAQ</a></div>
-      <div><h5>Company</h5><a href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a call</a><a href="mailto:info@arfinanz.de">info@arfinanz.de</a><a href="https://www.instagram.com/arfinanz/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@arfinanz" target="_blank" rel="noopener">TikTok</a><a href="/imprint/">Imprint</a><a href="/privacy/">Privacy</a></div>
+      <div><h5>Learn</h5><a href="guides/">All guides</a><a href="advice.html">What we advise on</a><a href="about.html#faq">FAQ</a></div>
+      <div><h5>Company</h5><a href="about.html">About us</a><a href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a call</a><a href="mailto:info@arfinanz.de">info@arfinanz.de</a><a href="https://www.instagram.com/arfinanz/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@arfinanz" target="_blank" rel="noopener">TikTok</a><a href="/imprint/">Imprint</a><a href="/privacy/">Privacy</a></div>
     </div>
     <div class="legal">Arenja &amp; Raj Finanz GmbH, Haselnussweg 2, 21039 Escheburg. Office in Hamburg-Bergedorf. Registered intermediary under §34d, §34f and §34i GewO, IHK zu Lübeck.<br>The calculators on this site are illustrative estimates, not financial, insurance or tax advice, and not an offer.</div>
   </div>
@@ -559,21 +464,22 @@
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!sheet.hidden)shut();});
 }
 
-/* Live rate card: same source as the financing check (/api/rates, proxied via _redirects) */
+/* Live rates: /api/rates is proxied (see _redirects) to the weekly rates.json. Middle = 100 % financing, ±0.2 for 90 % and 110 %. */
 (function(){
   const fmt=n=>new Intl.NumberFormat("en-GB",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(Math.round(n));
-  const pc=n=>n.toLocaleString("en-GB",{minimumFractionDigits:1,maximumFractionDigits:2})+" %";
-  const paint=(r,week)=>{
-    const lab=["good offer","typical","higher"];
+  const pc=n=>n.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2})+" %";
+  fetch("/api/rates",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+    let r=null, week=null;
+    if(d&&d.mortgage&&d.mortgage.rates){ r=d.mortgage.rates; week=d.mortgage.week; }
+    else if(d&&typeof d.mortgage10y==="number"&&(!d.updated||(Date.now()-Date.parse(d.updated))/864e5<=10)){
+      const m=d.mortgage10y; r=[m-0.2,m,m+0.2]; week=d.week; }
+    if(!r) return;                                   // no current value: keep the box hidden rather than show old numbers
+    const lab=["90 % financing","100 % financing","110 % financing"];
     document.getElementById("rc-band").innerHTML=r.map((x,i)=>`<div class="${i===1?"mid":""}"><b>${pc(x)}</b><small>${lab[i]}</small></div>`).join("");
     const pay=x=>400000*(x/100+0.015)/12;
-    document.getElementById("rc-ex").innerHTML=`On a <b>€400,000</b> loan that is about <b>${fmt(pay(r[0]))} to ${fmt(pay(r[2]))}</b> a month.`;
+    document.getElementById("rc-ex").innerHTML=`10 years fixed. On a <b>€400,000</b> loan with 1.5 % repayment that is about <b>${fmt(pay(r[1]))}</b> a month.`;
     if(week) document.getElementById("rc-week").textContent=week;
-  };
-  fetch("/api/rates").then(r=>r.ok?r.json():Promise.reject()).then(d=>{
-    if(d&&d.mortgage&&d.mortgage.rates) return paint(d.mortgage.rates,d.mortgage.week);
-    if(d&&typeof d.mortgage10y==="number"&&(!d.updated||(Date.now()-Date.parse(d.updated))/864e5<=21)){
-      const m=Math.round(d.mortgage10y*10)/10; paint([+(m-0.2).toFixed(2),m,+(m+0.2).toFixed(2)],d.week); }
+    document.getElementById("rates").hidden=false;
   }).catch(()=>{});
 })();
 
