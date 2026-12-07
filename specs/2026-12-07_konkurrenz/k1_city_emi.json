@@ -1,0 +1,71 @@
+{
+ "start": 0.3,
+ "dur": 5.1,
+ "avoid_heads": false,
+ "table_hook": true,
+ "table": {
+  "title": "Same 70 m² flat – find your city 👇",
+  "headers": [
+   "City",
+   "Flat price",
+   "EMI a month"
+  ],
+  "rows": [
+   [
+    "Munich",
+    "€508,000",
+    "€2,540"
+   ],
+   [
+    "Berlin",
+    "€354,000",
+    "€1,770"
+   ],
+   [
+    "Hamburg",
+    "€328,000",
+    "€1,640"
+   ],
+   [
+    "Frankfurt",
+    "€293,000",
+    "€1,470"
+   ],
+   [
+    "Stuttgart",
+    "€266,000",
+    "€1,330"
+   ],
+   [
+    "Cologne",
+    "€259,000",
+    "€1,290"
+   ]
+  ],
+  "highlight": 0,
+  "row_h": 62,
+  "note": "Example: Q3 2026 median price, 4.00% fixed + 2% paid off a year."
+ },
+ "blocks": [
+  [
+   "Same flat in Germany 🇩🇪 – but in Munich your EMI is almost DOUBLE",
+   58,
+   "red"
+  ],
+  [
+   "Your job picks the city – the city picks your EMI",
+   46,
+   "red"
+  ],
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide",
+   50,
+   "yellow"
+  ]
+ ]
+}
