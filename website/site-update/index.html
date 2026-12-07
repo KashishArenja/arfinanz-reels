@@ -418,12 +418,7 @@
     <div class="cards">
       <div class="card big">
         <h3>Financing check</h3>
-        <p>Buying, refinancing or a personal loan. See what your financing could cost with this week's rates.</p>
-        <div class="rates" id="rates" hidden>
-          <div class="rh"><span class="live">This week's rates</span><span id="rc-week"></span></div>
-          <div class="band" id="rc-band"></div>
-          <p class="ex" id="rc-ex"></p>
-        </div>
+        <p>Buying, refinancing or a personal loan: answer a few questions and see which banks would finance you, at what rate and what monthly payment. Free, two minutes.</p>
         <div class="tracks">
           <a href="finanzierung.html?track=purchase">I want to buy a property<em>2 min</em></a>
           <a href="finanzierung.html?track=refinance">My fixed rate is ending<em>2 min</em></a>
@@ -503,25 +498,6 @@
   sheet.addEventListener("click",e=>{if(e.target.closest("a"))shut();});
   document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!sheet.hidden)shut();});
 }
-
-/* Live rates: /api/rates is proxied (see _redirects) to the weekly rates.json. Middle = 100 % financing, ±0.2 for 90 % and 110 %. */
-(function(){
-  const fmt=n=>new Intl.NumberFormat("en-GB",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(Math.round(n));
-  const pc=n=>n.toLocaleString("en-GB",{minimumFractionDigits:2,maximumFractionDigits:2})+" %";
-  fetch("/api/rates",{cache:"no-store"}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
-    let r=null, week=null;
-    if(d&&d.mortgage&&d.mortgage.rates){ r=d.mortgage.rates; week=d.mortgage.week; }
-    else if(d&&typeof d.mortgage10y==="number"&&(!d.updated||(Date.now()-Date.parse(d.updated))/864e5<=10)){
-      const m=d.mortgage10y; r=[m-0.2,m,m+0.2]; week=d.week; }
-    if(!r) return;                                   // no current value: keep the box hidden rather than show old numbers
-    const lab=["90 % financing","100 % financing","110 % financing"];
-    document.getElementById("rc-band").innerHTML=r.map((x,i)=>`<div class="${i===1?"mid":""}"><b>${pc(x)}</b><small>${lab[i]}</small></div>`).join("");
-    const pay=x=>400000*(x/100+0.015)/12;
-    document.getElementById("rc-ex").innerHTML=`10 years fixed. On a <b>€400,000</b> loan with 1.5 % repayment that is about <b>${fmt(pay(r[1]))}</b> a month.`;
-    if(week) document.getElementById("rc-week").textContent=week;
-    document.getElementById("rates").hidden=false;
-  }).catch(()=>{});
-})();
 
 /* Newsletter sign-up with consent proof (double opt-in mail is sent by the newsletter tool) */
 (function(){
