@@ -231,6 +231,9 @@
   .fitline{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;margin:0 0 8px;font-size:14.5px;color:#C9D5E3}
   .fitline b{color:#fff;font-size:19px}.fitline em{font-style:normal;font-weight:600}
   @media (max-width:760px){ .bigprice{font-size:36px} }
+  .step.res .unlock{margin:18px 0 26px;border-color:var(--navy);box-shadow:0 10px 30px rgba(0,51,102,.08)}
+  .app>*,.app main,.stagewrap,#stage{min-width:0}
+  .app>*{min-width:0}
 </style>
 </head>
 <body>
@@ -696,20 +699,6 @@ function result(){
   stage.innerHTML=`<div class="step res">
     <h1>${title}</h1>
     <p class="lead">${c.afford?`Here is how much the banks we work with would likely lend you, and the property price that means for you, based on ${when}.`:`Here is what your ${A.track==="personal"?"loan":"financing"} could cost with ${A.track==="personal"?"four":"three"} of the banks we work with, based on ${when}.`}</p>
-    <div class="facts" style="--n:${c.facts.length}">${c.facts.map(f=>`<div><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
-
-    <section class="board locked" id="board" aria-label="Bank offers">
-      <div class="board-head"><h2>${c.afford?"You could buy for up to":"Estimated offers for you"}</h2><p>${c.basis}</p></div>
-      ${c.afford?`<div class="bigprice val">${eur(c.f.maxPrice(c.rates[1]))}</div><p class="bigsub">with a monthly payment of about <b class="val">${eur(c.f.maxPay)}</b></p>`:""}
-      ${fit}
-      <table class="rows">
-        <thead><tr><th>Bank</th><th>Rate</th>${c.afford?`<th>Max. loan</th><th>Max. price</th>`:`<th>Monthly</th>${c.cmp?`<th class="hide-m">Difference</th>`:""}`}</tr></thead>
-        <tbody>${rows}</tbody>
-      </table>
-      <div class="lockbar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Enter your details below to see the numbers.</div>
-      <div class="more">We also compare other banks for you, including banks that work with Blue Card holders and people new to Germany.</div>
-    </section>
-
     <form class="unlock" id="unlock" novalidate>
       <h3>${c.afford?"See your price range":"See your offers"}</h3>
       <p>We show the numbers right away. ${CONFIG.advisorName} will then call you ${CONFIG.callPromise} to check them against your full profile and get you the real offers from the banks.</p>
@@ -725,6 +714,20 @@ function result(){
       <button class="btn gold" type="submit">${c.afford?"Show my price range":"Show my offers"}</button>
       <div class="safe"><span>Free and non-binding</span><span>No SCHUFA check</span><span>Your data stays with us</span></div>
     </form>
+    <div class="facts" style="--n:${c.facts.length}">${c.facts.map(f=>`<div><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
+
+    <section class="board locked" id="board" aria-label="Bank offers">
+      <div class="board-head"><h2>${c.afford?"You could buy for up to":"Estimated offers for you"}</h2><p>${c.basis}</p></div>
+      ${c.afford?`<div class="bigprice val">${eur(c.f.maxPrice(c.rates[1]))}</div><p class="bigsub">with a monthly payment of about <b class="val">${eur(c.f.maxPay)}</b></p>`:""}
+      ${fit}
+      <table class="rows">
+        <thead><tr><th>Bank</th><th>Rate</th>${c.afford?`<th>Max. loan</th><th>Max. price</th>`:`<th>Monthly</th>${c.cmp?`<th class="hide-m">Difference</th>`:""}`}</tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+      <div class="lockbar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Enter your details above to see the numbers.</div>
+      <div class="more">We also compare other banks for you, including banks that work with Blue Card holders and people new to Germany.</div>
+    </section>
+
 
     <div class="done-box" id="donebox"></div>
 

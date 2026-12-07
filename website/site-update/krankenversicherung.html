@@ -240,6 +240,9 @@
   .choose:disabled{cursor:default;opacity:.55}.choose.on{background:#7FD8A8;color:#04331C;opacity:1}
   .rows tr.chosen td{background:rgba(127,216,168,.10)}
   @media (max-width:760px){ .choose{padding:8px 12px;font-size:13px} }
+  .step.res .unlock{margin:18px 0 26px;border-color:var(--navy);box-shadow:0 10px 30px rgba(0,51,102,.08)}
+  .app>*,.app main,.stagewrap,#stage{min-width:0}
+  .app>*{min-width:0}
 </style>
 </head>
 <body>
@@ -607,19 +610,6 @@ function result(){
   stage.innerHTML=`<div class="step res">
     <h1>Your offers are ready</h1>
     <p class="lead">${lead}</p>
-    <div class="facts" style="--n:${facts.length}">${facts.map(f=>`<div><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
-
-    <section class="board locked" id="board" aria-label="Insurance offers">
-      <div class="board-head"><h2>Your expected offers</h2><p>Full cover incl. long-term care, start 2027</p></div>
-      <ul class="cover">${coverLine().map(x=>`<li>${x}</li>`).join("")}</ul>
-      <table class="rows">
-        <thead><tr><th>Insurer</th><th>Expected premium</th>${c.gkv?`<th class="hide-m">Difference</th>`:""}<th class="pickcell"></th></tr></thead>
-        <tbody>${rows}</tbody>
-      </table>
-      <div class="lockbar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Enter your details below to see the numbers.</div>
-      <div class="more"><b>We compare 23 insurers for you, not just these three.</b> These are expected premiums. Your final premium is set once we have gone through the health questions with you by phone.</div>
-    </section>
-
     <form class="unlock" id="unlock" novalidate>
       <h3>See your offers</h3>
       <p>We show the numbers right away. ${CONFIG.advisorName} will then call you ${CONFIG.callPromise}, go through the health questions with you and get the real offers from the insurers.</p>
@@ -635,6 +625,19 @@ function result(){
       <button class="btn gold" type="submit">Show my offers</button>
       <div class="safe"><span>Free and non-binding</span><span>No health questions online</span><span>Your data stays with us</span></div>
     </form>
+    <div class="facts" style="--n:${facts.length}">${facts.map(f=>`<div><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
+
+    <section class="board locked" id="board" aria-label="Insurance offers">
+      <div class="board-head"><h2>Your expected offers</h2><p>Full cover incl. long-term care, start 2027</p></div>
+      <ul class="cover">${coverLine().map(x=>`<li>${x}</li>`).join("")}</ul>
+      <table class="rows">
+        <thead><tr><th>Insurer</th><th>Expected premium</th>${c.gkv?`<th class="hide-m">Difference</th>`:""}<th class="pickcell"></th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+      <div class="lockbar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Enter your details above to see the numbers.</div>
+      <div class="more"><b>We compare 23 insurers for you, not just these three.</b> These are expected premiums. Your final premium is set once we have gone through the health questions with you by phone.</div>
+    </section>
+
 
     <div class="done-box" id="donebox"></div>
 
