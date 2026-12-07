@@ -1,0 +1,28 @@
+{
+ "start": 1.3,
+ "dur": 5.1,
+ "list": {
+  "title": "Car in Germany? 🇩🇪 SHOCK letter: 4.8 million drivers pay more in 2027 – new region class",
+  "items": [
+   "📍 Claims in your district set your price",
+   "📈 2027: 46 districts worse – 4.8 million drivers",
+   "📉 63 districts better – 5.2 million drivers",
+   "📬 Price up because of it? Check your letter",
+   "✂️ You may cancel early – usually 1 month",
+   "🇮🇳 First car here? Compare before you renew"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free car insurance check",
+   50,
+   "yellow"
+  ]
+ ]
+}

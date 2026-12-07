@@ -1,0 +1,55 @@
+{
+ "hook": "Came to Germany at 30? 🇩🇪 BRUTAL truth: €5,000 pay a month = about €1,800 pension. Find your salary 👇",
+ "headers": [
+  "SALARY / YEAR",
+  "PAY / MONTH",
+  "YOUR PENSION / MONTH"
+ ],
+ "rows": [
+  [
+   "€40,000",
+   "€3,333",
+   "€1,211"
+  ],
+  [
+   "€50,000",
+   "€4,167",
+   "€1,514"
+  ],
+  [
+   "€60,000",
+   "€5,000",
+   "€1,817"
+  ],
+  [
+   "€70,000",
+   "€5,833",
+   "€2,120"
+  ],
+  [
+   "€80,000",
+   "€6,667",
+   "€2,423"
+  ],
+  [
+   "€100,000",
+   "€8,333",
+   "€3,029"
+  ]
+ ],
+ "colors": [
+  "yel",
+  "white",
+  "red"
+ ],
+ "highlight": 2,
+ "footer": [
+  "🇩🇪 German colleague who started at 25: €2,063",
+  "State pension, work 30 to 67, today's values, before tax + health insurance"
+ ],
+ "cta": "Comment PENSION for the free pension guide 👇",
+ "start": 0.8,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}

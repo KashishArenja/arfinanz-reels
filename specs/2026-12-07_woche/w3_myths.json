@@ -1,0 +1,44 @@
+{
+ "start": 0.8,
+ "dur": 5.1,
+ "compare": {
+  "left": {
+   "title": "❌ Myth",
+   "points": [
+    "German passport needed",
+    "Fluent German needed",
+    "Bank only in German",
+    "Wait for PR first"
+   ],
+   "style": "red",
+   "point_style": "white"
+  },
+  "right": {
+   "title": "✅ Reality",
+   "points": [
+    "Blue Card can be enough",
+    "Interpreter at notary",
+    "Advice in English",
+    "Blue Card often OK"
+   ],
+   "style": "yellow"
+  }
+ },
+ "blocks": [
+  [
+   "Indians in Germany 🇩🇪: the 4 BIGGEST home loan myths that keep you renting",
+   56,
+   "white"
+  ],
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ]
+}

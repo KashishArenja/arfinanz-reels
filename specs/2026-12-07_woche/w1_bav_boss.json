@@ -1,0 +1,55 @@
+{
+ "hook": "No EPF in Germany? 🇩🇪 Your boss must add up to €608 a year to your pension – FREE MONEY. Find your amount 👇",
+ "headers": [
+  "YOU PUT IN / MONTH",
+  "BOSS MUST ADD",
+  "BOSS ADDS IN 10 YEARS"
+ ],
+ "rows": [
+  [
+   "€100",
+   "€15",
+   "€1,800"
+  ],
+  [
+   "€150",
+   "€22.50",
+   "€2,700"
+  ],
+  [
+   "€200",
+   "€30",
+   "€3,600"
+  ],
+  [
+   "€250",
+   "€37.50",
+   "€4,500"
+  ],
+  [
+   "€300",
+   "€45",
+   "€5,400"
+  ],
+  [
+   "€338",
+   "€50.70",
+   "€6,084"
+  ]
+ ],
+ "colors": [
+  "yel",
+  "white",
+  "green"
+ ],
+ "highlight": 5,
+ "footer": [
+  "🇮🇳 No EPF here: nobody opens it for you – ask HR",
+  "Company pension (bAV), §1a BetrAVG, 2026. Not if your boss saves no social costs"
+ ],
+ "cta": "Comment PENSION for the free pension guide 👇",
+ "start": 0.5,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}

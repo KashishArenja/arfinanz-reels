@@ -1,0 +1,28 @@
+{
+ "start": 0.5,
+ "dur": 5.1,
+ "list": {
+  "title": "Fired in Germany? 🇩🇪 DEADLINE: only 3 weeks to fight it – and you pay your own lawyer, even if you win",
+  "items": [
+   "📅 Sue within 3 weeks – or the firing stands",
+   "⚖️ 1st court: each side pays its own lawyer",
+   "💶 Higher salary = higher lawyer bill",
+   "🇮🇳 Blue Card? Losing your job can hit your visa",
+   "🛡️ Legal insurance can pay your lawyer",
+   "⏳ Only after a waiting time – often 3 months"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free legal insurance check",
+   50,
+   "yellow"
+  ]
+ ]
+}
