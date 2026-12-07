@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AVD check: your state bonus with the new Altersvorsorgedepot | AR Finanz</title>
+<link rel="canonical" href="https://arfinanz.de/avd">
+<meta name="description" content="The new Altersvorsorgedepot (AVD) from 2027: see how much the state adds to your savings, what your depot could be worth and what it pays you later. Two minutes, free, for expats in Germany.">
+<link rel="icon" href="/apple-touch-icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{
+    font-family:"Geist";
+    src:url("fonts/geist.woff2") format("woff2");
+    font-weight:100 900; font-style:normal; font-display:swap;
+  }
+  :root{
+    --navy:#003366;      /* brand */
+    --deep:#0A1E36;      /* panels */
+    --ink:#0F1E30;       /* text */
+    --slate:#5A6B80;     /* secondary text */
+    --line:#DCE3EC;
+    --mist:#EEF2F7;
+    --gold:#003366;      /* primary action = brand navy */
+    --tint:#F4F7FB;
+    --gold-ink:#7A4E00;
+    --green:#1F7A52;
+    --red:#B4321F;
+    --serif:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    --font:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{font-family:var(--font);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.5}
+  button,input,select{font:inherit;color:inherit}
+  button{cursor:pointer}
+  a{color:var(--navy)}
+  :focus-visible{outline:3px solid #F4A300;outline-offset:2px;border-radius:6px}
+
+  /* ---------- Frame ---------- */
+  .app{display:grid;grid-template-columns:minmax(300px,380px) 1fr;min-height:100vh}
+  aside{background:var(--tint);border-right:1px solid #E2E9F1;color:#4A5A6E;padding:34px 36px 30px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--navy)}
+  .brand img{display:block;height:58px;width:auto}
+  .brand .tag{font-size:13px;color:var(--slate);line-height:1.35;border-left:1px solid #D2DCE8;padding-left:14px}
+  .mark{width:40px;height:40px;border-radius:10px;background:var(--navy);border:1.5px solid rgba(244,163,0,.65);display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:-.3px;color:#fff}
+  .brand b{font-size:17px;font-weight:700;letter-spacing:-.2px}
+  .brand small{display:block;font-size:12.5px;color:#8FA3BA;font-weight:400}
+
+  .advisor{margin-top:44px;display:flex;gap:14px;align-items:center}
+  .photo{width:64px;height:64px;border-radius:50%;object-fit:cover;background:var(--navy);display:grid;place-items:center;font-weight:700;font-size:22px;color:#fff;flex:none;border:2px solid #fff;box-shadow:0 0 0 1px #D2DCE8}
+  .advisor p{margin:0;font-size:15px;line-height:1.4}
+  .advisor p strong{color:var(--ink);font-weight:600;display:block;font-size:16px}
+
+  .route{list-style:none;margin:46px 0 0;padding:0;position:relative}
+  .route::before{content:"";position:absolute;left:13px;top:14px;bottom:14px;width:2px;background:#DCE3EC}
+  .route li{display:flex;gap:16px;align-items:center;padding:11px 0;position:relative;color:#8A99AB;font-size:15.5px;transition:color .2s}
+  .route .dot{width:28px;height:28px;border-radius:50%;background:var(--tint);border:2px solid #C9D5E3;display:grid;place-items:center;font-size:12.5px;font-weight:700;flex:none;z-index:1}
+  .route li.now{color:var(--ink);font-weight:600}
+  .route li.now .dot{border-color:var(--navy);color:var(--navy);background:#fff}
+  .route li.done{color:#4A5A6E}
+  .route li.done .dot{background:var(--navy);border-color:var(--navy);color:#fff}
+
+  .proof{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:auto 0 26px;padding-top:28px}
+  .proof div{border-top:1px solid #DCE3EC;padding-top:12px}
+  .proof dt{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:-.03em;color:var(--ink);margin:0}
+  .proof dd{margin:2px 0 0;font-size:13px;color:var(--slate)}
+  .aside-foot{font-size:13.5px;line-height:1.55;color:var(--slate)}
+  .aside-foot a{color:var(--navy);text-decoration:none;font-weight:600}
+  .stars{color:#F4A300;letter-spacing:2px;margin-right:6px}
+  .aside-foot p{margin:0 0 10px}
+
+  /* Mobile top bar */
+  .mbar{display:none}
+
+  /* ---------- Main ---------- */
+  main{padding:72px clamp(24px,6vw,88px) 60px;display:flex;flex-direction:column;position:relative}
+  .dprog{position:absolute;left:0;right:0;top:0;height:4px;background:var(--mist)}
+  .dprog i{display:block;height:100%;width:4%;background:var(--gold);transition:width .35s ease}
+  .stagewrap{width:100%;max-width:600px}
+  .back{background:none;border:0;padding:6px 0;color:var(--slate);font-size:15px;margin-bottom:26px;display:inline-flex;gap:8px;align-items:center}
+  .back svg{width:16px;height:16px}
+  .back:hover{color:var(--navy)}
+  .back[hidden]{display:none}
+  .count{font-size:14px;color:var(--slate);margin:0 0 10px}
+  h1{font-family:var(--serif);font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.035em;font-weight:600;color:var(--navy);margin:0 0 12px;max-width:20ch}
+  .lead{color:var(--slate);margin:0 0 30px;max-width:52ch;font-size:16.5px}
+  .step{animation:in .22s ease-out}
+  @keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  /* Options as rows */
+  .opts{display:grid;gap:10px;max-width:520px}
+  .opts.two{grid-template-columns:1fr 1fr;max-width:600px}
+  .opt{display:flex;align-items:center;gap:16px;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:17px 18px;min-height:62px;transition:border-color .12s,background .12s}
+  .opt:hover{border-color:var(--navy)}
+  .opt .rad{width:20px;height:20px;border-radius:50%;border:2px solid #B5C1D0;flex:none;position:relative;transition:border-color .12s}
+  .opt.sel{border-color:var(--navy);background:#F2F6FB}
+  .opt.sel .rad{border-color:var(--navy)}
+  .opt.sel .rad::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--navy)}
+  .opt span{display:flex;flex-direction:column;line-height:1.3}
+  .opt .ico{width:44px;height:44px;border-radius:12px;background:var(--mist);display:grid;place-items:center;flex:none;color:var(--navy);transition:background .12s}
+  .opt .ico svg{width:24px;height:24px}
+  .opt:hover .ico,.opt.sel .ico{background:#E2EAF4}
+  .opts.big .opt{padding:18px 20px;min-height:80px}
+  .opts.big .rad{display:none}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--mist);font-size:14px;color:var(--slate);max-width:520px}
+  .trust b{color:var(--ink);font-weight:600}
+  .trust .st{color:var(--gold);letter-spacing:1.5px;margin-right:4px}
+  .opt b{font-weight:600;font-size:16.5px}
+  .opt small{color:var(--slate);font-size:14px;margin-top:3px}
+
+  /* Number input */
+  .numrow{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;max-width:560px}
+  .num{flex:1;min-width:240px;position:relative;border-bottom:2px solid var(--line);transition:border-color .15s}
+  .num:focus-within{border-color:var(--navy)}
+  .num input{width:100%;border:0;outline:none;background:transparent;font-size:clamp(34px,4.6vw,46px);font-weight:600;letter-spacing:-.02em;padding:6px 90px 8px 0;color:var(--navy)}
+  .num input::placeholder{color:#C3CDD9}
+  .num .unit{position:absolute;right:0;bottom:16px;font-size:18px;color:var(--slate);font-weight:500}
+  .btn{border:0;border-radius:12px;padding:16px 28px;font-weight:700;font-size:16px;background:var(--navy);color:#fff;transition:background .15s,opacity .15s}
+  .btn:hover{background:#0B4683}
+  .btn:disabled{opacity:.35;cursor:not-allowed}
+  .btn.gold{background:var(--navy);color:#fff}
+  .btn.gold:hover{background:#0B4683}
+  .btn.line{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+  .help{font-size:14px;color:var(--slate);margin-top:14px;max-width:52ch}
+  .err{font-size:14px;color:var(--red);margin-top:10px;min-height:20px}
+  select.sel{font-size:20px;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;min-width:280px}
+
+  .note{border-left:3px solid var(--navy);background:var(--tint);padding:18px 20px;border-radius:0 12px 12px 0;margin:0 0 26px;max-width:560px}
+  .note p{margin:0;color:#3B4A5C}
+
+  /* Loading */
+  .checks{list-style:none;padding:0;margin:8px 0 0;max-width:460px}
+  .checks li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--mist);color:#A4B0BF;transition:color .25s}
+  .checks li.done,.checks li.run{color:var(--ink)}
+  .checks .c{width:22px;height:22px;border-radius:50%;border:2px solid #C8D2DE;flex:none;display:grid;place-items:center}
+  .checks li.run .c{border-color:var(--navy);border-right-color:transparent;animation:spin .7s linear infinite}
+  .checks li.done .c{background:var(--navy);border-color:var(--navy)}
+  .checks li.done .c::after{content:"";width:8px;height:4px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- Results ---------- */
+  .res{max-width:720px}
+  .facts{display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:0;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;margin:6px 0 30px}
+  .facts div{padding:16px 18px;border-right:1px solid var(--line)}
+  .facts div:last-child{border-right:0;background:var(--navy);color:#fff}
+  .facts span{display:block;font-size:13.5px;color:var(--slate)}
+  .facts div:last-child span{color:#B9CBE0}
+  .facts b{font-size:21px;font-weight:700;letter-spacing:-.01em}
+
+  .board{border-radius:20px;background:var(--navy);color:#fff;padding:26px 26px 10px;position:relative;overflow:hidden}
+  .board-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+  .board-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:-.02em}
+  .board-head p{margin:0;color:#8FA3BA;font-size:14px}
+  .rows{width:100%;border-collapse:collapse}
+  .rows th{font-size:13.5px;font-weight:500;color:#8FA3BA;text-align:right;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .rows th:first-child{text-align:left}
+  .rows td{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.08);text-align:right;font-size:22px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+  .rows tr:last-child td{border-bottom:0}
+  .rows td:first-child{text-align:left;font-size:18px;font-weight:600;letter-spacing:0;white-space:normal}
+  .rows td:first-child small{display:block;font-size:13.5px;font-weight:400;color:#8FA3BA;margin-top:2px}
+  .rows td .sub{display:block;font-size:12.5px;font-weight:500;color:#8FA3BA;letter-spacing:0}
+  .rows td.delta{font-size:15px}
+  .up{color:#FF9B85}.down{color:#7FD8A8}
+  .val{transition:filter .9s ease, opacity .9s ease}
+  .locked .val{filter:blur(9px);opacity:.75;user-select:none}
+  .lockbar{display:flex;align-items:center;gap:10px;font-size:14px;color:#C9D5E3;padding:14px 0 18px}
+  .lockbar svg{width:16px;height:16px;flex:none}
+  .unlocked .lockbar{display:none}
+  .more{font-size:14px;color:#8FA3BA;padding:4px 0 18px}
+
+  .unlock{margin-top:22px;border:1.5px solid var(--line);border-radius:20px;padding:26px}
+  .unlock h3{margin:0 0 6px;font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.025em;color:var(--navy)}
+  .unlock>p{margin:0 0 20px;color:var(--slate);max-width:56ch}
+  .grid3{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .grid3 .wide{grid-column:1/-1}
+  .fld label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+  .fld input{width:100%;font-size:17px;padding:14px 15px;border:1.5px solid var(--line);border-radius:11px;outline:none;background:#fff}
+  .fld input:focus{border-color:var(--navy)}
+  .fld input.bad{border-color:var(--red)}
+  .tick{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#3B4A5C;margin:16px 0 0;line-height:1.45}
+  .tick input{width:19px;height:19px;margin-top:1px;flex:none;accent-color:var(--navy)}
+  .tick.news{border:1.5px solid #D6E2F0;background:var(--tint);border-radius:12px;padding:14px 16px;margin-top:14px;cursor:pointer}
+  .tick.news b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+  .tick.news small{display:block;margin-top:8px;font-size:12px;color:var(--slate);line-height:1.45}
+  .unlock .btn{margin-top:20px;width:100%;font-size:17px;padding:18px}
+  .safe{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--slate);margin-top:14px}
+  .safe span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:7px;vertical-align:1px}
+
+  .done-box{display:none;margin-top:22px;border-radius:20px;background:#F2F6FB;padding:26px}
+  .done-box.show{display:block}
+  .done-box h3{margin:0 0 8px;color:var(--navy);font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.025em}
+  .done-box p{margin:0 0 18px;color:#3B4A5C;max-width:58ch}
+  .done-box .row{display:flex;gap:10px;flex-wrap:wrap}
+  .done-box a{text-decoration:none}
+
+  .fine{font-size:12.5px;color:var(--slate);margin:18px 0 0;max-width:72ch;line-height:1.55}
+
+  footer{margin-top:auto;padding-top:48px;font-size:13px;color:var(--slate)}
+  footer a{color:var(--slate)}
+
+  /* ---------- Mobile ---------- */
+  @media (max-width:900px){
+    .app{grid-template-columns:1fr}
+    aside{display:none}
+    .mbar{display:block;position:sticky;top:0;z-index:10;background:#fff;color:var(--ink);border-bottom:1px solid #E6ECF3}
+    .mbar .top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+    .mbar .brand b{font-size:16px}
+    .mbar .mark{width:34px;height:34px;font-size:13px}
+    .mbar a.call{color:var(--navy);font-size:14px;font-weight:600;text-decoration:none;border:1px solid #C9D5E3;border-radius:99px;padding:6px 12px}
+    .mbar .chap{display:flex;justify-content:space-between;font-size:13px;color:var(--slate);padding:0 18px 8px}
+    .mbar .chap b{color:var(--ink);font-weight:600}
+    .mbar .bar{height:3px;background:#E6ECF3}
+    .mbar .bar i{display:block;height:100%;background:var(--navy);width:4%;transition:width .3s}
+    main{padding:26px 20px 40px}
+    .dprog{display:none}
+    .opts.two{grid-template-columns:1fr}
+    .grid3{grid-template-columns:1fr}
+    .board{padding:20px 18px 6px;border-radius:16px}
+    .rows td{font-size:18px;padding:16px 0}
+    .rows td:first-child{font-size:16px}
+    .rows .hide-m{display:none}
+    .facts{grid-template-columns:1fr 1fr}
+    .facts div{border-bottom:1px solid var(--line)}
+    .facts div:last-child{grid-column:1/-1}
+    .unlock{padding:20px}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  /* Basisrente additions */
+  .board{padding:28px 28px 8px}
+  .hero{padding:4px 0 22px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .hero .k{display:block;color:#B9CBE0;font-size:15px}
+  .hero .big{display:inline-block;font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:6px 0 8px}
+  .hero .big em{font-style:normal;font-size:20px;font-weight:500;color:#B9CBE0;letter-spacing:0}
+  .hero .k2{display:block;color:#C9D5E3;font-size:15px;max-width:58ch}
+  .block{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .block h3{margin:0 0 14px;font-size:17px;font-weight:600;color:#fff}
+  .split{display:flex;height:14px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.08)}
+  .split i{display:block;height:100%;background:#fff}.split i.tx{background:#7FD8A8}
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+  .trio span{display:block;font-size:13.5px;color:#B9CBE0}
+  .trio b{display:block;font-size:24px;font-weight:700;letter-spacing:-.01em;margin-top:2px}
+  .trio small{color:#8FA3BA;font-size:12.5px}
+  .sw{display:inline-block!important;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0}
+  .sw.tx{background:#7FD8A8}.sw.me{background:#fff}
+  .trio div span.sw+span{display:inline}
+  .mini{font-size:14px;color:#C9D5E3;margin:14px 0 0}
+  .mini b{color:#fff}
+  .chart{width:100%;height:auto;display:block;overflow:visible}
+  .chart text{fill:#8FA3BA;font-size:12px;font-family:var(--font)}
+  .chart .g{stroke:rgba(255,255,255,.08)}.chart .g0{stroke:rgba(255,255,255,.25)}
+  .chart .band{fill:rgba(255,255,255,.14)}
+  .chart .mid{fill:none;stroke:#fff;stroke-width:2.5}
+  .chart .paid{fill:none;stroke:#7FD8A8;stroke-width:2;stroke-dasharray:5 5}
+  .chart .dotm{fill:#fff}
+  .legend,.gaplegend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px;font-size:13.5px;color:#C9D5E3}
+  .legend i,.gaplegend i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:7px;vertical-align:0}
+  .legend .lm{background:#fff;height:3px;vertical-align:3px}.legend .lb{background:rgba(255,255,255,.3)}
+  .legend .lp{background:none;border-top:2px dashed #7FD8A8;height:0;vertical-align:3px}
+  .gapbar{display:flex;height:34px;border-radius:10px;overflow:hidden;background:rgba(255,255,255,.06)}
+  .gapbar i{display:block;height:100%}
+  .gs{background:#5E7FA6}.gb{background:#7FD8A8}.gl{background:repeating-linear-gradient(135deg,rgba(255,138,112,.55) 0 6px,rgba(255,138,112,.25) 6px 12px)}
+  .gaplegend b{color:#fff;margin-left:4px}
+  .locked .viz{filter:blur(7px);opacity:.7}
+  .viz{transition:filter .9s ease,opacity .9s ease}
+  .ph{margin:34px 0 0;font-size:26px;font-weight:600;letter-spacing:-.025em;color:var(--navy)}
+  .mini2{font-size:15px;color:var(--slate)}
+  .done-box:empty{display:none!important}
+  .pots{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin-top:18px}
+  .pots>div:not(.plus){background:rgba(255,255,255,.07);border-radius:14px;padding:14px 16px}
+  .pots span{display:block;font-size:13.5px;color:#B9CBE0}
+  .pots b{display:block;font-size:20px;margin:2px 0}
+  .pots small{color:#C9D5E3;font-size:13px}.pots small span{display:inline;color:#fff;font-size:13px;font-weight:600}
+  .pots .plus{align-self:center;font-size:24px;color:#7FD8A8;font-weight:700}
+  .cmp td small{display:block;color:#8FA3BA;font-size:12px}
+  .cmp.r-combo td:nth-child(2){background:rgba(255,255,255,.07)}
+  @media (max-width:760px){ .pots{grid-template-columns:1fr} .pots .plus{text-align:center;line-height:1} }
+  .cmp{width:100%;border-collapse:collapse;font-size:14.5px}
+  .cmp th{text-align:left;font-size:15px;font-weight:600;color:#fff;padding:10px 10px;vertical-align:bottom}
+  .cmp th.on,.cmp.r-br td:nth-child(2),.cmp.r-etf td:nth-child(3){background:rgba(255,255,255,.07)}
+  .cmp td{padding:10px;border-top:1px solid rgba(255,255,255,.08);color:#C9D5E3;vertical-align:top}
+  .cmp td:first-child{padding-left:0;width:36%}
+  .cmp td b{color:#fff;font-size:16px}
+  .cmp .yes{color:#7FD8A8}.cmp .no{color:#FFB4A3}
+  .cmp .pick{margin-left:8px;white-space:nowrap;display:inline-block}
+  @media (max-width:760px){ .cmp .pick{display:table;margin:4px 0 0} .cmp{font-size:13px;table-layout:fixed} }
+  @media (max-width:520px){ .cmp th{font-size:13px;padding:8px 5px;hyphens:auto;overflow-wrap:anywhere} .cmp td{padding:8px 5px;overflow-wrap:anywhere}
+    .cmp td:first-child{width:27%} .cmp td b{font-size:13.5px;white-space:nowrap} .cmp td small{font-size:11px} .cmp .pick{font-size:11px;padding:2px 7px} }
+  .pick{font-style:normal;font-size:11.5px;font-weight:600;background:#fff;color:var(--navy);border-radius:99px;padding:2px 8px;vertical-align:2px}
+  .plan .pick{background:var(--navy);color:#fff;margin-left:6px}
+  .plan.rec{border-color:var(--navy)}
+  .plans{display:grid;gap:12px;margin-top:18px}
+  .plan{border:1.5px solid var(--line);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center}
+  .plan h4{margin:0;font-size:19px;color:var(--navy)}
+  .plan>p{margin:0;color:var(--slate);font-size:14px;grid-column:1}
+  .plan dl{margin:10px 0 0;grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .plan dl div{border-top:1px solid var(--line);padding-top:8px}
+  .plan dt{color:var(--slate);font-size:13px}.plan dd{margin:2px 0 0;font-weight:700;color:var(--ink);font-size:16px}
+  .plan .btn{grid-column:2;grid-row:1/3;padding:11px 18px;font-size:15px}
+  @media (max-width:760px){ .plan{grid-template-columns:1fr} .plan .btn{grid-column:1;grid-row:4;margin-top:12px;width:100%} .plan dl{grid-template-columns:1fr 1fr} .facts div:nth-child(3):nth-last-child(2){grid-column:1/-1} .chart text{font-size:17px} }
+  .plan.on{border-color:var(--green);box-shadow:0 0 0 3px rgba(31,122,82,.12)}
+  .plan.on .btn{background:var(--green);color:#fff;border-color:var(--green);opacity:1}
+  @media (max-width:760px){ .hero .big{font-size:40px} .trio{grid-template-columns:1fr 1fr 1fr;gap:6px} .trio b{font-size:18px} .board{padding:22px 18px 6px} }
+
+  .step.res .unlock{margin:18px 0 26px;border-color:var(--navy);box-shadow:0 10px 30px rgba(0,51,102,.08)}
+  .app>*,.app main,.stagewrap,#stage{min-width:0}
+  .app>*{min-width:0}
+  .warnbox{display:flex;flex-direction:column;gap:4px;background:#FFF6E5;border:1.5px solid #F2C76B;border-radius:14px;padding:14px 16px;margin:14px 0 4px;color:#5A4210;font-size:15.5px;line-height:1.5}
+  .warnbox b{color:#3E2C05}
+  .noterow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .noterow .btn{text-decoration:none;text-align:center}
+  @media (max-width:560px){ .noterow{flex-direction:column;align-items:stretch} .noterow .btn{width:100%} }
+  .tiles4{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 6px}
+  .tiles4>div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 16px;min-width:0}
+  .tiles4 span{display:block;color:#B9CBE0;font-size:13.5px}
+  .tiles4 b{display:block;color:#fff;font-size:26px;letter-spacing:-.02em;margin:4px 0 2px}
+  .tiles4 small{display:block;color:#8FA3BA;font-size:12.5px;line-height:1.4}
+  .tiles4 .main{background:rgba(127,216,168,.10);border-color:rgba(127,216,168,.35)}
+  .tiles4 .main b{color:#7FD8A8}
+  @media (max-width:560px){ .tiles4 b{font-size:20px} .tiles4>div{padding:12px} }
+  .ztab{width:100%;border-collapse:collapse;font-size:14.5px}
+  .ztab td,.ztab th{padding:9px 8px;border-top:1px solid rgba(255,255,255,.08);color:#C9D5E3;text-align:right}
+  .ztab th{color:#fff;font-weight:600;border-top:0;font-size:13.5px}
+  .ztab td:first-child,.ztab th:first-child{text-align:left;padding-left:0}
+  .ztab tr.me td{background:rgba(255,255,255,.07);color:#fff;font-weight:600}
+  .ztab tr.best td:last-child{color:#7FD8A8}
+  @media (max-width:520px){ .ztab{font-size:13px} .ztab td,.ztab th{padding:8px 4px} }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <aside aria-label="Your progress">
+    <a class="brand" href="/"><img src="assets/logo-navy.png" alt="AR Finanz"><span class="tag">Arenja &amp; Raj Finanz<br>Retirement planning for expats in Germany</span></a>
+    <div class="advisor" id="advisor"></div>
+    <ol class="route" id="route"></ol>
+    <dl class="proof">
+      <div><dt>400+</dt><dd>expat clients advised</dd></div>
+      <div><dt>3</dt><dd>languages: English, Hindi, German</dd></div>
+    </dl>
+    <div class="aside-foot">
+      <p><a href="https://share.google/mY4TL6cUl56DhwtXn" target="_blank" rel="noopener"><span class="stars">★★★★★</span>Reviews on Google</a></p>
+      <p>Prefer to talk? <a href="tel:+4917634498879">0176 34498879</a></p>
+      <p>Arenja &amp; Raj Finanz GmbH, licensed insurance broker under §34d GewO</p>
+    </div>
+  </aside>
+
+  <div>
+    <div class="mbar">
+      <div class="top">
+        <a class="brand" href="/"><img src="assets/logo-navy.png" alt="AR Finanz" style="height:34px"></a>
+        <a class="call" href="tel:+4917634498879">Call us</a>
+      </div>
+      <div class="chap"><b id="mchap">About you</b></div>
+      <div class="bar"><i id="mbar"></i></div>
+    </div>
+    <main>
+      <div class="dprog" aria-hidden="true"><i id="dbar"></i></div>
+      <div class="stagewrap">
+        <button class="back" id="back" type="button" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg>Back
+        </button>
+        <div id="stage"></div>
+      </div>
+      <footer><a href="/imprint/">Impressum</a> &nbsp; <a href="/privacy/">Privacy</a></footer>
+    </main>
+  </div>
+</div>
+
+<!-- Static copies of the forms for Netlify's form detection. Keep names in sync with the script. -->
+<form name="avd-check" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field"><input name="track"><input name="name"><input name="email"><input name="phone">
+  <input name="consent"><input name="marketing"><input name="consent_time"><input name="consent_version"><input name="page"><textarea name="consent_text"></textarea><textarea name="marketing_text"></textarea><textarea name="summary"></textarea><textarea name="answers"></textarea>
+</form>
+<form name="avd-check-choice" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field"><input name="name"><input name="email"><input name="phone"><input name="chosen_plan"><input name="chosen_monthly"><input name="page"><textarea name="summary"></textarea><textarea name="answers"></textarea>
+</form>
+
+<script>
+/* =========================================================
+   SETTINGS
+   ========================================================= */
+const CONFIG = {
+  advisorName: "Mayur",
+  advisorRole: "Your retirement advisor",
+  advisorPhoto: "img/mayur.jpg",
+  languages: "English, Hindi and German",
+  bookingUrl: "https://outlook.office.com/book/ArenjaRaj@arfinanz.de/",
+  whatsapp: "4917634498879",
+  formName: "avd-check",
+  choiceFormName: "avd-check-choice",
+  callPromise: "within one business day",
+  consentVersion: "2026-12-07",
+  consentText: "I agree that Arenja & Raj Finanz GmbH uses my answers and contact details to prepare an Altersvorsorgedepot plan for me, and contacts me by phone, email and WhatsApp about this request. I can withdraw this consent at any time by email to info@arfinanz.de.",
+  marketingText: "Yes, send me new offers and money tips for expats in Germany, including the weekly Interest Rate Update, by email from Arenja & Raj Finanz GmbH. I can unsubscribe at any time with the link in every email or by writing to info@arfinanz.de.",
+
+  // Altersvorsorgereformgesetz (from 1 January 2027)
+  startYear: 2027,
+  minOwn: 120,                 // € per year, below this no bonus at all
+  tier1: 360, tier1Rate: 0.50, // 50 % on the first 360 €
+  cap: 1800, tier2Rate: 0.25,  // 25 % on 360.01 to 1,800 €
+  childMax: 300,               // 1 € per 1 € own contribution, max 300 € per child and year
+  childUntil: 18,              // we assume child benefit until 18 (can run to 25 during education)
+  starterBonus: 200,           // once, if the contract starts before age 25
+  maxPerYear: 6840,            // most providers: up to 6,840 € a year can be paid in, only 1,800 € get the bonus
+  taxYear: 2026, soliLimit: 20350, rvBBG: 106200, kvBBG: 76500, gkvSelf: 0.1978,
+
+  // Projection (same method as the Fonds Finanz / VorFina AVD calculator)
+  returns: { low:0.035, mid:0.05, high:0.065 },   // net yearly return after costs, middle scenario
+  spread: 0.015,               // scenarios: return -1.5 / +1.5 percentage points
+  payoutUntil: 85, payoutReturn: 0.03, retireTaxRate: 0.20, lumpShare: 0.30
+};
+
+/* =========================================================
+   QUESTIONS
+   ========================================================= */
+const CHAPTERS = ["About you","Your savings","Your plan"];
+const ICONS={
+  gift:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3.5" y="9" width="17" height="11" rx="1.5"/><path d="M3.5 13h17M12 9v11"/><path d="M12 9c-1.5-3-5-3.5-5-1.2C7 9 9.5 9 12 9zm0 0c1.5-3 5-3.5 5-1.2C17 9 14.5 9 12 9z"/></svg>',
+  tax:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6"/><circle cx="7.5" cy="7.5" r="2.2"/><circle cx="16.5" cy="16.5" r="2.2"/></svg>',
+  kids:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="8" cy="7" r="2.5"/><circle cx="16.5" cy="9" r="2"/><path d="M3.5 19c0-3 2-5 4.5-5s4.5 2 4.5 5M13 19c0-2.3 1.6-4 3.5-4s3.5 1.7 3.5 4"/></svg>',
+  swap:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14l-3.5-3.5M20 16H6l3.5 3.5"/></svg>'
+};
+const fmt=n=>Math.round(n).toLocaleString("en-GB");
+const STEPS = {
+  start:{ type:"choice", key:"goal", ch:0, q:"What do you want from the new Altersvorsorgedepot?",
+    lead:"From 2027 the state adds up to 540 € a year to your retirement savings, plus up to 300 € per child. See what you would get, what your depot could be worth and what it pays you later. Takes about two minutes, free.",
+    options:[{label:"Get the most from the state", sub:"Bonus of up to 540 € a year", value:"bonus", ico:"gift"},
+             {label:"Save for retirement as a family", sub:"Up to 300 € extra per child", value:"family", ico:"kids"},
+             {label:"Save tax", sub:"Contributions are tax-deductible", value:"tax", ico:"tax"},
+             {label:"Switch my old Riester contract", value:"riester", ico:"swap"}],
+    big:true, trust:true, next:"job" },
+  job:{ type:"choice", key:"job", ch:0, q:"How do you earn your income?",
+    options:[{label:"Employed", sub:"Salaried job or apprenticeship in Germany", value:"employed"},
+             {label:"Self-employed", sub:"Freelancer or own business", value:"self"},
+             {label:"Civil servant", sub:"Beamter", value:"civil"},
+             {label:"Doctor, lawyer or similar", sub:"Member of a Versorgungswerk", value:"vw"},
+             {label:"Not working at the moment", sub:"For example on parental leave", value:"none"}],
+    next:a=>a.job==="none"?"noneNote":"stay" },
+  noneNote:{ type:"note", ch:0, q:"You can still get the bonus through your spouse.",
+    text:"If your husband or wife is eligible, you can usually get the full bonus as well, with your own small contribution. We check this for you in the call. Let's work out your numbers.",
+    next:"stay" },
+  stay:{ type:"choice", key:"stay", ch:0, q:"Where do you plan to live when you retire?",
+    lead:"This matters more than most people think: the bonus only stays yours if you retire in the EU.",
+    options:[{label:"In Germany", value:"de"},{label:"In another EU country", value:"eu"},
+             {label:"In India or another country outside the EU", value:"out"},{label:"Not sure yet", value:"unsure"}],
+    two:true, next:a=>a.stay==="out"?"stayNote":"age" },
+  stayNote:{ type:"note", ch:0, q:"Good to know before you start.",
+    text:"If you live outside the EU when your payouts begin, you have to pay back all bonuses and tax benefits. Your own money and the growth stay yours. Many of our clients therefore split: a small AVD for the bonus, and a flexible ETF pension they can take anywhere. Let's see your numbers.",
+    alt:{label:"Talk to us first", href:()=>CONFIG.bookingUrl}, next:"age" },
+  age:{ type:"number", key:"age", ch:0, unit:"years", min:16, max:66, ph:"32", noSep:true,
+    q:"How old are you?", lead:a=>"Payouts start at 65 at the earliest. Under 25? You get a one-time 200 € bonus on top.", next:"married" },
+  married:{ type:"choice", key:"married", ch:0, q:"Are you married or in a registered partnership?", two:true,
+    options:[{label:"Yes, we file taxes together", value:"yes"},{label:"No", value:"no"}], next:"kids" },
+  kids:{ type:"choice", key:"kids", ch:0, q:"How many children do you get child benefit (Kindergeld) for?", two:true,
+    lead:"The state adds up to 300 € a year for each child. One parent gets it, usually the one who saves.",
+    options:[{label:"None", value:0},{label:"1 child", value:1},{label:"2 children", value:2},{label:"3 children", value:3},{label:"4 or more", value:4}],
+    next:a=>a.kids>0?"youngest":"income" },
+  youngest:{ type:"number", key:"youngest", ch:0, unit:"years", min:0, max:24, ph:"3", noSep:true, allowZero:true,
+    q:a=>a.kids>1?"How old is your youngest child?":"How old is your child?",
+    lead:"Babies count as 0. The child bonus runs as long as you get child benefit.", next:a=>a.kids>1?"oldest":"income" },
+  oldest:{ type:"number", key:"oldest", ch:0, unit:"years", min:0, max:24, ph:"7", noSep:true, allowZero:true,
+    q:"And your oldest?", next:"income" },
+
+  income:{ type:"number", key:"income", ch:1, unit:"€ / year", min:5000, max:2000000, ph:"70,000",
+    q:a=>a.job==="self"?"What is your yearly profit before tax?":a.job==="none"?"What does your household earn a year, before tax?":"What is your gross yearly salary?",
+    lead:"We use it to check whether you save extra tax on top of the bonus.", next:"monthly" },
+  monthly:{ type:"number", key:"monthly", ch:1, unit:"€ / month", min:10, max:570, ph:"100",
+    q:"How much would you like to put in each month?",
+    lead:a=>a.kids>0?"From 25 € a month you get the full child bonus. From 150 € a month you get the full basic bonus.":"From 150 € a month you get the full bonus of 540 € a year. You can start from 10 €.",
+    next:"risk" },
+  risk:{ type:"choice", key:"risk", ch:1, q:"How should your money be invested?",
+    lead:"You can change this later. More shares mean more ups and downs, and usually more growth over many years.",
+    options:[{label:"Safe", sub:"With a guarantee of at least 80 % of what you pay in", value:"low"},
+             {label:"Balanced", sub:"Mix of shares and bonds", value:"mid"},
+             {label:"Growth", sub:"Mostly global ETFs", value:"high"}],
+    next:"retire" },
+  retire:{ type:"choice", key:"retireAge", ch:1, q:"When do you want your payouts to start?", two:true,
+    lead:"Between 65 and 70. You can take up to 30 % at once at the start, the rest is paid out monthly until at least 85.",
+    options:[{label:"At 65", value:65},{label:"At 67", sub:"Standard retirement age", value:67},{label:"At 70", value:70}],
+    next:"loading" },
+
+  loading:{ type:"loading" }, result:{ type:"result" }
+};
+
+/* =========================================================
+   BONUS, TAX & PROJECTION
+   ========================================================= */
+function basic(own){ if(own<CONFIG.minOwn) return 0; return Math.min(own,CONFIG.tier1)*CONFIG.tier1Rate+Math.max(0,Math.min(own,CONFIG.cap)-CONFIG.tier1)*CONFIG.tier2Rate; }
+function childBonus(own,n){ if(own<CONFIG.minOwn) return 0; return n*Math.min(own,CONFIG.childMax); }
+function kidAges(){ const n=A.kids||0; if(!n) return []; const y=A.youngest||0, o=(n>1&&A.oldest!=null)?Math.max(A.oldest,y):y;
+  return [...Array(n)].map((_,i)=>n===1?y:Math.round(y+(o-y)*i/(n-1))); }
+function kidsInYear(t){ return kidAges().filter(a=>a+t<CONFIG.childUntil).length; }   // t = years from now
+
+function est(x){ x=Math.floor(Math.max(0,x)); if(x<=12348) return 0;
+  if(x<=17799){ const y=(x-12348)/1e4; return (914.51*y+1400)*y; }
+  if(x<=69878){ const z=(x-17799)/1e4; return (173.10*z+2397)*z+1034.87; }
+  if(x<=277825) return 0.42*x-11135.63; return 0.45*x-19470.38; }
+function tax(z){ const m=A.married==="yes"; const t=m?2*est(z/2):est(z); const lim=CONFIG.soliLimit*(m?2:1);
+  return t+(t<=lim?0:Math.min(0.055*t,0.119*(t-lim))); }
+function zve(){ const g=A.income||0;
+  if(A.job==="self") return g-CONFIG.gkvSelf*Math.min(g,CONFIG.kvBBG)-36;
+  if(A.job==="civil") return g-1230-3600-36;
+  if(A.job==="vw") return g-1230-0.093*Math.min(g,CONFIG.rvBBG*1.2)-0.112*Math.min(g,CONFIG.kvBBG)-36;
+  return g-1230-(0.093+0.013)*Math.min(g,CONFIG.rvBBG)-0.112*Math.min(g,CONFIG.kvBBG)-36; }
+// Günstigerprüfung: the tax office deducts own contribution + bonus (max 1,800 € + bonus) and pays the difference if that saves more than the bonus.
+function extraTax(own,bonus){ const d=Math.min(own,CONFIG.cap)+bonus, z=zve(); return Math.max(0,(tax(z)-tax(z-d))-bonus); }
+
+function yearsToRetire(){ return Math.max(1,(A.retireAge||67)-A.age); }
+function project(monthly){
+  const own=monthly*12, years=yearsToRetire(), key=A.risk||"mid";
+  const mid=CONFIG.returns[key], rates=[mid-CONFIG.spread,mid,mid+CONFIG.spread];
+  const bonusByYear=[...Array(years)].map((_,t)=>basic(own)+childBonus(own,kidsInYear(t))+(t===0&&A.age<25?CONFIG.starterBonus:0));
+  const pts=rates.map(r=>{ const mf=Math.pow(1+r,1/12), out=[0]; let v=0;
+    for(let t=0;t<years;t++){ for(let m=0;m<12;m++) v=v*mf+monthly; v+=bonusByYear[t]; out.push(v); } return out; });
+  const paid=[...Array(years+1)].map((_,t)=>own*t);
+  const bonusTotal=bonusByYear.reduce((a,b)=>a+b,0);
+  const taxYear1=extraTax(own,bonusByYear[0]);
+  const taxTotal=bonusByYear.reduce((s,b)=>s+extraTax(own,b),0);
+  const cap=pts.map(p=>p[years]);
+  return {years,rates,pts,paid,bonusByYear,bonusTotal,taxYear1,taxTotal,cap,retireYear:CONFIG.startYear+years};
+}
+// Payout plan until 85: each year the remaining capital is divided by the remaining years and paid monthly; the rest keeps growing.
+function payout(capital, lumpShare){
+  const n=Math.max(1,CONFIG.payoutUntil-(A.retireAge||67)), mf=Math.pow(1+CONFIG.payoutReturn,1/12);
+  const lump=capital*lumpShare; let C=capital-lump; const months=[];
+  for(let k=0;k<n;k++){ const m=C/(n-k)/12; for(let i=0;i<12;i++) C=C*mf-m; months.push(m); }
+  const net=x=>x*(1-CONFIG.retireTaxRate);
+  return {first:months[0],last:months[n-1],firstNet:net(months[0]),lastNet:net(months[n-1]),lump,lumpNet:net(lump),years:n};
+}
+const ownYear=m=>Math.min(m*12,CONFIG.maxPerYear);
+function quota(m){ const own=m*12; const b=basic(own)+childBonus(own,kidsInYear(0)); return own?b/own:0; }
+
+/* =========================================================
+   ENGINE
+   ========================================================= */
+const $=s=>document.querySelector(s);
+const stage=$("#stage"), back=$("#back");
+const A={}; const hist=[]; let cur="start";
+const eur=n=>new Intl.NumberFormat("en-GB",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(Math.round(n));
+const R=v=>typeof v==="function"?v(A):v;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function advisor(){
+  const ph=CONFIG.advisorPhoto
+    ?`<img class="photo" src="${CONFIG.advisorPhoto}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo',textContent:'${CONFIG.advisorName[0]}'}))">`
+    :`<div class="photo">${CONFIG.advisorName[0]}</div>`;
+  $("#advisor").innerHTML=`${ph}<p><strong>${CONFIG.advisorName}</strong>${CONFIG.advisorRole}. Speaks ${CONFIG.languages}.</p>`;
+}
+function chapters(){
+  let ch=(STEPS[cur]&&STEPS[cur].ch);
+  if(ch==null){ for(let i=hist.length-1;i>=0;i--){ if(STEPS[hist[i]].ch!=null){ch=STEPS[hist[i]].ch;break;} } ch=ch||0; }
+  if(cur==="loading"||cur==="result") ch=CHAPTERS.length-1;
+  $("#route").innerHTML=CHAPTERS.map((t,i)=>`<li class="${i<ch?"done":i===ch?"now":""}"><span class="dot">${i<ch?"✓":i+1}</span>${t}</li>`).join("");
+  $("#mchap").textContent=CHAPTERS[ch];
+  const p=cur==="start"?0.04:(cur==="loading"||cur==="result")?1:Math.min(.95,hist.length/12);
+  $("#mbar").style.width=(p*100)+"%"; $("#dbar").style.width=(p*100)+"%";
+}
+function go(id,push=true){ if(push) hist.push(cur); cur=id; render(); }
+back.addEventListener("click",()=>{ if(hist.length){ cur=hist.pop(); render(); } });
+
+function render(){
+  const s=STEPS[cur];
+  back.hidden=!hist.length||cur==="loading"||cur==="result";
+  chapters(); window.scrollTo({top:0});
+  if(s.type==="loading") return loading();
+  if(s.type==="result") return result();
+  let h=`<div class="step">`;
+  if(s.type==="note"){
+    h+=`<h1>${R(s.q)}</h1><div class="note"><p>${R(s.text)}</p></div><div class="noterow"><button class="btn" id="cont" type="button">Continue</button>${s.alt?`<a class="btn line" href="${R(s.alt.href)}" target="_blank" rel="noopener">${s.alt.label}</a>`:""}</div></div>`;
+    stage.innerHTML=h; $("#cont").onclick=()=>go(R(s.next)); $("#cont").focus(); return;
+  }
+  h+=`<h1>${R(s.q)}</h1>${s.lead?`<p class="lead">${R(s.lead)}</p>`:`<div style="height:18px"></div>`}`;
+  if(s.type==="choice"){
+    h+=`<div class="opts ${s.two?"two":""} ${s.big?"big":""}" role="radiogroup">`+s.options.map((o,i)=>
+      `<button type="button" role="radio" aria-checked="${A[s.key]===o.value}" class="opt ${A[s.key]===o.value&&cur!=="start"?"sel":""}" data-i="${i}">
+        <i class="rad"></i>${o.ico?`<i class="ico">${ICONS[o.ico]}</i>`:""}<span><b>${o.label}</b>${o.sub?`<small>${o.sub}</small>`:""}</span></button>`).join("")+`</div>`;
+    if(s.trust) h+=`<div class="trust"><span><span class="st">★★★★★</span><b>5-star</b> reviews on Google</span><span><b>400+</b> expat clients</span><span>Licensed under <b>§34d</b></span></div>`;
+  }
+  if(s.type==="number"){
+    const v=A[s.key]!=null?(s.noSep?String(A[s.key]):Number(A[s.key]).toLocaleString("en-GB")):"";
+    h+=`<form id="nf" novalidate><div class="numrow"><label class="num"><input id="ni" inputmode="numeric" autocomplete="off" placeholder="${s.ph||""}" value="${v}" aria-label="${esc(R(s.q))}"><span class="unit">${s.unit||""}</span></label>
+      <button class="btn" id="nb" ${v===""?"disabled":""}>Continue</button></div></form><div class="err" id="ne" role="alert"></div>`;
+  }
+  stage.innerHTML=h+`</div>`;
+  if(s.type==="choice"){
+    stage.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+      const o=s.options[+b.dataset.i]; A[s.key]=o.value;
+      if(cur==="start") hist.length=0;
+      stage.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel")); b.classList.add("sel");
+      setTimeout(()=>go(R(s.next)),160);
+    });
+  }
+  if(s.type==="number"){
+    const i=$("#ni"), b=$("#nb"), e=$("#ne");
+    i.oninput=()=>{ const d=i.value.replace(/\D/g,""); i.value=d?(s.noSep?String(Number(d)):Number(d).toLocaleString("en-GB")):""; b.disabled=!d; e.textContent=""; };
+    $("#nf").onsubmit=ev=>{ ev.preventDefault(); if(!i.value) return;
+      const n=Number(i.value.replace(/\D/g,""));
+      if(n<s.min||n>s.max){ e.textContent=`Please enter a number between ${s.noSep?s.min:fmt(s.min)} and ${s.noSep?s.max:fmt(s.max)}.`; return; }
+      A[s.key]=n; go(R(s.next)); };
+    setTimeout(()=>i.focus(),30);
+  }
+}
+
+function loading(){
+  const L=["Adding up your state bonus","Checking your extra tax saving","Projecting your depot until retirement","Preparing your plan"];
+  stage.innerHTML=`<div class="step"><h1>One moment, we're working out your bonus.</h1><div style="height:14px"></div>
+    <ul class="checks">${L.map(t=>`<li><i class="c"></i>${t}</li>`).join("")}</ul></div>`;
+  const li=[...stage.querySelectorAll("li")]; let k=0;
+  (function t(){ if(k>0){li[k-1].className="done";} if(k<li.length){li[k].className="run";k++;setTimeout(t,650);} else setTimeout(()=>go("result",false),300); })();
+}
+
+/* ---------- Chart ---------- */
+function growthChart(P){
+  const W=640,H=250,pl=52,pr=14,pt=16,pb=30, n=P.years;
+  const max=Math.max(...P.pts[2])*1.05||1;
+  const x=y=>pl+(W-pl-pr)*y/n, y=v=>pt+(H-pt-pb)*(1-v/max);
+  const line=arr=>arr.map((v,i)=>`${i?"L":"M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+  const band=line(P.pts[2])+P.pts[0].map((v,i)=>[i,v]).reverse().map(([i,v])=>`L${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("")+"Z";
+  const ticks=4, step=Math.pow(10,Math.floor(Math.log10(max/ticks))), nice=Math.ceil(max/ticks/step)*step;
+  let grid=""; for(let v=nice;v<max;v+=nice) grid+=`<line x1="${pl}" x2="${W-pr}" y1="${y(v)}" y2="${y(v)}" class="g"/><text x="${pl-8}" y="${y(v)+4}" text-anchor="end">${v>=1e6?(v/1e6).toLocaleString("en-GB",{maximumFractionDigits:1})+"M":fmt(v/1000)+"k"}</text>`;
+  const ages=[0,Math.round(n/2),n].map(i=>`<text x="${x(i)}" y="${H-8}" text-anchor="${i===0?"start":i===n?"end":"middle"}">Age ${A.age+i}</text>`).join("");
+  return `<svg viewBox="0 0 ${W} ${H}" class="chart" role="img" aria-label="Projected depot value until payouts start">
+    ${grid}<line x1="${pl}" x2="${W-pr}" y1="${y(0)}" y2="${y(0)}" class="g0"/>
+    <path d="${band}" class="band"/><path d="${line(P.paid)}" class="paid"/><path d="${line(P.pts[1])}" class="mid"/>
+    <circle cx="${x(n)}" cy="${y(P.pts[1][n])}" r="4.5" class="dotm"/>${ages}</svg>`;
+}
+
+/* =========================================================
+   RESULT
+   ========================================================= */
+function plans(){
+  const m=A.monthly, mk=(id,name,note,avd,flex)=>{ const P=project(avd); return {id,name,note,avd,flex,monthly:avd+flex,bonusYear:P.bonusByYear[0],cap:P.cap[1]}; };
+  const p=[];
+  if(m>150){ p.push(mk("split","150 € AVD + the rest flexible",`150 € a month into the AVD for the full bonus, ${eur(m-150)} a month into a flexible ETF pension you can access any time`,150,m-150));
+             p.push(mk("all",`${eur(m)} a month into the AVD`,"Everything into the AVD: more tax-free growth, but only 150 € a month gets a bonus and the money is locked until 65",m,0)); }
+  else { p.push(mk("mine",`${eur(m)} a month into the AVD`,"Your amount, as entered",m,0));
+         if(m<150) p.push(mk("max","150 € a month: full bonus","The amount that gets you the full basic bonus of 540 € a year",150,0));
+         if(A.kids>0&&m<25) p.push(mk("kids","25 € a month: full child bonus",`The smallest amount that gets the full ${eur(300*A.kids)} child bonus`,25,0)); }
+  p[0].recommended=true; return p;
+}
+
+function result(){
+  const own=A.monthly*12, P=project(A.monthly), O=payout(P.cap[1],0), Ol=payout(P.cap[1],CONFIG.lumpShare);
+  const y1=P.bonusByYear[0], q=y1/own;
+  const kids1=kidsInYear(0), b=basic(own), cb=childBonus(own,kids1), starter=A.age<25?CONFIG.starterBonus:0;
+  const out=A.stay==="out", unsure=A.stay==="unsure";
+  window.__res={P,O,y1,q};
+  const levels=[10,25,50,100,150]; if(!levels.includes(A.monthly)) levels.push(A.monthly); levels.sort((a,b)=>a-b);
+  const rows=levels.map(m=>{ const o=m*12, bb=basic(o)+childBonus(o,kids1); return `<tr class="${m===A.monthly?"me":""} ${m===150?"best":""}"><td>${eur(m)} / month${m===A.monthly?" (you)":""}</td><td>${eur(o)}</td><td>${eur(bb)}</td><td>${Math.round(bb/o*100)} %</td></tr>`; }).join("");
+  const facts=[["Your age",A.age+" years"],["You pay in",eur(A.monthly)+" / month"],["Children",A.kids?String(A.kids):"None"],["Payouts from",A.retireAge]];
+  const warn=out?`<div class="warnbox" role="note"><b>Please note</b><span>You plan to retire outside the EU. Then all bonuses and tax benefits have to be paid back when your payouts start, and only your own money and its growth stay yours. Ask us about a flexible ETF pension for the part you want to take with you.</span></div>`
+            :unsure?`<div class="warnbox" role="note"><b>Good to know</b><span>If you retire outside the EU, the bonuses have to be paid back. If you might move back home one day, keep part of your savings flexible. We'll look at this with you.</span></div>`:"";
+  stage.innerHTML=`<div class="step res">
+    <h1>Your AVD plan is ready</h1>
+    <p class="lead">Here is what the state adds to your ${eur(A.monthly)} a month, what your depot could be worth at ${A.retireAge} and what it would pay you.</p>
+    ${warn}
+    <form class="unlock" id="unlock" novalidate>
+      <h3>See your plan</h3>
+      <p>We show your numbers right away. Then you can pick the plan you like, and ${CONFIG.advisorName} will call you ${CONFIG.callPromise} to choose the right provider and set it up with you.</p>
+      <div class="grid3">
+        <div class="fld"><label for="f-name">First and last name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+49 …" required></div>
+        <div class="fld wide"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label class="tick"><input type="checkbox" name="consent" required><span>${CONFIG.consentText} Details in our <a href="/privacy/" target="_blank">privacy policy</a>.</span></label>
+      <label class="tick news"><input type="checkbox" name="marketing"><span><b>Get money tips for expats by email</b>New offers, tax tips and the weekly Interest Rate Update. Free, unsubscribe anytime.<small>${CONFIG.marketingText}</small></span></label>
+      <input name="bot-field" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="err" id="ue" role="alert"></div>
+      <button class="btn gold" type="submit">Show my plan</button>
+      <div class="safe"><span>Free and non-binding</span><span>No health questions</span><span>Your data stays with us</span></div>
+    </form>
+    <div class="facts" style="--n:${facts.length}">${facts.map(f=>`<div><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
+
+    <section class="board locked" id="board" aria-label="Your AVD plan">
+      <div class="hero">
+        <span class="k">The state adds to your ${eur(own)} a year</span>
+        <b class="val big">${eur(y1)} <em>/ year</em></b>
+        <span class="k2 val">That is ${Math.round(q*100)} % on top of your own money${P.taxYear1>0?`, plus about ${eur(P.taxYear1)} a year back from the tax office`:""}.</span>
+        <div class="tiles4">
+          <div class="main"><span>Your depot at ${A.retireAge}</span><b class="val">${eur(P.cap[1])}</b><small class="val">${P.years} years of saving, between ${eur(P.cap[0])} and ${eur(P.cap[2])}</small></div>
+          <div><span>You pay in</span><b class="val">${eur(own*P.years)}</b><small>your own contributions</small></div>
+          <div><span>State bonus in total</span><b class="val">${eur(P.bonusTotal)}</b><small class="val">${P.taxTotal>0?`plus about ${eur(P.taxTotal)} tax saving`:"until your payouts start"}</small></div>
+          <div><span>Monthly from ${A.retireAge}, after tax</span><b class="val">${eur(O.firstNet)}</b><small class="val">in the first year, until age 85</small></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3>Where your bonus comes from, year 1</h3>
+        <table class="ztab val">
+          <tbody>
+            <tr><td>Basic bonus</td><td>${eur(b)}</td></tr>
+            ${A.kids?`<tr><td>Child bonus (${kids1} ${kids1===1?"child":"children"})</td><td>${eur(cb)}</td></tr>`:""}
+            ${starter?`<tr><td>Starter bonus, once (under 25)</td><td>${eur(starter)}</td></tr>`:""}
+            ${P.taxYear1>0?`<tr><td>Extra tax saving (tax return)</td><td>${eur(P.taxYear1)}</td></tr>`:""}
+            <tr class="me"><td>In total</td><td>${eur(y1+P.taxYear1)}</td></tr>
+          </tbody>
+        </table>
+        <p class="mini">${P.taxYear1>0?"With your income, deducting your contributions in your tax return saves more than the bonus alone. The tax office checks this automatically and pays you the difference.":(P.taxTotal>0?"The bonus is paid straight into your depot. Right now it is worth more than a tax deduction. Once the child bonus ends, deducting your contributions in your tax return saves you extra; the tax office checks this automatically.":"The bonus is paid straight into your depot. With your income, the bonus is worth more than a tax deduction, so there is nothing extra to claim.")}${A.kids?` The child bonus runs as long as you get child benefit; we assume until age 18.`:""}</p>
+      </div>
+
+      <div class="block">
+        <h3>Which amount gets you the most</h3>
+        <table class="ztab val">
+          <thead><tr><th>You pay</th><th>Per year</th><th>State adds</th><th>On top</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+        <p class="mini">${A.monthly>150?`Only the first 150 € a month get a bonus. Our tip: put 150 € a month into the AVD and the other ${eur(A.monthly-150)} into a flexible ETF pension you can access any time.`:A.monthly<150?`Small amounts get the highest percentage. With 150 € a month you would get the full basic bonus of 540 € a year.`:`150 € a month is the sweet spot: you get the full basic bonus of 540 € a year.`}</p>
+      </div>
+
+      <div class="block">
+        <h3>How your depot grows until ${P.retireYear}</h3>
+        <div class="viz">${growthChart(P)}</div>
+        <div class="legend val"><span><i class="lm"></i>Expected: ${eur(P.cap[1])}</span><span><i class="lb"></i>Range ${eur(P.cap[0])} to ${eur(P.cap[2])}</span><span><i class="lp"></i>You pay in ${eur(P.paid[P.years])}</span></div>
+      </div>
+
+      <div class="block">
+        <h3>What it pays you from ${A.retireAge}</h3>
+        <table class="ztab val">
+          <thead><tr><th></th><th>All monthly</th><th>With 30 % at once</th></tr></thead>
+          <tbody>
+            <tr><td>At the start, once</td><td>–</td><td>${eur(Ol.lumpNet)}</td></tr>
+            <tr><td>Monthly, first year</td><td>${eur(O.firstNet)}</td><td>${eur(Ol.firstNet)}</td></tr>
+            <tr><td>Monthly, at 84</td><td>${eur(O.lastNet)}</td><td>${eur(Ol.lastNet)}</td></tr>
+          </tbody>
+        </table>
+        <p class="mini">After an assumed 20 % tax. The money that is not paid out yet stays invested, so your payouts grow over time. Instead of a payout plan until 85 you can also choose a lifelong pension.</p>
+      </div>
+
+      <div class="lockbar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Enter your details above to see your numbers.</div>
+    </section>
+
+    <div id="plans"></div>
+    <div class="done-box" id="donebox"></div>
+
+    <p class="fine">Estimates, not an offer. Based on the Altersvorsorgereformgesetz, start 1 January 2027: 50 % bonus on the first 360 € a year, 25 % up to 1,800 €, 1 € per 1 € up to 300 € per child with child benefit (assumed until age 18), 200 € once if you start before 25, no bonus below 120 € a year. Details from the tax authorities can still change. Extra tax saving: own contribution plus bonus deducted as special expenses (max. 1,800 € plus bonus), ${CONFIG.taxYear} tariff incl. solidarity surcharge, without church tax${A.married==="yes"?", joint filing with your income only":""}. Projection: monthly contributions, bonus credited once a year, net yearly return after costs of ${P.rates.map(r=>(r*100).toLocaleString("en-GB",{maximumFractionDigits:1})+" %").join(", ")}; investments can lose value, returns are not guaranteed. Payouts: payout plan until 85 with 3 % return, taxed in full in retirement (assumed 20 %). If you live outside the EU/EEA when payouts begin, bonuses and tax benefits must be paid back. Your provider's offer may differ.</p>
+  </div>`;
+  $("#unlock").addEventListener("submit",send);
+}
+
+function summary(){
+  const lab=(id,v)=>{const s=STEPS[id];if(!s||!Array.isArray(s.options))return v;const o=s.options.find(o=>o.value===v);return o?o.label:v;};
+  const m=[["goal","start","Goal"],["job","job","Work"],["stay","stay","Retire in"],["age",null,"Age"],["married","married","Married"],["kids","kids","Children"],
+    ["youngest",null,"Youngest child age"],["oldest",null,"Oldest child age"],["income",null,"Income €/yr"],["monthly",null,"Monthly €"],["risk","risk","Investment"],["retireAge",null,"Payouts from"]];
+  const L=["Track: AVD check"];
+  if(A.stay==="out") L.push("NOTE: plans to retire outside the EU - bonuses would have to be paid back");
+  m.forEach(([k,id,l])=>{ if(A[k]!=null&&A[k]!=="") L.push(`${l}: ${id?lab(id,A[k]):A[k]}`); });
+  const r=window.__res;
+  if(r) L.push(`Shown: bonus year 1 ${Math.round(r.y1)} € (${Math.round(r.q*100)} %), extra tax ${Math.round(r.P.taxYear1)} €/yr, depot at ${A.retireAge} ${Math.round(r.P.cap[1])} € (range ${Math.round(r.P.cap[0])}-${Math.round(r.P.cap[2])}), bonus total ${Math.round(r.P.bonusTotal)} €, payout ${Math.round(r.O.firstNet)} €/mo net`);
+  return L.join("\n");
+}
+
+function send(e){
+  e.preventDefault();
+  const f=e.target, err=$("#ue");
+  [...f.querySelectorAll("input")].forEach(i=>i.classList.remove("bad"));
+  const name=f.name.value.trim(), email=f.email.value.trim(), phone=f.phone.value.trim();
+  const bad=(el,msg)=>{ el.classList.add("bad"); el.focus(); err.textContent=msg; };
+  if(name.length<2) return bad(f.name,"Please enter your name.");
+  if((phone.match(/\d/g)||[]).length<7) return bad(f.phone,"Please enter a phone number we can reach you on.");
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad(f.email,"Please enter a valid email address.");
+  if(!f.consent.checked){ err.textContent="Please tick the first box so we can prepare your plan."; return; }
+  err.textContent="";
+  const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="One moment…";
+  const data={"form-name":CONFIG.formName,"bot-field":f["bot-field"].value,track:"avd",name,email,phone,
+    consent:"yes",marketing:f.marketing.checked?"yes":"no",
+    consent_time:new Date().toISOString(), consent_version:CONFIG.consentVersion, page:location.href.split("?")[0],
+    consent_text:CONFIG.consentText, marketing_text:f.marketing.checked?CONFIG.marketingText:"",
+    summary:summary(),answers:JSON.stringify(A)};
+  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(data).toString()})
+    .then(r=>{ if(!r.ok) throw 0; window.__lead={name,email,phone,summary:data.summary,answers:data.answers}; reveal(name.split(" ")[0], phone, f.marketing.checked); })
+    .catch(()=>{ btn.disabled=false; btn.textContent="Show my plan";
+      err.innerHTML=`That didn't go through. Please try again, or call us on <a href="tel:+4917634498879">0176 34498879</a>.`; });
+}
+
+function reveal(first, phone, subscribed){
+  const board=$("#board"); board.classList.remove("locked"); board.classList.add("unlocked");
+  $("#unlock").remove();
+  const P=plans();
+  $("#plans").innerHTML=`<h2 class="ph">Pick the plan you like</h2>
+    <p class="lead" style="margin-top:4px">${esc(first)}, choose one and ${CONFIG.advisorName} will call you on ${esc(phone)} ${CONFIG.callPromise} to find the right provider and open your depot. Not sure? Just wait for the call and decide together.</p>
+    ${subscribed?`<p class="mini2"><b>One more thing:</b> you're signed up for our weekly Interest Rate Update. You can unsubscribe at any time with the link in every email.</p>`:""}
+    <div class="plans">${P.map((p,i)=>`<div class="plan ${p.recommended?"rec":""}" data-i="${i}">
+      <h4>${p.name}${p.recommended?` <em class="pick">Best fit</em>`:""}</h4><button type="button" class="btn line choose" data-i="${i}">Choose this plan</button><p>${p.note}</p>
+      <dl><div><dt>Into the AVD</dt><dd>${eur(p.avd)} / mo</dd></div>
+          <div><dt>Flexible</dt><dd>${p.flex?eur(p.flex)+" / mo":"–"}</dd></div>
+          <div><dt>State bonus, year 1</dt><dd>${eur(p.bonusYear)}</dd></div>
+          <div><dt>AVD at ${A.retireAge}</dt><dd>${eur(p.cap)}</dd></div></dl></div>`).join("")}</div>`;
+  document.querySelectorAll(".choose").forEach(b=>b.onclick=()=>choose(P,+b.dataset.i,phone));
+  board.scrollIntoView({behavior:"smooth",block:"start"});
+}
+
+function choose(P,i,phone){
+  const p=P[i], L=window.__lead||{};
+  const btns=[...document.querySelectorAll(".choose")]; btns.forEach(b=>b.disabled=true);
+  const data={"form-name":CONFIG.choiceFormName,"bot-field":"",name:L.name,email:L.email,phone:L.phone,
+    chosen_plan:p.name, chosen_monthly:`${p.monthly} €/month (AVD ${p.avd} €, flexible ETF pension ${p.flex} €)`,
+    page:location.href.split("?")[0], summary:L.summary+`\nChosen: ${p.name}, AVD ${p.avd} €/mo, flexible ${p.flex} €/mo, bonus year 1 ${Math.round(p.bonusYear)} €, AVD at ${A.retireAge} ${Math.round(p.cap)} €`, answers:L.answers};
+  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(data).toString()})
+    .then(r=>{ if(!r.ok) throw 0;
+      document.querySelectorAll(".plan").forEach((el,k)=>el.classList.toggle("on",k===i));
+      btns.forEach((b,k)=>b.textContent=k===i?"Chosen ✓":"Choose this plan");
+      const box=$("#donebox"); box.classList.add("show");
+      box.innerHTML=`<h3>Great choice: ${esc(p.name)}.</h3>
+        <p>We've got everything we need. ${CONFIG.advisorName} will call you on ${esc(phone)} ${CONFIG.callPromise}, compare the providers' costs with you and open your depot, so your bonus starts in 2027.</p>
+        <div class="row"><a class="btn gold" href="${CONFIG.bookingUrl}" target="_blank" rel="noopener">Pick a time for the call</a>
+        <a class="btn line" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">Message us on WhatsApp</a></div>`;
+      box.scrollIntoView({behavior:"smooth",block:"center"}); })
+    .catch(()=>{ btns.forEach(b=>b.disabled=false); });
+}
+
+advisor(); render();
+</script>
+</body>
+</html>
