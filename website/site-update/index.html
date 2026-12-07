@@ -370,6 +370,17 @@
   @media (max-width:680px){ .reviews{padding:40px 0 0} .rv-head h2{font-size:26px} .rv-grid{grid-template-columns:1fr;gap:10px} .rv{padding:16px} }
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["FinancialService", "InsuranceAgency"], "name": "Arenja & Raj Finanz GmbH", "alternateName": "AR Finanz", "url": "https://arfinanz.de/", "logo": "https://arfinanz.de/assets/logo-navy.png", "description": "Independent brokers for mortgages, insurance and retirement planning for expats in Germany, advice in English, Hindi and German.", "telephone": "+49 176 34498879", "email": "info@arfinanz.de", "priceRange": "Free initial advice", "address": {"@type": "PostalAddress", "streetAddress": "Kirchwerder Landweg 5", "postalCode": "21037", "addressLocality": "Hamburg", "addressRegion": "Hamburg", "addressCountry": "DE"}, "areaServed": "DE", "availableLanguage": ["English", "Hindi", "German"], "founder": [{"@type": "Person", "name": "Kashish Arenja"}, {"@type": "Person", "name": "Mayur Raj"}], "knowsAbout": ["Mortgages", "Private health insurance", "Basisrente", "Altersvorsorgedepot", "Property investment"], "sameAs": ["https://www.instagram.com/arfinanz/"]}</script>
+<script>/* lead source: carries ad parameters through internal links, no cookies or storage */
+(function(){var K=["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","fbclid","ttclid","src","ref"],q=new URLSearchParams(location.search),c=new URLSearchParams();
+K.forEach(function(k){var v=q.get(k);if(v)c.set(k,v.slice(0,120))});
+if(!c.has("ref")&&document.referrer){try{var h=new URL(document.referrer).hostname;if(h&&h!==location.hostname)c.set("ref",h.replace(/^www\./,""))}catch(e){}}
+window.ARSRC=function(){var p=[],s=c.get("utm_source"),m=c.get("utm_medium"),n=c.get("utm_campaign"),t=c.get("utm_content");
+if(s)p.push(s+(m?" / "+m:""));if(c.get("src"))p.push("link: "+c.get("src"));if(n)p.push("campaign: "+n);if(t)p.push("ad: "+t);
+if(c.get("gclid"))p.push("Google Ads click");if(c.get("fbclid"))p.push("Meta click");if(c.get("ttclid"))p.push("TikTok click");
+if(c.get("ref")&&!s&&!c.get("src"))p.push("from "+c.get("ref"));return p.join(" | ")||"direct or unknown"};
+if(c.toString())document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var raw=a.getAttribute("href")||"";if(raw.charAt(0)==="#")return;
+try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;if(u.pathname===location.pathname&&u.hash)return;c.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});a.href=u.toString()}catch(x){}},true);})();
+</script>
 </head>
 <body>
 <header class="top">
@@ -502,7 +513,7 @@
         <p>Where mortgage rates are heading and why, in two minutes. Plus new property deals and money tips for expats in Germany. Free.</p>
       </div>
       <form class="nform" id="nform" name="rate-update" data-netlify="true" netlify-honeypot="bot-field" novalidate>
-        <input type="hidden" name="form-name" value="rate-update">
+        <input type="hidden" name="form-name" value="rate-update"><input type="hidden" name="source">
         <input type="hidden" name="consent_time"><input type="hidden" name="consent_version"><input type="hidden" name="marketing_text">
         <p hidden><input name="bot-field"></p>
         <div class="r">
@@ -551,7 +562,7 @@
     const email=f.email.value.trim();
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ msg.className="nmsg err"; msg.textContent="Please enter a valid email address."; f.email.focus(); return; }
     if(!f.marketing.checked){ msg.className="nmsg err"; msg.textContent="Please tick the box so we're allowed to email you."; return; }
-    f.consent_time.value=new Date().toISOString(); f.consent_version.value="2026-12-07";
+    f.consent_time.value=new Date().toISOString(); f.consent_version.value="2026-12-07"; f.source.value=window.ARSRC?ARSRC():"";
     f.marketing_text.value=document.getElementById("mtext").textContent.replace(" Privacy policy","").trim();
     const btn=f.querySelector("button"); btn.disabled=true;
     fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})

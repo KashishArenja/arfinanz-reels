@@ -296,6 +296,17 @@
   @media (max-width:680px){ .wa-float{right:14px;bottom:14px;padding:12px} .wa-float span{display:none} }
   @media print{ .wa-float{display:none} }
 </style>
+<script>/* lead source: carries ad parameters through internal links, no cookies or storage */
+(function(){var K=["utm_source","utm_medium","utm_campaign","utm_content","utm_term","gclid","fbclid","ttclid","src","ref"],q=new URLSearchParams(location.search),c=new URLSearchParams();
+K.forEach(function(k){var v=q.get(k);if(v)c.set(k,v.slice(0,120))});
+if(!c.has("ref")&&document.referrer){try{var h=new URL(document.referrer).hostname;if(h&&h!==location.hostname)c.set("ref",h.replace(/^www\./,""))}catch(e){}}
+window.ARSRC=function(){var p=[],s=c.get("utm_source"),m=c.get("utm_medium"),n=c.get("utm_campaign"),t=c.get("utm_content");
+if(s)p.push(s+(m?" / "+m:""));if(c.get("src"))p.push("link: "+c.get("src"));if(n)p.push("campaign: "+n);if(t)p.push("ad: "+t);
+if(c.get("gclid"))p.push("Google Ads click");if(c.get("fbclid"))p.push("Meta click");if(c.get("ttclid"))p.push("TikTok click");
+if(c.get("ref")&&!s&&!c.get("src"))p.push("from "+c.get("ref"));return p.join(" | ")||"direct or unknown"};
+if(c.toString())document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var raw=a.getAttribute("href")||"";if(raw.charAt(0)==="#")return;
+try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;if(u.pathname===location.pathname&&u.hash)return;c.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});a.href=u.toString()}catch(x){}},true);})();
+</script>
 </head>
 <body>
 <header class="top">
