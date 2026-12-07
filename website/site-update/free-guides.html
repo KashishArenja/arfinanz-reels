@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free guides for expats in Germany: property, tax, pension, AVD | AR Finanz</title>
+<link rel="canonical" href="https://arfinanz.de/free-guides">
+<meta name="description" content="Six free PDF guides for expats in Germany: buying your first home, rental property, tax, your pension gap, the new AVD and life insurance. Short, clear, in English.">
+<link rel="icon" href="/apple-touch-icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:title" content="Arenja &amp; Raj Finanz: money in Germany, explained in your language">
+<meta property="og:description" content="Mortgages, property investment, health insurance and retirement for internationals in Germany.">
+<meta property="og:image" content="og-image.jpg">
+<style>
+  @font-face{font-family:"Geist";src:url("fonts/geist.woff2") format("woff2");font-weight:100 900;font-display:swap}
+  :root{
+    --navy:#003366; --deep:#0A1E36; --ink:#0F1E30; --slate:#5A6B80; --line:#DCE3EC; --mist:#EEF2F7;
+    --gold:#F4A300; --green:#1F7A52; --tint:#F4F7FB; --blue-line:#D6E2F0; --sky:#9DC3EA;
+    --serif:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    --sans:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    --wrap:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{margin:0;font-family:var(--sans);color:var(--ink);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;background:#fff}
+  a{color:var(--navy)}
+  img{max-width:100%;display:block}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+  h1,h2,h3{font-family:var(--sans);font-weight:600;color:var(--navy);margin:0;letter-spacing:-.025em}
+  h2{font-size:clamp(30px,3.6vw,46px);line-height:1.08;letter-spacing:-.035em}
+  .lede{font-size:19px;color:var(--slate);max-width:60ch;margin:16px 0 0}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:12px;padding:15px 24px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:var(--sans);transition:background .15s,border-color .15s}
+  .btn.gold{background:var(--navy);color:#fff}
+  .btn.gold:hover{background:#0B4683}
+  .on-dark .btn.gold{background:#fff;color:var(--navy)}
+  .on-dark .btn.gold:hover{background:#E8F1FB}
+  .btn.navy{background:var(--navy);color:#fff}
+  .btn.navy:hover{background:#0B4683}
+  .btn.ghost{color:var(--navy);border:1.5px solid #B9C7D8;background:#fff}
+  .btn.ghost:hover{border-color:var(--navy)}
+  .on-dark .btn.ghost{color:#fff;border-color:rgba(255,255,255,.35);background:none}
+  .btn.line{color:var(--navy);border:1.5px solid var(--navy);background:#fff}
+  section{padding:104px 0}
+
+  /* ---------- Header ---------- */
+  .top{background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(10px);-webkit-backdrop-filter:saturate(180%) blur(10px);color:var(--ink);position:sticky;top:0;z-index:20;border-bottom:1px solid #E6ECF3}
+  .top .wrap{display:flex;align-items:center;gap:30px;height:78px}
+  .logo img{height:46px;width:auto}
+  .nav{display:flex;gap:26px;margin-left:auto;font-size:15px}
+  .nav a{color:#334455;text-decoration:none}
+  .nav a:hover{color:var(--navy)}
+  .top .btn{padding:11px 18px;font-size:15px}
+  .burger{display:none;margin-left:auto;align-items:center;gap:8px;background:#fff;border:1px solid #C9D5E3;color:var(--navy);border-radius:12px;padding:9px 14px;font:inherit;font-size:15px;font-weight:500;cursor:pointer}
+  .burger svg{width:20px;height:20px}
+  /* Mobile menu sheet: everything reachable in one tap, no scrolling down the page */
+  .sheet{position:fixed;inset:0;z-index:50;background:#fff;color:var(--ink);padding:14px 20px 24px;overflow-y:auto;display:flex;flex-direction:column;gap:22px;animation:sheet .22s ease-out}
+  .sheet[hidden]{display:none}
+  @keyframes sheet{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+  .sheet-top{display:flex;justify-content:space-between;align-items:center;height:50px}
+  .sheet-top img{height:38px}
+  .close{width:44px;height:44px;border-radius:12px;border:1px solid #C9D5E3;background:#fff;color:var(--navy);display:grid;place-items:center;cursor:pointer}
+  .close svg{width:22px;height:22px}
+  .sheet-cta{display:flex;justify-content:space-between;align-items:center;background:var(--navy);color:#fff;text-decoration:none;border-radius:16px;padding:16px 18px}
+  .sheet-cta b{display:block;font-size:18px;letter-spacing:-.02em}
+  .sheet-cta small{font-size:14px;opacity:.8}
+  .sheet-cta svg{width:20px;height:20px}
+  .sheet h6{margin:0 0 10px;font-size:13px;font-weight:500;color:var(--slate)}
+  .sheet-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .sheet-grid a{background:var(--tint);border:1px solid #E2E9F1;border-radius:12px;padding:14px;color:var(--ink);text-decoration:none;font-size:15.5px;font-weight:500;min-height:52px;display:flex;align-items:center}
+  .sheet-grid a:active{background:#E6EEF7}
+  .sheet-links{display:flex;gap:22px;font-size:17px;font-weight:500}
+  .sheet-links a{color:var(--navy);text-decoration:none}
+  .sheet-foot{margin-top:auto;display:grid;grid-template-columns:1.4fr 1fr;gap:10px}
+  .sheet-foot .btn{padding:15px 12px}
+
+  /* ---------- Hero ---------- */
+  .hero{background:linear-gradient(180deg,var(--tint),#fff);color:#3B4A5C;padding:76px 0 96px;position:relative;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;position:relative;z-index:1}
+  .hero h1{color:#0A1E36;font-size:clamp(42px,5.2vw,72px);line-height:1;letter-spacing:-.045em;font-weight:600}
+  .hero .lede{color:#4A5A6E;font-size:19.5px;margin-top:22px}
+  .hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+  .proofs{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:34px;margin-top:46px;padding-top:26px;border-top:1px solid #E2E9F1}
+  .proofs div b{display:block;font-family:var(--sans);font-size:30px;color:#0A1E36;font-weight:600;letter-spacing:-.03em;line-height:1.1}
+  .proofs div span{font-size:14px;color:var(--slate)}
+  .proofs .g{color:var(--gold);letter-spacing:2px;font-size:20px;line-height:1.5;display:block}
+
+  /* Rate card – the one loud element */
+  .ratecard{background:#fff;color:var(--ink);border-radius:22px;padding:28px 28px 24px;box-shadow:0 24px 60px -24px rgba(0,51,102,.28);border:1px solid #E2E9F1}
+  .ratecard .head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:4px}
+  .ratecard .head span{font-size:14px;color:var(--slate)}
+  .live{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:var(--green)}
+  .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px rgba(31,122,82,.15)}
+  .ratecard h2{font-size:24px;margin:6px 0 18px}
+  .band{display:grid;grid-template-columns:repeat(3,1fr);border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+  .band div{padding:14px 12px;text-align:center;border-right:1px solid var(--line)}
+  .band div:last-child{border-right:0}
+  .band .mid{background:var(--navy);color:#fff}
+  .band b{display:block;font-size:27px;font-weight:600;letter-spacing:-.03em}
+  .band small{font-size:12.5px;color:var(--slate)}
+  .band .mid small{color:#B9CBE0}
+  .ratecard .ex{font-size:14.5px;color:var(--slate);margin:14px 0 18px}
+  .ratecard .ex b{color:var(--ink)}
+  .choose{display:grid;gap:8px}
+  .choose a{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--ink);border:1.5px solid var(--line);border-radius:12px;padding:13px 16px;font-weight:600;transition:border-color .12s,background .12s}
+  .choose a:hover{border-color:var(--navy);background:#F5F8FC}
+  .choose a svg{width:22px;height:22px;color:var(--navy);flex:none}
+  .choose a em{margin-left:auto;font-style:normal;color:var(--slate);font-weight:400;font-size:14px}
+  .ratecard .fine{font-size:12px;color:var(--slate);margin:14px 0 0;line-height:1.45}
+
+  /* ---------- Topics ---------- */
+  .topics-head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+  .topics{display:grid;grid-template-columns:1fr 1fr;margin-top:54px;border-top:1px solid var(--line)}
+  .topic{display:grid;grid-template-columns:56px 1fr;gap:20px;padding:34px 34px 34px 0;border-bottom:1px solid var(--line)}
+  .topic:nth-child(even){padding:34px 0 34px 34px;border-left:1px solid var(--line)}
+  .topic .ic{width:56px;height:56px;border-radius:16px;background:var(--mist);display:grid;place-items:center;color:var(--navy)}
+  .topic .ic svg{width:28px;height:28px}
+  .topic h3{font-size:24px;margin:2px 0 8px;letter-spacing:-.03em}
+  .topic p{margin:0;color:var(--slate)}
+  .topic ul{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:5px;font-size:15.5px}
+  .topic li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--navy);margin-right:10px;vertical-align:2px}
+  .topic .links{display:flex;gap:20px;flex-wrap:wrap;margin-top:18px;font-size:15.5px;font-weight:600}
+  .topic .links a{text-decoration:none;border-bottom:1.5px solid rgba(0,51,102,.25);padding-bottom:1px}
+  .topic .links a:hover{border-color:var(--navy)}
+
+  /* ---------- Calculators ---------- */
+  .tools{background:var(--tint)}
+  .tools-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;margin-top:50px}
+  .feature{background:var(--navy);color:#C9D5E3;border-radius:22px;padding:38px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+  .feature h3{color:#fff;font-size:32px;line-height:1.15;margin:0 0 12px}
+  .feature p{margin:0 0 22px;max-width:46ch}
+  .feature .mock{margin-top:auto;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:6px 18px}
+  .feature .mock div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:15.5px}
+  .feature .mock div:last-child{border-bottom:0}
+  .feature .mock b{color:#fff}
+  .feature .mock i{font-style:normal;filter:blur(6px);color:#fff;font-weight:700}
+  .feature .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+  .minis{display:grid;gap:12px}
+  .mini{display:grid;grid-template-columns:1fr auto;align-items:center;gap:16px;background:#fff;border-radius:16px;padding:22px 24px;text-decoration:none;color:var(--ink);border:1.5px solid #E2E9F1;transition:border-color .12s}
+  .mini:hover{border-color:var(--navy)}
+  .mini h4{margin:0 0 4px;font-size:18px;font-weight:700;color:var(--navy)}
+  .mini p{margin:0;font-size:15px;color:var(--slate)}
+  .mini .go{width:40px;height:40px;border-radius:50%;background:var(--mist);display:grid;place-items:center;color:var(--navy)}
+  .mini .go svg{width:18px;height:18px}
+  .tag{display:inline-block;font-size:12px;font-weight:600;color:var(--navy);background:#E6EEF7;border-radius:99px;padding:2px 9px;margin-left:8px;vertical-align:2px}
+
+  /* ---------- Why us ---------- */
+  .why .wrap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:start}
+  .why ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+  .why li{padding:22px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:28px 1fr;gap:14px}
+  .why li svg{width:22px;height:22px;color:var(--green);margin-top:3px}
+  .why li b{display:block;font-size:18px;margin-bottom:3px}
+  .why li span{color:var(--slate)}
+
+  /* ---------- Steps ---------- */
+  .steps{background:var(--navy);color:#C2D3E6}
+  .steps h2{color:#fff}
+  .steps ol{list-style:none;padding:0;margin:54px 0 0;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;counter-reset:s}
+  .steps li{counter-increment:s;border-top:2px solid rgba(255,255,255,.14);padding-top:22px}
+  .steps li::before{content:counter(s);font-family:var(--sans);font-weight:600;letter-spacing:-.04em;font-size:44px;color:var(--sky);display:block;line-height:1;margin-bottom:16px}
+  .steps li b{display:block;color:#fff;font-size:19px;margin-bottom:8px}
+
+  /* ---------- Founders ---------- */
+  .founders .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:28px;margin-top:50px}
+  .person{display:grid;grid-template-columns:180px 1fr;gap:26px;align-items:start}
+  .person img{width:180px;height:220px;object-fit:cover;object-position:center 30%;border-radius:18px;background:var(--mist)}
+  .person h3{font-size:26px}
+  .person .role{font-size:14.5px;color:var(--slate);margin:4px 0 14px}
+  .person p{margin:0 0 12px;color:#3B4A5C}
+  .person q{display:block;font-family:var(--sans);font-weight:500;font-size:18px;color:var(--navy);line-height:1.45;quotes:"\201C" "\201D"}
+
+  /* ---------- Newsletter ---------- */
+  .news{padding:0 0 104px}
+  .newsbox{background:var(--tint);border:1.5px solid var(--blue-line);border-radius:24px;padding:46px;display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+  .newsbox h2{font-size:clamp(28px,3vw,38px)}
+  .newsbox p{color:#4A5A6E;margin:12px 0 0}
+  .nform{display:grid;gap:12px}
+  .nform .r{display:flex;gap:10px}
+  .nform input[type=email]{flex:1;font:inherit;font-size:17px;padding:15px 16px;border:1.5px solid #C9D5E3;border-radius:12px;background:#fff;outline:none;min-width:0}
+  .nform input[type=email]:focus{border-color:var(--navy)}
+  .nform label{display:flex;gap:10px;font-size:13px;color:var(--slate);line-height:1.45}
+  .nform label input{margin-top:2px;width:17px;height:17px;flex:none;accent-color:var(--navy)}
+  .nmsg{font-size:14.5px;min-height:20px}
+  .nmsg.ok{color:var(--green);font-weight:600}
+  .nmsg.err{color:#B4321F}
+
+  /* ---------- FAQ ---------- */
+  .faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px}
+  details{border-bottom:1px solid var(--line);padding:20px 0}
+  details:first-of-type{border-top:1px solid var(--line)}
+  summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:24px;line-height:1;color:var(--navy);transition:transform .2s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{color:var(--slate);margin:12px 0 0;max-width:62ch}
+
+  /* ---------- Final CTA + footer ---------- */
+  .final{background:var(--tint);color:#4A5A6E;text-align:left;border-top:1px solid #E6ECF3}
+  .final .wrap{display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap}
+  .final h2{color:var(--navy)}
+  .final p{margin:12px 0 0;max-width:52ch}
+  footer{background:var(--deep);color:#8FA3BA;font-size:14.5px;padding:64px 0 40px}
+  footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+  footer h5{color:#fff;font-size:14px;margin:0 0 14px;font-weight:600}
+  footer a{color:#B4C4D6;text-decoration:none;display:block;padding:3px 0}
+  footer a:hover{color:#fff}
+  footer .legal{border-top:1px solid rgba(255,255,255,.08);margin-top:44px;padding-top:24px;font-size:13px;line-height:1.6}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1020px){
+    .nav{display:none}
+    .burger{display:inline-flex}
+    .top .btn{display:none}
+    .hero .wrap,.tools-grid,.why .wrap,.faq .wrap,.newsbox{grid-template-columns:1fr;gap:40px}
+    .steps ol{grid-template-columns:1fr 1fr}
+    .founders .grid{grid-template-columns:1fr}
+    footer .cols{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:680px){
+    section{padding:72px 0}
+    .wrap{padding:0 20px}
+    .hero{padding:44px 0 64px}
+    .topics{grid-template-columns:1fr}
+    .topic,.topic:nth-child(even){padding:28px 0;border-left:0}
+    .topic{grid-template-columns:46px 1fr;gap:16px}
+    .topic .ic{width:46px;height:46px}
+    .steps ol{grid-template-columns:1fr}
+    .person{grid-template-columns:110px 1fr;gap:18px}
+    .person img{width:110px;height:140px}
+    .newsbox{padding:28px 22px}
+    .nform .r{flex-direction:column}
+    .proofs{grid-template-columns:1fr 1fr;gap:22px}
+    .ratecard{padding:22px 18px}
+    .band b{font-size:22px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+  /* ---------- Short homepage (Dec 2026) ---------- */
+  .hero{padding:64px 0 72px}
+  .hero .wrap{grid-template-columns:1.15fr .85fr}
+  .duo{background:#fff;border:1px solid #E2E9F1;border-radius:24px;padding:18px;box-shadow:0 24px 60px -28px rgba(0,51,102,.28)}
+  .duo .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .duo figure{margin:0}
+  .duo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 25%;border-radius:16px;background:var(--mist)}
+  .duo figcaption{font-size:14px;color:var(--slate);margin-top:8px}
+  .duo figcaption b{display:block;color:var(--ink);font-size:16px}
+  .duo q{display:block;margin:16px 4px 4px;font-weight:500;color:var(--navy);font-size:16.5px;line-height:1.45;quotes:"\201C" "\201D"}
+  .checks-sec{padding:0 0 88px}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+  .sec-head h2{font-size:clamp(28px,3vw,40px)}
+  .sec-head p{margin:8px 0 0;color:var(--slate)}
+  .cards{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-template-rows:auto auto;gap:16px}
+  .card{border:1.5px solid #E2E9F1;border-radius:20px;padding:24px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px;transition:border-color .12s,background .12s;background:#fff}
+  a.card:hover{border-color:var(--navy);background:#F8FAFD}
+  .card h3{font-size:21px;letter-spacing:-.02em}
+  .card p{margin:0;color:var(--slate);font-size:15px}
+  .card .go{margin-top:auto;padding-top:12px;font-weight:600;color:var(--navy);font-size:15px}
+  .card.big{grid-row:1/3;background:var(--navy);border-color:var(--navy);color:#C9D5E3}
+  .card.big h3{color:#fff;font-size:28px}
+  .card.big p{color:#C9D5E3}
+  .rates{margin:18px 0 6px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px}
+  .rates .rh{display:flex;justify-content:space-between;font-size:13.5px;color:#B9CBE0;margin-bottom:10px}
+  .rates .rh .live{color:#7FD8A8}.rates .rh .live::before{background:#7FD8A8;box-shadow:0 0 0 4px rgba(127,216,168,.18)}
+  .rates .band{border-color:rgba(255,255,255,.15)}
+  .rates .band div{border-color:rgba(255,255,255,.12)}
+  .rates .band b{color:#fff;font-size:24px}
+  .rates .band small{color:#B9CBE0}
+  .rates .band .mid{background:#fff}.rates .band .mid b{color:var(--navy)}.rates .band .mid small{color:var(--slate)}
+  .rates .ex{font-size:13.5px;color:#B9CBE0;margin:10px 0 0}
+  .rates .ex b{color:#fff}
+  .tracks{display:grid;gap:8px;margin-top:14px}
+  .tracks a{display:flex;justify-content:space-between;align-items:center;background:#fff;color:var(--navy);text-decoration:none;font-weight:600;border-radius:12px;padding:13px 16px}
+  .tracks a:hover{background:#E8F1FB}
+  .tracks a em{font-style:normal;font-weight:400;color:var(--slate);font-size:14px}
+  .advice{background:var(--tint);padding:80px 0}
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .tile{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1.5px solid #E2E9F1;border-radius:16px;padding:18px;text-decoration:none;color:var(--ink)}
+  .tile:hover{border-color:var(--navy)}
+  .tile .ic{width:44px;height:44px;border-radius:12px;background:var(--mist);display:grid;place-items:center;color:var(--navy);flex:none}
+  .tile .ic svg{width:24px;height:24px}
+  .tile b{display:block;color:var(--navy);font-size:17px}
+  .tile span{font-size:14.5px;color:var(--slate)}
+  .closing{padding:80px 0}
+  .closing .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .closing .cta{background:var(--navy);color:#C9D5E3;border-radius:24px;padding:36px}
+  .closing .cta h2{color:#fff;font-size:clamp(26px,2.6vw,34px)}
+  .closing .cta p{margin:10px 0 22px}
+  .closing .newsbox{grid-template-columns:1fr;gap:18px;padding:32px}
+  .subhero{padding:56px 0 8px;background:linear-gradient(180deg,var(--tint),#fff)}
+  .subhero h1{font-size:clamp(36px,4.4vw,56px);color:#0A1E36;letter-spacing:-.04em;line-height:1.05}
+  @media (max-width:1020px){ .cards{grid-template-columns:1fr 1fr} .card.big{grid-column:1/-1;grid-row:auto} .tiles{grid-template-columns:1fr 1fr} .closing .wrap{grid-template-columns:1fr} }
+  @media (max-width:680px){ .cards,.tiles{grid-template-columns:1fr} .hero{padding:36px 0 48px} .duo q{font-size:15px} .checks-sec{padding-bottom:64px} .advice,.closing{padding:60px 0} }
+  .gwrap{padding:34px 0 70px}
+  .ggrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .gcard{position:relative;display:flex;flex-direction:column;gap:8px;border:1.5px solid #E2E9F1;border-radius:20px;padding:22px;background:#fff;cursor:pointer;text-align:left;font:inherit;color:var(--ink);transition:border-color .12s,box-shadow .12s}
+  .gcard:hover{border-color:var(--navy)}
+  .gcard.on{border-color:var(--navy);box-shadow:0 0 0 3px rgba(0,51,102,.12)}
+  .gcard .gtag{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.02em}
+  .gcard h3{font-size:20px;line-height:1.25}
+  .gcard p{margin:0;color:var(--slate);font-size:15px;line-height:1.5}
+  .gcard .meta{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--slate)}
+  .gcard .pick{font-weight:700;color:var(--navy)}
+  .gcard.on .pick{color:var(--green)}
+  .gcard .chk{position:absolute;top:18px;right:18px;width:24px;height:24px;border-radius:7px;border:1.5px solid #B9C7D8;display:grid;place-items:center;background:#fff}
+  .gcard.on .chk{background:var(--navy);border-color:var(--navy)}
+  .gcard.on .chk::after{content:"";width:10px;height:6px;border-left:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+  .gform{margin-top:28px;border:1.5px solid var(--navy);border-radius:22px;padding:28px;box-shadow:0 10px 30px rgba(0,51,102,.08);display:grid;grid-template-columns:1fr 1.2fr;gap:28px;align-items:start;scroll-margin-top:100px}
+  .gform h2{font-size:28px}
+  .gform .sub{color:var(--slate);margin:8px 0 0;line-height:1.55}
+  .gform .chosen{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+  .gform .chosen li{font-weight:600;color:var(--navy);font-size:15px}
+  .gform .chosen li::before{content:"✓  ";color:var(--green)}
+  .fl{display:grid;gap:6px;margin-bottom:14px}
+  .fl label{font-weight:600;font-size:14.5px}
+  .fl input{font:inherit;font-size:16px;padding:14px 15px;border:1.5px solid #D6DFEA;border-radius:12px}
+  .fl input:focus{border-color:var(--navy);outline:none}
+  .fl input.bad{border-color:#C0392B}
+  .tick{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--slate);line-height:1.5;margin:10px 0}
+  .tick input{margin-top:3px;width:18px;height:18px;flex:0 0 auto;accent-color:var(--navy)}
+  .tick b{display:block;color:var(--ink);font-size:14.5px}
+  .tick small{display:block;font-size:12px;margin-top:4px}
+  .gerr{color:#C0392B;font-size:14px;min-height:18px;margin:6px 0}
+  .gform .btn{width:100%;margin-top:6px}
+  .gdone{display:none;margin-top:28px;border-radius:22px;padding:28px;background:var(--tint);border:1.5px solid var(--blue-line)}
+  .gdone.show{display:block}
+  .gdone h2{font-size:26px}
+  .dl{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+  .dl a{display:inline-flex;align-items:center;gap:8px;background:var(--navy);color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:13px 18px}
+  @media (max-width:980px){ .ggrid{grid-template-columns:1fr 1fr} .gform{grid-template-columns:1fr;padding:22px} }
+  @media (max-width:560px){ .ggrid{grid-template-columns:1fr;gap:12px} .gcard{padding:18px} .gcard h3{font-size:18px} .gform h2{font-size:24px} }
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:8px;background:#1FA855;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 16px 12px 13px;border-radius:999px;box-shadow:0 8px 24px rgba(10,30,54,.22)}
+  .wa-float:hover{background:#178A45}
+  @media (max-width:680px){ .wa-float{right:14px;bottom:14px;padding:12px} .wa-float span{display:none} }
+  @media print{ .wa-float{display:none} }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/"><img src="assets/logo-navy.png" alt="AR Finanz – Arenja &amp; Raj Finanz"></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/#checks">Calculators</a>
+      <a href="advice.html">What we advise on</a>
+      <a href="free-guides.html">Free guides</a>
+      <a href="guides/">Articles</a>
+      <a href="about.html">About us</a>
+    </nav>
+    <a class="btn gold" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="sheet" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Menu</button>
+  </div>
+</header>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Menu" hidden>
+  <div class="sheet-top">
+    <img src="assets/logo-navy.png" alt="AR Finanz">
+    <button class="close" id="close" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <a class="sheet-cta" href="finanzierung.html"><span><b>Financing check</b><small>See your rates in 2 minutes</small></span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></a>
+  <div class="sheet-group">
+    <h6>Calculators</h6>
+    <div class="sheet-grid">
+      <a href="finanzierung.html?track=purchase">Buy a property</a><a href="finanzierung.html?track=refinance">Fixed rate ending</a>
+      <a href="finanzierung.html?track=personal">Personal loan</a><a href="krankenversicherung.html">Health insurance</a>
+      <a href="basisrente.html">Pension and tax</a><a href="avd.html">AVD (new)</a>
+      <a href="rental/">Rental property</a><a href="finance-check.html">Finance check</a>
+    </div>
+  </div>
+  <div class="sheet-group">
+    <h6>What we advise on</h6>
+    <div class="sheet-grid">
+      <a href="advice.html#buy">Buying a home</a><a href="advice.html#invest">Property investment</a>
+      <a href="advice.html#health">Health insurance</a><a href="advice.html#retirement">Retirement</a>
+      <a href="advice.html#saving">Investing</a><a href="advice.html#protection">Insurance cover</a>
+    </div>
+  </div>
+  <div class="sheet-links"><a href="free-guides.html">Free guides</a><a href="guides/">Articles</a><a href="about.html">About us</a><a href="about.html#faq">FAQ</a></div>
+  <div class="sheet-foot">
+    <a class="btn gold" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a>
+    <a class="btn ghost" href="https://wa.me/4917634498879" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</div>
+
+
+<section class="subhero"><div class="wrap"><h1>Free guides</h1><p class="lede">Six short guides for expats in Germany, written by us. Clear numbers, no jargon, free to download.</p></div></section>
+
+<section class="gwrap">
+  <div class="wrap">
+    <div class="ggrid" id="ggrid"></div>
+
+    <form class="gform" id="gform" name="guide-download" novalidate>
+      <div>
+        <h2>Get your guides</h2>
+        <p class="sub">Tick the guides you want above, enter your name and email, and download them right away.</p>
+        <ul class="chosen" id="chosen"></ul>
+      </div>
+      <div>
+        <div class="fl"><label for="g-name">First name</label><input id="g-name" name="name" autocomplete="given-name" required></div>
+        <div class="fl"><label for="g-email">Email</label><input id="g-email" name="email" type="email" autocomplete="email" required></div>
+        <label class="tick"><input type="checkbox" name="consent" required><span>I agree that Arenja &amp; Raj Finanz GmbH stores my name and email to send me these guides and may contact me by email about them. I can withdraw this at any time by writing to info@arfinanz.de. Details in our <a href="/privacy/" target="_blank">privacy policy</a>.</span></label>
+        <label class="tick"><input type="checkbox" name="marketing"><span><b>Get the weekly Interest Rate Update</b>Every Monday: where mortgage rates are heading, plus new offers and money tips for expats. Free, unsubscribe anytime.<small>Yes, send me new offers and money tips for expats in Germany, including the weekly Interest Rate Update, by email from Arenja &amp; Raj Finanz GmbH. I can unsubscribe at any time with the link in every email or by writing to info@arfinanz.de.</small></span></label>
+        <input name="bot-field" style="display:none" tabindex="-1" autocomplete="off">
+        <div class="gerr" id="gerr" role="alert"></div>
+        <button class="btn gold" type="submit">Get my free guides</button>
+      </div>
+    </form>
+
+    <div class="gdone" id="gdone" role="status"></div>
+  </div>
+</section>
+
+<!-- Static copy of the form for Netlify's form detection -->
+<form name="guide-download" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field"><input name="name"><input name="email"><input name="guides"><input name="consent"><input name="marketing"><input name="consent_time"><input name="consent_version"><input name="page"><input name="source"><textarea name="consent_text"></textarea><textarea name="marketing_text"></textarea>
+</form>
+
+<section class="final">
+  <div class="wrap">
+    <div>
+      <h2>Not sure where to start?</h2>
+      <p>Book fifteen minutes with us. At worst, you'll know your options and can think about them in peace.</p>
+    </div>
+    <a class="btn gold" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <img src="assets/logo-white.png" alt="AR Finanz" style="height:52px;margin-bottom:16px">
+        <p style="margin:0;max-width:34ch">Independent advice on mortgages, property, insurance and retirement for internationals in Germany.</p>
+      </div>
+      <div><h5>Calculators</h5><a href="finanzierung.html">Financing check</a><a href="krankenversicherung.html">Health insurance</a><a href="basisrente.html">Retirement and Basisrente</a><a href="avd.html">AVD check</a><a href="rental/">Rental property</a><a href="finance-check.html">Finance check</a></div>
+      <div><h5>Learn</h5><a href="free-guides.html">Free PDF guides</a><a href="guides/">Articles</a><a href="advice.html">What we advise on</a><a href="about.html#faq">FAQ</a></div>
+      <div><h5>Company</h5><a href="about.html">About us</a><a href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a call</a><a href="mailto:info@arfinanz.de">info@arfinanz.de</a><a href="https://www.instagram.com/arfinanz/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@arfinanz" target="_blank" rel="noopener">TikTok</a><a href="/imprint/">Imprint</a><a href="/privacy/">Privacy</a></div>
+    </div>
+    <div class="legal">Arenja &amp; Raj Finanz GmbH, Haselnussweg 2, 21039 Escheburg. Office in Hamburg-Bergedorf. Registered intermediary under §34d, §34f and §34i GewO, IHK zu Lübeck.<br>The calculators on this site are illustrative estimates, not financial, insurance or tax advice, and not an offer.</div>
+  </div>
+</footer>
+
+<script>
+/* Free guides: pick, unlock, download */
+{
+  const GUIDES=[
+    {id:"home",tag:"Buying a home",title:"Buying your first home in Germany as an expat",text:"What banks really check, what it costs on top of the price, and how families get up to €180,000 from KfW.",pages:6},
+    {id:"strategy",tag:"Property investment",title:"Your first rental property in Germany",text:"How tenants help pay your loan, which three numbers decide if a flat is a good deal, and what expats should plan for.",pages:5},
+    {id:"tax",tag:"Tax",title:"How a rental property can lower your tax",text:"The deductions landlords in Germany use, explained simply. Plus: how to get the benefit every month, not once a year.",pages:5},
+    {id:"pension",tag:"Retirement",title:"Your pension gap in Germany, and how to close it",text:"Why expats get less state pension than their German colleagues, and the options that close the gap.",pages:5},
+    {id:"avd",tag:"New from 2027",title:"The new pension depot (AVD)",text:"Up to €540 a year from the state, plus €300 per child. How it works, what you get, and the mistakes that cost you money.",pages:5},
+    {id:"protect",tag:"Family protection",title:"Protect your family: life insurance in Germany",text:"Term life insurance (in India: a term plan) explained: who needs it, how much, what it costs, and the expat mistakes to avoid.",pages:5}
+  ];
+  const consentText="I agree that Arenja & Raj Finanz GmbH stores my name and email to send me these guides and may contact me by email about them. I can withdraw this at any time by writing to info@arfinanz.de.";
+  const marketingText="Yes, send me new offers and money tips for expats in Germany, including the weekly Interest Rate Update, by email from Arenja & Raj Finanz GmbH. I can unsubscribe at any time with the link in every email or by writing to info@arfinanz.de.";
+  const pick=new Set(); const q=new URLSearchParams(location.search);
+  (q.get("guide")||"").split(",").forEach(g=>{ if(GUIDES.some(x=>x.id===g)) pick.add(g); });
+  const grid=document.getElementById("ggrid"), chosen=document.getElementById("chosen");
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const draw=()=>{
+    grid.innerHTML=GUIDES.map(g=>`<button type="button" class="gcard ${pick.has(g.id)?"on":""}" data-id="${g.id}" aria-pressed="${pick.has(g.id)}"><span class="chk" aria-hidden="true"></span><span class="gtag">${g.tag}</span><h3>${g.title}</h3><p>${g.text}</p><span class="meta"><span>PDF, ${g.pages} pages</span><span class="pick">${pick.has(g.id)?"Selected":"Select"}</span></span></button>`).join("");
+    chosen.innerHTML=pick.size?GUIDES.filter(g=>pick.has(g.id)).map(g=>`<li>${g.title}</li>`).join(""):`<li style="color:var(--slate);font-weight:500">No guide selected yet</li>`;
+    grid.querySelectorAll(".gcard").forEach(b=>b.onclick=()=>{ const id=b.dataset.id; pick.has(id)?pick.delete(id):pick.add(id); draw(); });
+  };
+  draw();
+  if(pick.size) setTimeout(()=>document.getElementById("gform").scrollIntoView({behavior:"smooth"}),300);
+  const f=document.getElementById("gform"), err=document.getElementById("gerr");
+  f.addEventListener("submit",e=>{
+    e.preventDefault(); [...f.querySelectorAll("input")].forEach(i=>i.classList.remove("bad"));
+    const name=f.name.value.trim(), email=f.email.value.trim();
+    if(!pick.size){ err.textContent="Please select at least one guide above."; grid.scrollIntoView({behavior:"smooth"}); return; }
+    if(name.length<2){ f.name.classList.add("bad"); f.name.focus(); err.textContent="Please enter your first name."; return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)){ f.email.classList.add("bad"); f.email.focus(); err.textContent="Please enter a valid email address."; return; }
+    if(!f.consent.checked){ err.textContent="Please tick the first box so we can send you the guides."; return; }
+    err.textContent=""; const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="One moment…";
+    const list=GUIDES.filter(g=>pick.has(g.id));
+    const data={"form-name":"guide-download","bot-field":f["bot-field"].value,name,email,guides:list.map(g=>g.title).join(" | "),consent:"yes",marketing:f.marketing.checked?"yes":"no",
+      consent_time:new Date().toISOString(),consent_version:"2026-12-07",page:location.href.split("?")[0],source:q.get("utm_source")||q.get("src")||document.referrer||"direct",
+      consent_text:consentText,marketing_text:f.marketing.checked?marketingText:""};
+    fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(data).toString()})
+      .then(r=>{ if(!r.ok) throw 0;
+        f.hidden=true; const d=document.getElementById("gdone"); d.classList.add("show");
+        d.innerHTML=`<h2>Thanks, ${esc(name.split(" ")[0])}. Here are your guides.</h2>
+          <div class="dl">${list.map(g=>`<a href="/downloads/arfinanz-${g.id}-guide.pdf" target="_blank" rel="noopener" download><svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v9M4 7l4 4 4-4M3 14h10"/></svg>${g.tag}</a>`).join("")}</div>
+          <p style="color:var(--slate);margin:0">Questions after reading? Book a free 15-minute call or message us on WhatsApp, in English, Hindi or German.</p>
+          <div class="dl"><a href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a><a href="https://wa.me/4917634498879" target="_blank" rel="noopener" style="background:#fff;color:var(--navy);border:1.5px solid #B9C7D8">WhatsApp</a></div>`;
+        d.scrollIntoView({behavior:"smooth",block:"start"}); })
+      .catch(()=>{ btn.disabled=false; btn.textContent="Get my free guides"; err.innerHTML=`That didn't go through. Please try again, or email us at <a href="mailto:info@arfinanz.de">info@arfinanz.de</a>.`; });
+  });
+}
+
+/* Mobile menu sheet */
+{
+  const burger=document.getElementById("burger"), sheet=document.getElementById("sheet"), close=document.getElementById("close");
+  const open=()=>{sheet.hidden=false;document.body.style.overflow="hidden";burger.setAttribute("aria-expanded","true");close.focus();};
+  const shut=()=>{sheet.hidden=true;document.body.style.overflow="";burger.setAttribute("aria-expanded","false");};
+  burger.addEventListener("click",open);
+  close.addEventListener("click",()=>{shut();burger.focus();});
+  sheet.addEventListener("click",e=>{if(e.target.closest("a"))shut();});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!sheet.hidden)shut();});
+}
+
+</script>
+<a class="wa-float" href="https://wa.me/4917634498879?text=Hi%20AR%20Finanz%2C%20I%20have%20a%20question" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><svg viewBox="0 0 32 32" width="26" height="26" fill="#fff" aria-hidden="true"><path d="M16 3.5A12.4 12.4 0 0 0 5.3 22.2L3.6 28.4l6.4-1.7A12.4 12.4 0 1 0 16 3.5Zm0 22.6a10.2 10.2 0 0 1-5.2-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A10.2 10.2 0 1 1 16 26.1Zm5.6-7.6c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.4 8.4 0 0 1-4.2-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.4 3.4 14.8 14.8 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c0-.2-.3-.3-.6-.4Z"/></svg><span>WhatsApp</span></a>
+</body>
+</html>

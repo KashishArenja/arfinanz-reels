@@ -291,6 +291,10 @@
   .subhero h1{font-size:clamp(36px,4.4vw,56px);color:#0A1E36;letter-spacing:-.04em;line-height:1.05}
   @media (max-width:1020px){ .cards{grid-template-columns:1fr 1fr} .card.big{grid-column:1/-1;grid-row:auto} .tiles{grid-template-columns:1fr 1fr} .closing .wrap{grid-template-columns:1fr} }
   @media (max-width:680px){ .cards,.tiles{grid-template-columns:1fr} .hero{padding:36px 0 48px} .duo q{font-size:15px} .checks-sec{padding-bottom:64px} .advice,.closing{padding:60px 0} }
+  .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;display:flex;align-items:center;gap:8px;background:#1FA855;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:12px 16px 12px 13px;border-radius:999px;box-shadow:0 8px 24px rgba(10,30,54,.22)}
+  .wa-float:hover{background:#178A45}
+  @media (max-width:680px){ .wa-float{right:14px;bottom:14px;padding:12px} .wa-float span{display:none} }
+  @media print{ .wa-float{display:none} }
 </style>
 </head>
 <body>
@@ -300,7 +304,8 @@
     <nav class="nav" id="nav" aria-label="Main">
       <a href="/#checks">Calculators</a>
       <a href="advice.html">What we advise on</a>
-      <a href="guides/">Guides</a>
+      <a href="free-guides.html">Free guides</a>
+      <a href="guides/">Articles</a>
       <a href="about.html">About us</a>
     </nav>
     <a class="btn gold" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a>
@@ -319,7 +324,8 @@
     <div class="sheet-grid">
       <a href="finanzierung.html?track=purchase">Buy a property</a><a href="finanzierung.html?track=refinance">Fixed rate ending</a>
       <a href="finanzierung.html?track=personal">Personal loan</a><a href="krankenversicherung.html">Health insurance</a>
-      <a href="basisrente.html">Pension and tax</a><a href="rental/">Rental property</a>
+      <a href="basisrente.html">Pension and tax</a><a href="avd.html">AVD (new)</a>
+      <a href="rental/">Rental property</a><a href="finance-check.html">Finance check</a>
     </div>
   </div>
   <div class="sheet-group">
@@ -330,7 +336,7 @@
       <a href="advice.html#saving">Investing</a><a href="advice.html#protection">Insurance cover</a>
     </div>
   </div>
-  <div class="sheet-links"><a href="guides/">Guides</a><a href="about.html">About us</a><a href="about.html#faq">FAQ</a></div>
+  <div class="sheet-links"><a href="free-guides.html">Free guides</a><a href="guides/">Articles</a><a href="about.html">About us</a><a href="about.html#faq">FAQ</a></div>
   <div class="sheet-foot">
     <a class="btn gold" href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a free call</a>
     <a class="btn ghost" href="https://wa.me/4917634498879" target="_blank" rel="noopener">WhatsApp</a>
@@ -431,8 +437,8 @@
         <img src="assets/logo-white.png" alt="AR Finanz" style="height:52px;margin-bottom:16px">
         <p style="margin:0;max-width:34ch">Independent advice on mortgages, property, insurance and retirement for internationals in Germany.</p>
       </div>
-      <div><h5>Calculators</h5><a href="finanzierung.html">Financing check</a><a href="krankenversicherung.html">Health insurance</a><a href="basisrente.html">Retirement and Basisrente</a><a href="rental/">Rental property</a></div>
-      <div><h5>Learn</h5><a href="guides/">All guides</a><a href="advice.html">What we advise on</a><a href="about.html#faq">FAQ</a></div>
+      <div><h5>Calculators</h5><a href="finanzierung.html">Financing check</a><a href="krankenversicherung.html">Health insurance</a><a href="basisrente.html">Retirement and Basisrente</a><a href="avd.html">AVD check</a><a href="rental/">Rental property</a><a href="finance-check.html">Finance check</a></div>
+      <div><h5>Learn</h5><a href="free-guides.html">Free PDF guides</a><a href="guides/">Articles</a><a href="advice.html">What we advise on</a><a href="about.html#faq">FAQ</a></div>
       <div><h5>Company</h5><a href="about.html">About us</a><a href="https://outlook.office.com/book/ArenjaRaj@arfinanz.de/" target="_blank" rel="noopener">Book a call</a><a href="mailto:info@arfinanz.de">info@arfinanz.de</a><a href="https://www.instagram.com/arfinanz/" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@arfinanz" target="_blank" rel="noopener">TikTok</a><a href="/imprint/">Imprint</a><a href="/privacy/">Privacy</a></div>
     </div>
     <div class="legal">Arenja &amp; Raj Finanz GmbH, Haselnussweg 2, 21039 Escheburg. Office in Hamburg-Bergedorf. Registered intermediary under §34d, §34f and §34i GewO, IHK zu Lübeck.<br>The calculators on this site are illustrative estimates, not financial, insurance or tax advice, and not an offer.</div>
@@ -452,5 +458,6 @@
 }
 
 </script>
+<a class="wa-float" href="https://wa.me/4917634498879?text=Hi%20AR%20Finanz%2C%20I%20have%20a%20question" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><svg viewBox="0 0 32 32" width="26" height="26" fill="#fff" aria-hidden="true"><path d="M16 3.5A12.4 12.4 0 0 0 5.3 22.2L3.6 28.4l6.4-1.7A12.4 12.4 0 1 0 16 3.5Zm0 22.6a10.2 10.2 0 0 1-5.2-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A10.2 10.2 0 1 1 16 26.1Zm5.6-7.6c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.4 8.4 0 0 1-4.2-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.6l-.9-2.3c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.4 3.4 14.8 14.8 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c0-.2-.3-.3-.6-.4Z"/></svg><span>WhatsApp</span></a>
 </body>
 </html>

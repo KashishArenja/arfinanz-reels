@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finance check for expats in Germany: where are you losing money? | AR Finanz</title>
+<link rel="canonical" href="https://arfinanz.de/finance-check">
+<meta name="description" content="Ten quick questions on insurance, retirement, property and tax. See where you are losing money in Germany and what to fix first. Free, two minutes, for expats.">
+<link rel="icon" href="/apple-touch-icon.png" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{
+    font-family:"Geist";
+    src:url("fonts/geist.woff2") format("woff2");
+    font-weight:100 900; font-style:normal; font-display:swap;
+  }
+  :root{
+    --navy:#003366;      /* brand */
+    --deep:#0A1E36;      /* panels */
+    --ink:#0F1E30;       /* text */
+    --slate:#5A6B80;     /* secondary text */
+    --line:#DCE3EC;
+    --mist:#EEF2F7;
+    --gold:#003366;      /* primary action = brand navy */
+    --tint:#F4F7FB;
+    --gold-ink:#7A4E00;
+    --green:#1F7A52;
+    --red:#B4321F;
+    --serif:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+    --font:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{font-family:var(--font);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;font-size:17px;line-height:1.5}
+  button,input,select{font:inherit;color:inherit}
+  button{cursor:pointer}
+  a{color:var(--navy)}
+  :focus-visible{outline:3px solid #F4A300;outline-offset:2px;border-radius:6px}
+
+  /* ---------- Frame ---------- */
+  .app{display:grid;grid-template-columns:minmax(300px,380px) 1fr;min-height:100vh}
+  aside{background:var(--tint);border-right:1px solid #E2E9F1;color:#4A5A6E;padding:34px 36px 30px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh}
+  .brand{display:flex;align-items:center;gap:14px;text-decoration:none;color:var(--navy)}
+  .brand img{display:block;height:58px;width:auto}
+  .brand .tag{font-size:13px;color:var(--slate);line-height:1.35;border-left:1px solid #D2DCE8;padding-left:14px}
+  .mark{width:40px;height:40px;border-radius:10px;background:var(--navy);border:1.5px solid rgba(244,163,0,.65);display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:-.3px;color:#fff}
+  .brand b{font-size:17px;font-weight:700;letter-spacing:-.2px}
+  .brand small{display:block;font-size:12.5px;color:#8FA3BA;font-weight:400}
+
+  .advisor{margin-top:44px;display:flex;gap:14px;align-items:center}
+  .photo{width:64px;height:64px;border-radius:50%;object-fit:cover;background:var(--navy);display:grid;place-items:center;font-weight:700;font-size:22px;color:#fff;flex:none;border:2px solid #fff;box-shadow:0 0 0 1px #D2DCE8}
+  .advisor p{margin:0;font-size:15px;line-height:1.4}
+  .advisor p strong{color:var(--ink);font-weight:600;display:block;font-size:16px}
+
+  .route{list-style:none;margin:46px 0 0;padding:0;position:relative}
+  .route::before{content:"";position:absolute;left:13px;top:14px;bottom:14px;width:2px;background:#DCE3EC}
+  .route li{display:flex;gap:16px;align-items:center;padding:11px 0;position:relative;color:#8A99AB;font-size:15.5px;transition:color .2s}
+  .route .dot{width:28px;height:28px;border-radius:50%;background:var(--tint);border:2px solid #C9D5E3;display:grid;place-items:center;font-size:12.5px;font-weight:700;flex:none;z-index:1}
+  .route li.now{color:var(--ink);font-weight:600}
+  .route li.now .dot{border-color:var(--navy);color:var(--navy);background:#fff}
+  .route li.done{color:#4A5A6E}
+  .route li.done .dot{background:var(--navy);border-color:var(--navy);color:#fff}
+
+  .proof{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:auto 0 26px;padding-top:28px}
+  .proof div{border-top:1px solid #DCE3EC;padding-top:12px}
+  .proof dt{font-family:var(--serif);font-size:28px;font-weight:600;letter-spacing:-.03em;color:var(--ink);margin:0}
+  .proof dd{margin:2px 0 0;font-size:13px;color:var(--slate)}
+  .aside-foot{font-size:13.5px;line-height:1.55;color:var(--slate)}
+  .aside-foot a{color:var(--navy);text-decoration:none;font-weight:600}
+  .stars{color:#F4A300;letter-spacing:2px;margin-right:6px}
+  .aside-foot p{margin:0 0 10px}
+
+  /* Mobile top bar */
+  .mbar{display:none}
+
+  /* ---------- Main ---------- */
+  main{padding:72px clamp(24px,6vw,88px) 60px;display:flex;flex-direction:column;position:relative}
+  .dprog{position:absolute;left:0;right:0;top:0;height:4px;background:var(--mist)}
+  .dprog i{display:block;height:100%;width:4%;background:var(--gold);transition:width .35s ease}
+  .stagewrap{width:100%;max-width:600px}
+  .back{background:none;border:0;padding:6px 0;color:var(--slate);font-size:15px;margin-bottom:26px;display:inline-flex;gap:8px;align-items:center}
+  .back svg{width:16px;height:16px}
+  .back:hover{color:var(--navy)}
+  .back[hidden]{display:none}
+  .count{font-size:14px;color:var(--slate);margin:0 0 10px}
+  h1{font-family:var(--serif);font-size:clamp(30px,3.6vw,44px);line-height:1.08;letter-spacing:-.035em;font-weight:600;color:var(--navy);margin:0 0 12px;max-width:20ch}
+  .lead{color:var(--slate);margin:0 0 30px;max-width:52ch;font-size:16.5px}
+  .step{animation:in .22s ease-out}
+  @keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+  /* Options as rows */
+  .opts{display:grid;gap:10px;max-width:520px}
+  .opts.two{grid-template-columns:1fr 1fr;max-width:600px}
+  .opt{display:flex;align-items:center;gap:16px;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:17px 18px;min-height:62px;transition:border-color .12s,background .12s}
+  .opt:hover{border-color:var(--navy)}
+  .opt .rad{width:20px;height:20px;border-radius:50%;border:2px solid #B5C1D0;flex:none;position:relative;transition:border-color .12s}
+  .opt.sel{border-color:var(--navy);background:#F2F6FB}
+  .opt.sel .rad{border-color:var(--navy)}
+  .opt.sel .rad::after{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--navy)}
+  .opt span{display:flex;flex-direction:column;line-height:1.3}
+  .opt .ico{width:44px;height:44px;border-radius:12px;background:var(--mist);display:grid;place-items:center;flex:none;color:var(--navy);transition:background .12s}
+  .opt .ico svg{width:24px;height:24px}
+  .opt:hover .ico,.opt.sel .ico{background:#E2EAF4}
+  .opts.big .opt{padding:18px 20px;min-height:80px}
+  .opts.big .rad{display:none}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--mist);font-size:14px;color:var(--slate);max-width:520px}
+  .trust b{color:var(--ink);font-weight:600}
+  .trust .st{color:var(--gold);letter-spacing:1.5px;margin-right:4px}
+  .opt b{font-weight:600;font-size:16.5px}
+  .opt small{color:var(--slate);font-size:14px;margin-top:3px}
+
+  /* Number input */
+  .numrow{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;max-width:560px}
+  .num{flex:1;min-width:240px;position:relative;border-bottom:2px solid var(--line);transition:border-color .15s}
+  .num:focus-within{border-color:var(--navy)}
+  .num input{width:100%;border:0;outline:none;background:transparent;font-size:clamp(34px,4.6vw,46px);font-weight:600;letter-spacing:-.02em;padding:6px 90px 8px 0;color:var(--navy)}
+  .num input::placeholder{color:#C3CDD9}
+  .num .unit{position:absolute;right:0;bottom:16px;font-size:18px;color:var(--slate);font-weight:500}
+  .btn{border:0;border-radius:12px;padding:16px 28px;font-weight:700;font-size:16px;background:var(--navy);color:#fff;transition:background .15s,opacity .15s}
+  .btn:hover{background:#0B4683}
+  .btn:disabled{opacity:.35;cursor:not-allowed}
+  .btn.gold{background:var(--navy);color:#fff}
+  .btn.gold:hover{background:#0B4683}
+  .btn.line{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
+  .help{font-size:14px;color:var(--slate);margin-top:14px;max-width:52ch}
+  .err{font-size:14px;color:var(--red);margin-top:10px;min-height:20px}
+  select.sel{font-size:20px;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;background:#fff;min-width:280px}
+
+  .note{border-left:3px solid var(--navy);background:var(--tint);padding:18px 20px;border-radius:0 12px 12px 0;margin:0 0 26px;max-width:560px}
+  .note p{margin:0;color:#3B4A5C}
+
+  /* Loading */
+  .checks{list-style:none;padding:0;margin:8px 0 0;max-width:460px}
+  .checks li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--mist);color:#A4B0BF;transition:color .25s}
+  .checks li.done,.checks li.run{color:var(--ink)}
+  .checks .c{width:22px;height:22px;border-radius:50%;border:2px solid #C8D2DE;flex:none;display:grid;place-items:center}
+  .checks li.run .c{border-color:var(--navy);border-right-color:transparent;animation:spin .7s linear infinite}
+  .checks li.done .c{background:var(--navy);border-color:var(--navy)}
+  .checks li.done .c::after{content:"";width:8px;height:4px;border:2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  /* ---------- Results ---------- */
+  .res{max-width:720px}
+  .facts{display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:0;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;margin:6px 0 30px}
+  .facts div{padding:16px 18px;border-right:1px solid var(--line)}
+  .facts div:last-child{border-right:0;background:var(--navy);color:#fff}
+  .facts span{display:block;font-size:13.5px;color:var(--slate)}
+  .facts div:last-child span{color:#B9CBE0}
+  .facts b{font-size:21px;font-weight:700;letter-spacing:-.01em}
+
+  .board{border-radius:20px;background:var(--navy);color:#fff;padding:26px 26px 10px;position:relative;overflow:hidden}
+  .board-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+  .board-head h2{margin:0;font-family:var(--serif);font-size:22px;font-weight:600;letter-spacing:-.02em}
+  .board-head p{margin:0;color:#8FA3BA;font-size:14px}
+  .rows{width:100%;border-collapse:collapse}
+  .rows th{font-size:13.5px;font-weight:500;color:#8FA3BA;text-align:right;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .rows th:first-child{text-align:left}
+  .rows td{padding:20px 0;border-bottom:1px solid rgba(255,255,255,.08);text-align:right;font-size:22px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+  .rows tr:last-child td{border-bottom:0}
+  .rows td:first-child{text-align:left;font-size:18px;font-weight:600;letter-spacing:0;white-space:normal}
+  .rows td:first-child small{display:block;font-size:13.5px;font-weight:400;color:#8FA3BA;margin-top:2px}
+  .rows td .sub{display:block;font-size:12.5px;font-weight:500;color:#8FA3BA;letter-spacing:0}
+  .rows td.delta{font-size:15px}
+  .up{color:#FF9B85}.down{color:#7FD8A8}
+  .val{transition:filter .9s ease, opacity .9s ease}
+  .locked .val{filter:blur(9px);opacity:.75;user-select:none}
+  .lockbar{display:flex;align-items:center;gap:10px;font-size:14px;color:#C9D5E3;padding:14px 0 18px}
+  .lockbar svg{width:16px;height:16px;flex:none}
+  .unlocked .lockbar{display:none}
+  .more{font-size:14px;color:#8FA3BA;padding:4px 0 18px}
+
+  .unlock{margin-top:22px;border:1.5px solid var(--line);border-radius:20px;padding:26px}
+  .unlock h3{margin:0 0 6px;font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.025em;color:var(--navy)}
+  .unlock>p{margin:0 0 20px;color:var(--slate);max-width:56ch}
+  .grid3{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .grid3 .wide{grid-column:1/-1}
+  .fld label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+  .fld input{width:100%;font-size:17px;padding:14px 15px;border:1.5px solid var(--line);border-radius:11px;outline:none;background:#fff}
+  .fld input:focus{border-color:var(--navy)}
+  .fld input.bad{border-color:var(--red)}
+  .tick{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#3B4A5C;margin:16px 0 0;line-height:1.45}
+  .tick input{width:19px;height:19px;margin-top:1px;flex:none;accent-color:var(--navy)}
+  .tick.news{border:1.5px solid #D6E2F0;background:var(--tint);border-radius:12px;padding:14px 16px;margin-top:14px;cursor:pointer}
+  .tick.news b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+  .tick.news small{display:block;margin-top:8px;font-size:12px;color:var(--slate);line-height:1.45}
+  .unlock .btn{margin-top:20px;width:100%;font-size:17px;padding:18px}
+  .safe{display:flex;gap:18px;flex-wrap:wrap;font-size:13.5px;color:var(--slate);margin-top:14px}
+  .safe span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--green);margin-right:7px;vertical-align:1px}
+
+  .done-box{display:none;margin-top:22px;border-radius:20px;background:#F2F6FB;padding:26px}
+  .done-box.show{display:block}
+  .done-box h3{margin:0 0 8px;color:var(--navy);font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:-.025em}
+  .done-box p{margin:0 0 18px;color:#3B4A5C;max-width:58ch}
+  .done-box .row{display:flex;gap:10px;flex-wrap:wrap}
+  .done-box a{text-decoration:none}
+
+  .fine{font-size:12.5px;color:var(--slate);margin:18px 0 0;max-width:72ch;line-height:1.55}
+
+  footer{margin-top:auto;padding-top:48px;font-size:13px;color:var(--slate)}
+  footer a{color:var(--slate)}
+
+  /* ---------- Mobile ---------- */
+  @media (max-width:900px){
+    .app{grid-template-columns:1fr}
+    aside{display:none}
+    .mbar{display:block;position:sticky;top:0;z-index:10;background:#fff;color:var(--ink);border-bottom:1px solid #E6ECF3}
+    .mbar .top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+    .mbar .brand b{font-size:16px}
+    .mbar .mark{width:34px;height:34px;font-size:13px}
+    .mbar a.call{color:var(--navy);font-size:14px;font-weight:600;text-decoration:none;border:1px solid #C9D5E3;border-radius:99px;padding:6px 12px}
+    .mbar .chap{display:flex;justify-content:space-between;font-size:13px;color:var(--slate);padding:0 18px 8px}
+    .mbar .chap b{color:var(--ink);font-weight:600}
+    .mbar .bar{height:3px;background:#E6ECF3}
+    .mbar .bar i{display:block;height:100%;background:var(--navy);width:4%;transition:width .3s}
+    main{padding:26px 20px 40px}
+    .dprog{display:none}
+    .opts.two{grid-template-columns:1fr}
+    .grid3{grid-template-columns:1fr}
+    .board{padding:20px 18px 6px;border-radius:16px}
+    .rows td{font-size:18px;padding:16px 0}
+    .rows td:first-child{font-size:16px}
+    .rows .hide-m{display:none}
+    .facts{grid-template-columns:1fr 1fr}
+    .facts div{border-bottom:1px solid var(--line)}
+    .facts div:last-child{grid-column:1/-1}
+    .unlock{padding:20px}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  /* Basisrente additions */
+  .board{padding:28px 28px 8px}
+  .hero{padding:4px 0 22px;border-bottom:1px solid rgba(255,255,255,.1)}
+  .hero .k{display:block;color:#B9CBE0;font-size:15px}
+  .hero .big{display:inline-block;font-size:52px;font-weight:700;letter-spacing:-.03em;line-height:1.1;margin:6px 0 8px}
+  .hero .big em{font-style:normal;font-size:20px;font-weight:500;color:#B9CBE0;letter-spacing:0}
+  .hero .k2{display:block;color:#C9D5E3;font-size:15px;max-width:58ch}
+  .block{padding:22px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+  .block h3{margin:0 0 14px;font-size:17px;font-weight:600;color:#fff}
+  .split{display:flex;height:14px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.08)}
+  .split i{display:block;height:100%;background:#fff}.split i.tx{background:#7FD8A8}
+  .trio{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+  .trio span{display:block;font-size:13.5px;color:#B9CBE0}
+  .trio b{display:block;font-size:24px;font-weight:700;letter-spacing:-.01em;margin-top:2px}
+  .trio small{color:#8FA3BA;font-size:12.5px}
+  .sw{display:inline-block!important;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:0}
+  .sw.tx{background:#7FD8A8}.sw.me{background:#fff}
+  .trio div span.sw+span{display:inline}
+  .mini{font-size:14px;color:#C9D5E3;margin:14px 0 0}
+  .mini b{color:#fff}
+  .chart{width:100%;height:auto;display:block;overflow:visible}
+  .chart text{fill:#8FA3BA;font-size:12px;font-family:var(--font)}
+  .chart .g{stroke:rgba(255,255,255,.08)}.chart .g0{stroke:rgba(255,255,255,.25)}
+  .chart .band{fill:rgba(255,255,255,.14)}
+  .chart .mid{fill:none;stroke:#fff;stroke-width:2.5}
+  .chart .paid{fill:none;stroke:#7FD8A8;stroke-width:2;stroke-dasharray:5 5}
+  .chart .dotm{fill:#fff}
+  .legend,.gaplegend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px;font-size:13.5px;color:#C9D5E3}
+  .legend i,.gaplegend i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:7px;vertical-align:0}
+  .legend .lm{background:#fff;height:3px;vertical-align:3px}.legend .lb{background:rgba(255,255,255,.3)}
+  .legend .lp{background:none;border-top:2px dashed #7FD8A8;height:0;vertical-align:3px}
+  .gapbar{display:flex;height:34px;border-radius:10px;overflow:hidden;background:rgba(255,255,255,.06)}
+  .gapbar i{display:block;height:100%}
+  .gs{background:#5E7FA6}.gb{background:#7FD8A8}.gl{background:repeating-linear-gradient(135deg,rgba(255,138,112,.55) 0 6px,rgba(255,138,112,.25) 6px 12px)}
+  .gaplegend b{color:#fff;margin-left:4px}
+  .locked .viz{filter:blur(7px);opacity:.7}
+  .viz{transition:filter .9s ease,opacity .9s ease}
+  .ph{margin:34px 0 0;font-size:26px;font-weight:600;letter-spacing:-.025em;color:var(--navy)}
+  .mini2{font-size:15px;color:var(--slate)}
+  .done-box:empty{display:none!important}
+  .pots{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:stretch;margin-top:18px}
+  .pots>div:not(.plus){background:rgba(255,255,255,.07);border-radius:14px;padding:14px 16px}
+  .pots span{display:block;font-size:13.5px;color:#B9CBE0}
+  .pots b{display:block;font-size:20px;margin:2px 0}
+  .pots small{color:#C9D5E3;font-size:13px}.pots small span{display:inline;color:#fff;font-size:13px;font-weight:600}
+  .pots .plus{align-self:center;font-size:24px;color:#7FD8A8;font-weight:700}
+  .cmp td small{display:block;color:#8FA3BA;font-size:12px}
+  .cmp.r-combo td:nth-child(2){background:rgba(255,255,255,.07)}
+  @media (max-width:760px){ .pots{grid-template-columns:1fr} .pots .plus{text-align:center;line-height:1} }
+  .cmp{width:100%;border-collapse:collapse;font-size:14.5px}
+  .cmp th{text-align:left;font-size:15px;font-weight:600;color:#fff;padding:10px 10px;vertical-align:bottom}
+  .cmp th.on,.cmp.r-br td:nth-child(2),.cmp.r-etf td:nth-child(3){background:rgba(255,255,255,.07)}
+  .cmp td{padding:10px;border-top:1px solid rgba(255,255,255,.08);color:#C9D5E3;vertical-align:top}
+  .cmp td:first-child{padding-left:0;width:36%}
+  .cmp td b{color:#fff;font-size:16px}
+  .cmp .yes{color:#7FD8A8}.cmp .no{color:#FFB4A3}
+  .cmp .pick{margin-left:8px;white-space:nowrap;display:inline-block}
+  @media (max-width:760px){ .cmp .pick{display:table;margin:4px 0 0} .cmp{font-size:13px;table-layout:fixed} }
+  @media (max-width:520px){ .cmp th{font-size:13px;padding:8px 5px;hyphens:auto;overflow-wrap:anywhere} .cmp td{padding:8px 5px;overflow-wrap:anywhere}
+    .cmp td:first-child{width:27%} .cmp td b{font-size:13.5px;white-space:nowrap} .cmp td small{font-size:11px} .cmp .pick{font-size:11px;padding:2px 7px} }
+  .pick{font-style:normal;font-size:11.5px;font-weight:600;background:#fff;color:var(--navy);border-radius:99px;padding:2px 8px;vertical-align:2px}
+  .plan .pick{background:var(--navy);color:#fff;margin-left:6px}
+  .plan.rec{border-color:var(--navy)}
+  .plans{display:grid;gap:12px;margin-top:18px}
+  .plan{border:1.5px solid var(--line);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-items:center}
+  .plan h4{margin:0;font-size:19px;color:var(--navy)}
+  .plan>p{margin:0;color:var(--slate);font-size:14px;grid-column:1}
+  .plan dl{margin:10px 0 0;grid-column:1/-1;display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+  .plan dl div{border-top:1px solid var(--line);padding-top:8px}
+  .plan dt{color:var(--slate);font-size:13px}.plan dd{margin:2px 0 0;font-weight:700;color:var(--ink);font-size:16px}
+  .plan .btn{grid-column:2;grid-row:1/3;padding:11px 18px;font-size:15px}
+  @media (max-width:760px){ .plan{grid-template-columns:1fr} .plan .btn{grid-column:1;grid-row:4;margin-top:12px;width:100%} .plan dl{grid-template-columns:1fr 1fr} .facts div:nth-child(3):nth-last-child(2){grid-column:1/-1} .chart text{font-size:17px} }
+  .plan.on{border-color:var(--green);box-shadow:0 0 0 3px rgba(31,122,82,.12)}
+  .plan.on .btn{background:var(--green);color:#fff;border-color:var(--green);opacity:1}
+  @media (max-width:760px){ .hero .big{font-size:40px} .trio{grid-template-columns:1fr 1fr 1fr;gap:6px} .trio b{font-size:18px} .board{padding:22px 18px 6px} }
+
+  .step.res .unlock{margin:18px 0 26px;border-color:var(--navy);box-shadow:0 10px 30px rgba(0,51,102,.08)}
+  .app>*,.app main,.stagewrap,#stage{min-width:0}
+  .app>*{min-width:0}
+  .warnbox{display:flex;flex-direction:column;gap:4px;background:#FFF6E5;border:1.5px solid #F2C76B;border-radius:14px;padding:14px 16px;margin:14px 0 4px;color:#5A4210;font-size:15.5px;line-height:1.5}
+  .warnbox b{color:#3E2C05}
+  .noterow{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .noterow .btn{text-decoration:none;text-align:center}
+  @media (max-width:560px){ .noterow{flex-direction:column;align-items:stretch} .noterow .btn{width:100%} }
+  .tiles4{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0 6px}
+  .tiles4>div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:14px 16px;min-width:0}
+  .tiles4 span{display:block;color:#B9CBE0;font-size:13.5px}
+  .tiles4 b{display:block;color:#fff;font-size:26px;letter-spacing:-.02em;margin:4px 0 2px}
+  .tiles4 small{display:block;color:#8FA3BA;font-size:12.5px;line-height:1.4}
+  .tiles4 .main{background:rgba(127,216,168,.10);border-color:rgba(127,216,168,.35)}
+  .tiles4 .main b{color:#7FD8A8}
+  @media (max-width:560px){ .tiles4 b{font-size:20px} .tiles4>div{padding:12px} }
+  .ztab{width:100%;border-collapse:collapse;font-size:14.5px}
+  .ztab td,.ztab th{padding:9px 8px;border-top:1px solid rgba(255,255,255,.08);color:#C9D5E3;text-align:right}
+  .ztab th{color:#fff;font-weight:600;border-top:0;font-size:13.5px}
+  .ztab td:first-child,.ztab th:first-child{text-align:left;padding-left:0}
+  .ztab tr.me td{background:rgba(255,255,255,.07);color:#fff;font-weight:600}
+  .ztab tr.best td:last-child{color:#7FD8A8}
+  @media (max-width:520px){ .ztab{font-size:13px} .ztab td,.ztab th{padding:8px 4px} }
+  .scorebar{height:10px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden;margin:14px 0 4px}
+  .scorebar i{display:block;height:100%;background:linear-gradient(90deg,#F4A300,#7FD8A8);border-radius:99px}
+  .finds{display:grid;gap:12px}
+  .find{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:16px 18px}
+  .find .fa{font-size:12.5px;font-weight:700;color:#9DC3EA;letter-spacing:.02em}
+  .find h4{margin:4px 0 6px;color:#fff;font-size:18px;line-height:1.3}
+  .find h4 em{font-style:normal;color:#7FD8A8;font-size:15px;white-space:nowrap}
+  .find p{margin:0 0 10px;color:#C9D5E3;font-size:15px;line-height:1.55}
+  .flink{color:#fff;font-weight:700;text-decoration:none;font-size:15px}
+  .flink:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="app">
+
+  <aside aria-label="Your progress">
+    <a class="brand" href="/"><img src="assets/logo-navy.png" alt="AR Finanz"><span class="tag">Arenja &amp; Raj Finanz<br>Money and insurance for expats in Germany</span></a>
+    <div class="advisor" id="advisor"></div>
+    <ol class="route" id="route"></ol>
+    <dl class="proof">
+      <div><dt>400+</dt><dd>expat clients advised</dd></div>
+      <div><dt>3</dt><dd>languages: English, Hindi, German</dd></div>
+    </dl>
+    <div class="aside-foot">
+      <p><a href="https://share.google/mY4TL6cUl56DhwtXn" target="_blank" rel="noopener"><span class="stars">★★★★★</span>Reviews on Google</a></p>
+      <p>Prefer to talk? <a href="tel:+4917634498879">0176 34498879</a></p>
+      <p>Arenja &amp; Raj Finanz GmbH, licensed insurance broker under §34d GewO</p>
+    </div>
+  </aside>
+
+  <div>
+    <div class="mbar">
+      <div class="top">
+        <a class="brand" href="/"><img src="assets/logo-navy.png" alt="AR Finanz" style="height:34px"></a>
+        <a class="call" href="tel:+4917634498879">Call us</a>
+      </div>
+      <div class="chap"><b id="mchap">About you</b></div>
+      <div class="bar"><i id="mbar"></i></div>
+    </div>
+    <main>
+      <div class="dprog" aria-hidden="true"><i id="dbar"></i></div>
+      <div class="stagewrap">
+        <button class="back" id="back" type="button" hidden>
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg>Back
+        </button>
+        <div id="stage"></div>
+      </div>
+      <footer><a href="/imprint/">Impressum</a> &nbsp; <a href="/privacy/">Privacy</a></footer>
+    </main>
+  </div>
+</div>
+
+<!-- Static copy of the form for Netlify's form detection -->
+<form name="finance-check" data-netlify="true" netlify-honeypot="bot-field" hidden>
+  <input name="bot-field"><input name="track"><input name="name"><input name="email"><input name="phone">
+  <input name="consent"><input name="marketing"><input name="consent_time"><input name="consent_version"><input name="page"><textarea name="consent_text"></textarea><textarea name="marketing_text"></textarea><textarea name="summary"></textarea><textarea name="answers"></textarea>
+</form>
+
+<script>
+/* =========================================================
+   SETTINGS
+   ========================================================= */
+const CONFIG = {
+  advisorName: "Mayur", advisorRole: "Your advisor", advisorPhoto: "img/mayur.jpg", languages: "English, Hindi and German",
+  bookingUrl: "https://outlook.office.com/book/ArenjaRaj@arfinanz.de/", whatsapp: "4917634498879",
+  formName: "finance-check", callPromise: "within one business day", consentVersion: "2026-12-07",
+  consentText: "I agree that Arenja & Raj Finanz GmbH uses my answers and contact details to prepare my finance check, and contacts me by phone, email and WhatsApp about this request. I can withdraw this consent at any time by email to info@arfinanz.de.",
+  marketingText: "Yes, send me new offers and money tips for expats in Germany, including the weekly Interest Rate Update, by email from Arenja & Raj Finanz GmbH. I can unsubscribe at any time with the link in every email or by writing to info@arfinanz.de.",
+  avgRefund: 1240,      // average tax refund, Destatis (tax year 2022)
+  pkvLimit: 84150,      // Versicherungspflichtgrenze 2027 (employees)
+  avdBasic: 540, avdChild: 300
+};
+
+/* =========================================================
+   QUESTIONS
+   ========================================================= */
+const CHAPTERS = ["About you","Your money","Your result"];
+const ICONS={
+  new:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>',
+  cal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14" rx="2"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/></svg>',
+  home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="m12 4 2.4 5 5.4.7-4 3.7 1 5.4L12 16.2 7.2 18.8l1-5.4-4-3.7 5.4-.7z"/></svg>'
+};
+const fmt=n=>Math.round(n).toLocaleString("en-GB");
+const STEPS = {
+  start:{ type:"choice", key:"since", ch:0, q:"How long have you lived in Germany?",
+    lead:"Ten quick questions. At the end you see where you are losing money and what to fix first. Two minutes, free.",
+    options:[{label:"Less than a year", value:0, ico:"new"},{label:"1 to 3 years", value:2, ico:"cal"},{label:"3 to 5 years", value:4, ico:"cal"},{label:"More than 5 years", value:6, ico:"home"}],
+    big:true, trust:true, next:"job" },
+  job:{ type:"choice", key:"job", ch:0, q:"How do you earn your income?",
+    options:[{label:"Employed", value:"employed"},{label:"Self-employed", sub:"Freelancer or own business", value:"self"},{label:"Civil servant", sub:"Beamter", value:"civil"},{label:"Student or not working", value:"other"}],
+    next:a=>a.job==="other"?"family":"income" },
+  income:{ type:"number", key:"income", ch:0, unit:"€ / year", min:5000, max:2000000, ph:"70,000",
+    q:a=>a.job==="self"?"What is your yearly profit before tax?":"What is your gross yearly salary?", lead:"Before tax. It decides which options are open to you.", next:"family" },
+  family:{ type:"choice", key:"family", ch:0, q:"Who lives in your household?", two:true,
+    options:[{label:"Just me", value:"single"},{label:"Me and my partner", value:"couple"},{label:"Partner and children", value:"kids"},{label:"Me and my children", value:"parent"}],
+    next:a=>(a.family==="kids"||a.family==="parent")?"kidsN":"health" },
+  kidsN:{ type:"choice", key:"kids", ch:0, q:"How many children?", two:true,
+    options:[{label:"1", value:1},{label:"2", value:2},{label:"3", value:3},{label:"4 or more", value:4}], next:"health" },
+  health:{ type:"choice", key:"health", ch:1, q:"How are you health insured?", two:true,
+    options:[{label:"Public", sub:"TK, AOK, Barmer and others", value:"public"},{label:"Private", value:"private"},{label:"Travel or expat insurance", value:"expat"},{label:"Not sure", value:"unsure"}], next:"liability" },
+  liability:{ type:"choice", key:"liability", ch:1, q:"Do you have private liability insurance (Haftpflicht)?", two:true,
+    lead:"It pays if you accidentally damage someone else's property or hurt someone. In Germany almost everyone has it.",
+    options:[{label:"Yes", value:"yes"},{label:"No", value:"no"},{label:"Not sure", value:"unsure"}], next:"buffer" },
+  buffer:{ type:"choice", key:"buffer", ch:1, q:"If your income stopped tomorrow, how long could you live from your savings?", two:true,
+    options:[{label:"Less than 3 months", value:"low"},{label:"3 to 6 months", value:"mid"},{label:"More than 6 months", value:"high"}], next:"pension" },
+  pension:{ type:"choice", key:"pension", ch:1, q:"What do you do for retirement, besides the state pension?",
+    options:[{label:"Nothing yet", value:"none"},{label:"Company pension", sub:"Betriebsrente through my employer", value:"bav"},{label:"ETF savings plan", value:"etf"},{label:"Private pension or Riester", value:"private"},{label:"Several of these", value:"several"}],
+    next:"home" },
+  home:{ type:"choice", key:"home", ch:1, q:"What about property?",
+    options:[{label:"I rent and want to buy in the next 2 years", value:"buy"},{label:"I rent, buying isn't a topic yet", value:"rent"},{label:"I own my home", value:"own"},{label:"I own a rental property", value:"invest"}],
+    next:"tax" },
+  tax:{ type:"choice", key:"tax", ch:1, q:"Do you file a tax return?", two:true,
+    options:[{label:"Every year", value:"always"},{label:"Sometimes", value:"sometimes"},{label:"Never", value:"never"}], next:"retire" },
+  retire:{ type:"choice", key:"retire", ch:1, q:"Where do you see yourself when you retire?", two:true,
+    options:[{label:"In Germany", value:"de"},{label:"In another EU country", value:"eu"},{label:"Back in India or elsewhere", value:"out"},{label:"Not sure yet", value:"unsure"}], next:"loading" },
+  loading:{ type:"loading" }, result:{ type:"result" }
+};
+
+/* =========================================================
+   FINDINGS
+   ========================================================= */
+function findings(){
+  const F=[], inc=A.income||0, kids=A.kids||0, emp=A.job==="employed", self=A.job==="self";
+  const add=(o)=>F.push(o);
+  if((A.tax==="never"||A.tax==="sometimes")&&A.job!=="other")
+    add({w:3,area:"Tax",title:"You are probably leaving money with the tax office",value:CONFIG.avgRefund,per:"a year",
+      text:`Most employees who file a tax return get money back, on average ${fmt(CONFIG.avgRefund)} €. You can still file for the last four years.`,link:CONFIG.bookingUrl,cta:"Ask us how"});
+  if(A.liability!=="yes")
+    add({w:4,area:"Protection",title:A.liability==="no"?"No private liability insurance":"Check your liability insurance",value:null,
+      text:"One accident, for example water damage in your rented flat or a broken laptop of a colleague, can cost thousands. Good cover costs around 5 € a month.",link:"advice.html#protection",cta:"See what you need"});
+  if(A.health==="expat"||A.health==="unsure")
+    add({w:4,area:"Health",title:"Check your health insurance",value:null,
+      text:"Travel or expat insurance is often not accepted for a residence permit or a German employer once you live here. Let's make sure you are properly covered.",link:"krankenversicherung.html",cta:"Start the health check"});
+  else if(A.health==="public"&&((emp&&inc>CONFIG.pkvLimit)||self||A.job==="civil"))
+    add({w:2,area:"Health",title:"You may be able to pay less for health insurance",value:null,
+      text:A.job==="civil"?"As a civil servant the state pays half of your medical costs (Beihilfe). Private insurance usually costs you much less than public.":self?"As a self-employed person you pay public insurance alone. Private insurance can be cheaper and covers more.":`Your salary is above the ${fmt(CONFIG.pkvLimit)} € limit for 2027, so you can choose private insurance.`,
+      link:"krankenversicherung.html",cta:"Compare 23 insurers"});
+  if(A.pension==="none"||A.pension==="etf"){
+    const bonus=CONFIG.avdBasic+CONFIG.avdChild*kids;
+    if(A.job!=="other") add({w:3,area:"Retirement",title:"You are missing the new state bonus for retirement",value:bonus,per:"a year",
+      text:`From 2027 the state adds up to ${fmt(CONFIG.avdBasic)} € a year to your retirement savings${kids?`, plus 300 € per child, so up to ${fmt(bonus)} € for you`:""}. You only get it with an Altersvorsorgedepot.${A.retire==="out"?" Note: if you retire outside the EU the bonus has to be paid back, so we check first whether it fits your plans.":""}`,link:"avd.html",cta:"See your bonus"});
+  }
+  if(A.pension==="none"&&inc>=55000)
+    add({w:2,area:"Retirement",title:"The tax office would pay part of your pension",value:null,
+      text:"With your income, every 100 € you put into a Basisrente lowers your tax by roughly 35 to 45 €. Expats who started working here later have a bigger pension gap.",link:"basisrente.html",cta:"See your tax saving"});
+  if(emp&&(A.pension==="none"||A.pension==="etf"))
+    add({w:1,area:"Retirement",title:"Free money from your employer",value:null,
+      text:"With a company pension your employer usually has to add 15 % on top of what you convert from your salary, because it saves social security contributions. Many expats never ask for it.",link:CONFIG.bookingUrl,cta:"Ask us how"});
+  if(A.buffer==="low"&&A.family!=="single")
+    add({w:2,area:"Protection",title:"Your family depends on a small safety net",value:null,
+      text:"With less than three months of savings, an illness or a job loss hits hard. Term life insurance and an emergency fund protect the people who rely on you.",link:"free-guides.html?guide=protect",cta:"Get the free guide"});
+  if(A.home==="buy")
+    add({w:2,area:"Property",title:"Know your budget before you look at flats",value:null,
+      text:"Find out what banks would lend you today, with this week's rates, so you can make an offer the moment you find the right place.",link:"finanzierung.html?track=afford",cta:"See your price range"});
+  if(A.home==="rent"&&inc>=65000&&A.since>=2)
+    add({w:1,area:"Property",title:"Your rent pays someone else's mortgage",value:null,
+      text:"With your income, a flat as an investment can be paid largely by the tenant and the tax office. Our free guide shows the three numbers that matter.",link:"free-guides.html?guide=strategy",cta:"Get the free guide"});
+  if(A.home==="own"||A.home==="invest")
+    add({w:1,area:"Property",title:"Check when your fixed rate ends",value:null,
+      text:"You can secure today's rate up to five years before your fixed rate ends. Switching banks often saves more than people expect.",link:"finanzierung.html?track=refinance",cta:"Check your refinancing"});
+  if(A.retire==="out"||A.retire==="unsure")
+    add({w:2,area:"Retirement",title:"Plan for a possible move back",value:null,
+      text:"Some German pension products must be paid back if you retire outside the EU, others you can take anywhere. Choose the right mix now, not when you leave.",link:CONFIG.bookingUrl,cta:"Plan it with us"});
+  F.sort((a,b)=>b.w-a.w);
+  return F;
+}
+function score(F){ return Math.max(18,Math.min(96,100-F.reduce((s,f)=>s+f.w*4,0))); }
+
+/* =========================================================
+   ENGINE
+   ========================================================= */
+const $=s=>document.querySelector(s);
+const stage=$("#stage"), back=$("#back");
+const A={}; const hist=[]; let cur="start";
+const eur=n=>new Intl.NumberFormat("en-GB",{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(Math.round(n));
+const R=v=>typeof v==="function"?v(A):v;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function advisor(){
+  const ph=CONFIG.advisorPhoto?`<img class="photo" src="${CONFIG.advisorPhoto}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo',textContent:'${CONFIG.advisorName[0]}'}))">`:`<div class="photo">${CONFIG.advisorName[0]}</div>`;
+  $("#advisor").innerHTML=`${ph}<p><strong>${CONFIG.advisorName}</strong>${CONFIG.advisorRole}. Speaks ${CONFIG.languages}.</p>`;
+}
+function chapters(){
+  let ch=(STEPS[cur]&&STEPS[cur].ch);
+  if(ch==null){ for(let i=hist.length-1;i>=0;i--){ if(STEPS[hist[i]].ch!=null){ch=STEPS[hist[i]].ch;break;} } ch=ch||0; }
+  if(cur==="loading"||cur==="result") ch=CHAPTERS.length-1;
+  $("#route").innerHTML=CHAPTERS.map((t,i)=>`<li class="${i<ch?"done":i===ch?"now":""}"><span class="dot">${i<ch?"✓":i+1}</span>${t}</li>`).join("");
+  $("#mchap").textContent=CHAPTERS[ch];
+  const p=cur==="start"?0.04:(cur==="loading"||cur==="result")?1:Math.min(.95,hist.length/11);
+  $("#mbar").style.width=(p*100)+"%"; $("#dbar").style.width=(p*100)+"%";
+}
+function go(id,push=true){ if(push) hist.push(cur); cur=id; render(); }
+back.addEventListener("click",()=>{ if(hist.length){ cur=hist.pop(); render(); } });
+function render(){
+  const s=STEPS[cur];
+  back.hidden=!hist.length||cur==="loading"||cur==="result";
+  chapters(); window.scrollTo({top:0});
+  if(s.type==="loading") return loading();
+  if(s.type==="result") return result();
+  let h=`<div class="step"><h1>${R(s.q)}</h1>${s.lead?`<p class="lead">${R(s.lead)}</p>`:`<div style="height:18px"></div>`}`;
+  if(s.type==="choice"){
+    h+=`<div class="opts ${s.two?"two":""} ${s.big?"big":""}" role="radiogroup">`+s.options.map((o,i)=>
+      `<button type="button" role="radio" aria-checked="${A[s.key]===o.value}" class="opt ${A[s.key]===o.value&&cur!=="start"?"sel":""}" data-i="${i}">
+        <i class="rad"></i>${o.ico?`<i class="ico">${ICONS[o.ico]}</i>`:""}<span><b>${o.label}</b>${o.sub?`<small>${o.sub}</small>`:""}</span></button>`).join("")+`</div>`;
+    if(s.trust) h+=`<div class="trust"><span><span class="st">★★★★★</span><b>5-star</b> reviews on Google</span><span><b>400+</b> expat clients</span><span>Free and non-binding</span></div>`;
+  }
+  if(s.type==="number"){
+    const v=A[s.key]!=null?Number(A[s.key]).toLocaleString("en-GB"):"";
+    h+=`<form id="nf" novalidate><div class="numrow"><label class="num"><input id="ni" inputmode="numeric" autocomplete="off" placeholder="${s.ph||""}" value="${v}" aria-label="${esc(R(s.q))}"><span class="unit">${s.unit||""}</span></label>
+      <button class="btn" id="nb" ${v===""?"disabled":""}>Continue</button></div></form><div class="err" id="ne" role="alert"></div>`;
+  }
+  stage.innerHTML=h+`</div>`;
+  if(s.type==="choice") stage.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{ const o=s.options[+b.dataset.i]; A[s.key]=o.value; if(cur==="start") hist.length=0;
+    stage.querySelectorAll(".opt").forEach(x=>x.classList.remove("sel")); b.classList.add("sel"); setTimeout(()=>go(R(s.next)),160); });
+  if(s.type==="number"){
+    const i=$("#ni"), b=$("#nb"), e=$("#ne");
+    i.oninput=()=>{ const d=i.value.replace(/\D/g,""); i.value=d?Number(d).toLocaleString("en-GB"):""; b.disabled=!d; e.textContent=""; };
+    $("#nf").onsubmit=ev=>{ ev.preventDefault(); if(!i.value) return; const n=Number(i.value.replace(/\D/g,""));
+      if(n<s.min||n>s.max){ e.textContent=`Please enter a number between ${fmt(s.min)} and ${fmt(s.max)}.`; return; } A[s.key]=n; go(R(s.next)); };
+    setTimeout(()=>i.focus(),30);
+  }
+}
+function loading(){
+  const L=["Checking your insurance","Looking at your retirement","Checking tax and state bonuses","Preparing your result"];
+  stage.innerHTML=`<div class="step"><h1>One moment, we're checking your finances.</h1><div style="height:14px"></div><ul class="checks">${L.map(t=>`<li><i class="c"></i>${t}</li>`).join("")}</ul></div>`;
+  const li=[...stage.querySelectorAll("li")]; let k=0;
+  (function t(){ if(k>0){li[k-1].className="done";} if(k<li.length){li[k].className="run";k++;setTimeout(t,600);} else setTimeout(()=>go("result",false),300); })();
+}
+
+/* =========================================================
+   RESULT
+   ========================================================= */
+function result(){
+  const F=findings(), S=score(F), money=F.filter(f=>f.value).reduce((s,f)=>s+f.value,0), TOP=F.slice(0,5), more=F.length-TOP.length;
+  window.__res={F,S,money};
+  const label=S>=80?"In good shape":S>=60?"Good start, a few gaps":S>=40?"Several gaps to close":"Lots of untapped potential";
+  stage.innerHTML=`<div class="step res">
+    <h1>Your finance check is ready</h1>
+    <p class="lead">We found <b>${F.length} ${F.length===1?"thing":"things"}</b> worth looking at${money?`, worth up to about <b>${eur(money)} a year</b>`:""}. Here is what to fix first.</p>
+    <form class="unlock" id="unlock" novalidate>
+      <h3>See your result</h3>
+      <p>We show your result right away. ${CONFIG.advisorName} will then call you ${CONFIG.callPromise} to go through it with you, free and without obligation.</p>
+      <div class="grid3">
+        <div class="fld"><label for="f-name">First and last name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="fld"><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+49 …" required></div>
+        <div class="fld wide"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <label class="tick"><input type="checkbox" name="consent" required><span>${CONFIG.consentText} Details in our <a href="/privacy/" target="_blank">privacy policy</a>.</span></label>
+      <label class="tick news"><input type="checkbox" name="marketing"><span><b>Get money tips for expats by email</b>New offers, tax tips and the weekly Interest Rate Update. Free, unsubscribe anytime.<small>${CONFIG.marketingText}</small></span></label>
+      <input name="bot-field" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="err" id="ue" role="alert"></div>
+      <button class="btn gold" type="submit">Show my result</button>
+      <div class="safe"><span>Free and non-binding</span><span>No sales pressure</span><span>Your data stays with us</span></div>
+    </form>
+
+    <section class="board locked" id="board" aria-label="Your finance check">
+      <div class="hero">
+        <span class="k">Your finance score</span>
+        <b class="val big">${S} <em>/ 100</em></b>
+        <span class="k2 val">${label}.${money?` Money you could get back or receive: up to ${eur(money)} a year.`:""}</span>
+        <div class="scorebar val" aria-hidden="true"><i style="width:${S}%"></i></div>
+      </div>
+      <div class="block">
+        <h3>What to fix first</h3>
+        <div class="finds">${TOP.length?TOP.map((f,i)=>`<div class="find val"><span class="fa">${i+1}. ${f.area}</span><h4>${f.title}${f.value?` <em>up to ${eur(f.value)} ${f.per}</em>`:""}</h4><p>${f.text}</p><a class="flink" href="${f.link}" ${f.link.startsWith("http")?'target="_blank" rel="noopener"':""}>${f.cta} →</a></div>`).join(""):`<p class="mini val">We didn't find any obvious gaps. Well done. A short call can still help you fine-tune your plan.</p>`}</div>${more>0?`<p class="mini val" style="margin-top:12px">Plus <b>${more} more ${more===1?"point":"points"}</b> we'll go through with you in the call.</p>`:""}
+      </div>
+      <div class="lockbar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Enter your details above to see your result.</div>
+    </section>
+    <div class="done-box" id="donebox"></div>
+    <p class="fine">A quick first check based on your answers, not individual financial, tax or insurance advice. The average tax refund of ${fmt(CONFIG.avgRefund)} € is from the Federal Statistical Office (tax year 2022). State bonus for the Altersvorsorgedepot from 1 January 2027: up to ${CONFIG.avdBasic} € a year plus up to ${CONFIG.avdChild} € per child. Limit for private health insurance for employees in 2027: ${fmt(CONFIG.pkvLimit)} € a year.</p>
+  </div>`;
+  $("#unlock").addEventListener("submit",send);
+}
+function summary(){
+  const lab=(id,v)=>{const s=STEPS[id];if(!s||!Array.isArray(s.options))return v;const o=s.options.find(o=>o.value===v);return o?o.label:v;};
+  const m=[["since","start","In Germany"],["job","job","Work"],["income",null,"Income €/yr"],["family","family","Household"],["kids","kidsN","Children"],["health","health","Health insurance"],
+    ["liability","liability","Liability insurance"],["buffer","buffer","Savings buffer"],["pension","pension","Retirement"],["home","home","Property"],["tax","tax","Tax return"],["retire","retire","Retire in"]];
+  const L=["Track: Finance check"]; m.forEach(([k,id,l])=>{ if(A[k]!=null&&A[k]!=="") L.push(`${l}: ${id?lab(id,A[k]):A[k]}`); });
+  const r=window.__res; if(r){ L.push(`Score: ${r.S}/100, potential ${Math.round(r.money)} €/yr`); r.F.forEach((f,i)=>L.push(`${i+1}. ${f.area}: ${f.title}`)); }
+  return L.join("\n");
+}
+function send(e){
+  e.preventDefault();
+  const f=e.target, err=$("#ue"); [...f.querySelectorAll("input")].forEach(i=>i.classList.remove("bad"));
+  const name=f.name.value.trim(), email=f.email.value.trim(), phone=f.phone.value.trim();
+  const bad=(el,msg)=>{ el.classList.add("bad"); el.focus(); err.textContent=msg; };
+  if(name.length<2) return bad(f.name,"Please enter your name.");
+  if((phone.match(/\d/g)||[]).length<7) return bad(f.phone,"Please enter a phone number we can reach you on.");
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) return bad(f.email,"Please enter a valid email address.");
+  if(!f.consent.checked){ err.textContent="Please tick the first box so we can prepare your result."; return; }
+  err.textContent=""; const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="One moment…";
+  const data={"form-name":CONFIG.formName,"bot-field":f["bot-field"].value,track:"finance-check",name,email,phone,consent:"yes",marketing:f.marketing.checked?"yes":"no",
+    consent_time:new Date().toISOString(),consent_version:CONFIG.consentVersion,page:location.href.split("?")[0],consent_text:CONFIG.consentText,marketing_text:f.marketing.checked?CONFIG.marketingText:"",
+    summary:summary(),answers:JSON.stringify(A)};
+  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(data).toString()})
+    .then(r=>{ if(!r.ok) throw 0; reveal(name.split(" ")[0],phone,f.marketing.checked); })
+    .catch(()=>{ btn.disabled=false; btn.textContent="Show my result"; err.innerHTML=`That didn't go through. Please try again, or call us on <a href="tel:+4917634498879">0176 34498879</a>.`; });
+}
+function reveal(first,phone,subscribed){
+  const board=$("#board"); board.classList.remove("locked"); board.classList.add("unlocked"); $("#unlock").remove();
+  const box=$("#donebox"); box.classList.add("show");
+  box.innerHTML=`<h3>Thanks, ${esc(first)}.</h3><p>${CONFIG.advisorName} will call you on ${esc(phone)} ${CONFIG.callPromise} to go through your result and the first steps. If you'd rather pick a time yourself, book a call now.</p>
+    ${subscribed?`<p style="font-size:15px;margin-top:-6px"><b>One more thing:</b> you're signed up for our weekly Interest Rate Update. You can unsubscribe at any time.</p>`:""}
+    <div class="row"><a class="btn gold" href="${CONFIG.bookingUrl}" target="_blank" rel="noopener">Book a call</a><a class="btn line" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">Message us on WhatsApp</a></div>`;
+  board.scrollIntoView({behavior:"smooth",block:"start"});
+}
+advisor(); render();
+</script>
+</body>
+</html>
