@@ -226,6 +226,11 @@
     .unlock{padding:20px}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  .bigprice{font-size:46px;font-weight:700;color:#fff;letter-spacing:-.03em;line-height:1.1;margin:2px 0 4px}
+  .bigsub{margin:0 0 14px;color:#B9CBE0;font-size:15px}.bigsub b{color:#fff}
+  .fitline{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;margin:0 0 8px;font-size:14.5px;color:#C9D5E3}
+  .fitline b{color:#fff;font-size:19px}.fitline em{font-style:normal;font-weight:600}
+  @media (max-width:760px){ .bigprice{font-size:36px} }
 </style>
 </head>
 <body>
@@ -310,6 +315,8 @@ const CONFIG = {
     personal: {rates:[6.9,7.9,8.9], asOf:null}
   },
   repayment: 0.015,          // 1.5 % initial repayment
+  maxShare: 0.40,            // affordability: max. share of household net income for the loan payment
+  living: {single:1000, couple:1500, child:300, home:250},   // monthly living allowance banks deduct (rough), plus running costs of your own home
   fixedYears: 10,
   notary: 0.02,              // notary + land registry
   transferTax: {
@@ -325,6 +332,7 @@ const CONFIG = {
    ========================================================= */
 const CHAPTERS = {
   purchase:["Your plans","The property","Your finances","Your offers"],
+  afford:["Your plans","The location","Your finances","Your budget"],
   refinance:["Your loan today","Your situation","Your offers"],
   personal:["Your loan","Your situation","Your offers"]
 };
@@ -350,6 +358,7 @@ const afterJob = to => a =>
 const ICONS={
   house:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg>',
   refresh:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M19.5 12a7.5 7.5 0 0 1-13.2 4.9"/><path d="M4.5 12a7.5 7.5 0 0 1 13.2-4.9"/><path d="M18 3.5v4h-4M6 20.5v-4h4"/></svg>',
+  calc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M8.5 7.5h7"/><path d="M8.5 11.5h.01M12 11.5h.01M15.5 11.5h.01M8.5 15h.01M12 15h.01M15.5 15h.01"/></svg>',
   wallet:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="3.5" y="6.5" width="17" height="12" rx="2.5"/><path d="M3.5 10h17"/><path d="M15.5 14.5h2"/></svg>'
 };
 const STEPS = {
@@ -357,11 +366,12 @@ const STEPS = {
     q:"What would you like to finance?",
     lead:"Answer a few questions and see what banks like Sparkasse, Volksbank and Sparda-Bank could offer you. It takes about two minutes and is free.",
     options:[
-      {label:"Buy a property", sub:"A home for you, or an investment to rent out", value:"purchase", ico:"house"},
+      {label:"See how much I can afford", sub:"No property yet? Find your price range first", value:"afford", ico:"calc"},
+      {label:"Buy a property", sub:"I have a property in mind, or a price", value:"purchase", ico:"house"},
       {label:"Refinance my mortgage", sub:"My fixed-rate period is ending", value:"refinance", ico:"refresh"},
       {label:"Get a personal loan", sub:"Car, wedding, moving, paying off other loans", value:"personal", ico:"wallet"}
     ], big:true, trust:true,
-    next:a=>({purchase:"p_stage",refinance:"r_type",personal:"k_purpose"})[a.track] },
+    next:a=>({afford:"p_use",purchase:"p_stage",refinance:"r_type",personal:"k_purpose"})[a.track] },
 
   /* Purchase */
   p_stage:{ type:"choice", key:"stage", ch:0, q:"Where are you in your search?",
@@ -376,9 +386,9 @@ const STEPS = {
     options:[{label:"Hamburg", value:"Hamburg"},{label:"Schleswig-Holstein", value:"Schleswig-Holstein"},
              {label:"Lower Saxony", sub:"Niedersachsen", value:"Lower Saxony"},{label:"Berlin", value:"Berlin"},
              {label:"Somewhere else in Germany", value:"__other"}],
-    next:a=>a.state==="__other"?"p_stateOther":"p_type" },
+    next:a=>a.state==="__other"?"p_stateOther":(a.track==="afford"?"p_residence":"p_type") },
   p_stateOther:{ type:"select", key:"state", ch:1, q:"Which federal state?",
-    options:()=>Object.keys(CONFIG.transferTax).sort(), next:"p_type" },
+    options:()=>Object.keys(CONFIG.transferTax).sort(), next:a=>a.track==="afford"?"p_residence":"p_type" },
   p_type:{ type:"choice", key:"propertyType", ch:1, q:"What kind of property is it?", two:true,
     options:[{label:"Apartment", value:"apartment"},{label:"House", value:"house"},
              {label:"New build", sub:"Bought from a developer", value:"newbuild"},{label:"Plot of land", value:"land"}],
@@ -400,18 +410,22 @@ const STEPS = {
   p_job:{ type:"choice", key:"employment", ch:2, q:"How do you earn your income?", options:JOB, next:afterJob("p_equity"), resume:"p_equity" },
   p_equity:{ type:"number", key:"equity", ch:2, unit:"€", min:0, max:10000000, ph:"80,000",
     q:"How much of your savings can you put in?", lead:"Cash and investments you want to use. Zero is fine too.", next:"p_partner" },
-  p_partner:{ type:"choice", key:"partner", ch:2, q:"Are you buying with a partner?", two:true,
+  p_partner:{ type:"choice", key:"partner", ch:2, q:a=>a.track==="afford"?"Will you buy with a partner?":"Are you buying with a partner?", two:true,
     lead:"A second income usually means banks lend you more.",
     options:[{label:"Yes, together", value:"yes"},{label:"No, on my own", value:"no"}],
     next:a=>a.partner==="yes"?"p_partnerIncome":"p_income" },
   p_partnerIncome:{ type:"number", key:"partnerIncome", ch:2, unit:"€ / month", min:0, max:200000, ph:"3,000",
     q:"What does your partner take home each month?", lead:"Net, after tax and health insurance.", next:"p_income" },
   p_income:{ type:"number", key:"income", ch:2, unit:"€ / month", min:300, max:200000, ph:"5,500",
-    q:"And what do you take home each month?", lead:"Net, after tax and health insurance, without child benefit.", next:"p_age" },
+    q:"And what do you take home each month?", lead:"Net, after tax and health insurance, without child benefit.", next:"p_kids" },
+  p_kids:{ type:"choice", key:"kids", ch:2, q:"How many children live with you?", two:true,
+    lead:"Banks deduct a living allowance for every person in the household.",
+    options:[{label:"None", value:0},{label:"1 child", value:1},{label:"2 children", value:2},{label:"3 or more", value:3}],
+    next:"p_age" },
   p_age:{ type:"number", key:"age", ch:2, unit:"years", min:18, max:85, ph:"32",
     q:"How old are you?", lead:"Banks plan the loan so most of it is paid off by the time you retire.", next:"p_loans" },
   p_loans:{ type:"number", key:"otherLoans", ch:2, unit:"€ / month", min:0, max:100000, ph:"0",
-    q:"Are you paying off any other loans?", lead:"For example a car loan or a credit card. Enter 0 if you have none.", next:"p_budget" },
+    q:"Are you paying off any other loans?", lead:"For example a car loan or a credit card. Enter 0 if you have none.", next:a=>a.track==="afford"?"loading":"p_budget" },
   p_budget:{ type:"number", key:"budget", ch:2, unit:"€ / month", min:100, max:100000, ph:"2,000",
     q:"What monthly payment feels comfortable?", lead:"We'll show you which offers stay within it.", next:"loading" },
 
@@ -523,7 +537,7 @@ function chapters(){
   if(cur==="loading"||cur==="result") ch=list.length-1;
   $("#route").innerHTML=list.map((t,i)=>`<li class="${i<ch?"done":i===ch?"now":""}"><span class="dot">${i<ch?"✓":i+1}</span>${t}</li>`).join("");
   $("#mchap").textContent=list[ch];
-  const total={purchase:15,refinance:11,personal:9}[A.track]||12;
+  const total={afford:13,purchase:16,refinance:11,personal:9}[A.track]||12;
   const p=cur==="start"?0.04:(cur==="loading"||cur==="result")?1:Math.min(.95,hist.length/(total+1));
   $("#mbar").style.width=(p*100)+"%";
   $("#dbar").style.width=(p*100)+"%";
@@ -585,10 +599,11 @@ function render(){
 }
 
 function loading(){
-  const L={purchase:["Adding up your purchase costs","Checking this week's mortgage rates","Matching your profile to the banks","Preparing your offers"],
+  const L={afford:["Adding up your household income","Checking this week's mortgage rates","Working out what banks would lend you","Preparing your price range"],
+           purchase:["Adding up your purchase costs","Checking this week's mortgage rates","Matching your profile to the banks","Preparing your offers"],
            refinance:["Working out your loan-to-value","Checking this week's mortgage rates","Comparing with what you pay today","Preparing your offers"],
            personal:["Checking this month's loan rates","Working out your monthly payments","Matching your profile to the banks","Preparing your offers"]}[A.track];
-  stage.innerHTML=`<div class="step"><h1>One moment, ${["purchase","refinance"].includes(A.track)?"we're working out your financing":"we're working out your loan"}.</h1><div style="height:14px"></div>
+  stage.innerHTML=`<div class="step"><h1>One moment, ${A.track==="afford"?"we're working out your price range":["purchase","refinance"].includes(A.track)?"we're working out your financing":"we're working out your loan"}.</h1><div style="height:14px"></div>
     <ul class="checks">${L.map(t=>`<li><i class="c"></i>${t}</li>`).join("")}</ul></div>`;
   const li=[...stage.querySelectorAll("li")]; let k=0;
   (function t(){ if(k>0){li[k-1].className="done";} if(k<li.length){li[k].className="run";k++;setTimeout(t,700);} else ratesReady.then(()=>setTimeout(()=>go("result",false),300)); })();
@@ -599,12 +614,36 @@ const mPay=(loan,r)=>loan*(r/100+CONFIG.repayment)/12;
 const annuity=(P,r,n)=>{const i=r/100/12;return i?P*i/(1-Math.pow(1+i,-n)):P/n;};
 const monthName=iso=>{ if(!iso) return null; const [y,m]=iso.split("-").map(Number); return new Date(y,m-1,1).toLocaleDateString("en-GB",{month:"long",year:"numeric"}); };
 
+/* What banks would usually lend: a simple household budget like the banks use.
+   Payment limit = the lower of 40 % of household net income and (net income - living allowance - home running costs), minus other loans.
+   Repayment rises with age so the loan is largely paid off by retirement. */
+function affordability(r){
+  const net=(+A.income||0)+(A.partner==="yes"?(+A.partnerIncome||0):0);
+  const people=(A.partner==="yes"?2:1);
+  const living=(people===2?CONFIG.living.couple:CONFIG.living.single)+(+A.kids||0)*CONFIG.living.child+(A.use==="rent"?0:CONFIG.living.home);
+  const maxPay=Math.max(0,Math.min(CONFIG.maxShare*net,net-living)-(+A.otherLoans||0));
+  const age=+A.age||35, rep=age<=40?0.015:age<=50?0.02:0.03;
+  const costShare=(CONFIG.transferTax[A.state]||6)/100+CONFIG.notary+(A.stage==="found"||A.track==="purchase"?(+A.agentFee||0)/100:0.0357);
+  const maxLoan=x=>maxPay*12/(x/100+rep);
+  const maxPrice=x=>Math.max(0,(maxLoan(x)+(+A.equity||0))/(1+costShare));
+  return {net,maxPay,rep,maxLoan,maxPrice,costShare};
+}
+
 function calc(){
   const r=rates||CONFIG.fallbackRates;
+  if(A.track==="afford"){
+    const f=affordability(r);
+    return {afford:true, f, loan:f.maxLoan(r.mortgage.rates[1]),
+      facts:[["Household net income",eur(f.net)+" / mo"],["Your savings",eur(+A.equity||0)],["Purchase costs",(f.costShare*100).toLocaleString("en-GB",{maximumFractionDigits:1})+" %"]],
+      rates:r.mortgage.rates, pay:x=>f.maxPay, cmp:null,
+      basis:`${CONFIG.fixedYears} years fixed, ${(f.rep*100).toLocaleString("en-GB")} % repayment`, src:r.mortgage, kind:"mortgage",
+      costNote:`Purchase costs include ${CONFIG.transferTax[A.state]||6} % transfer tax for ${A.state}, about 2 % notary and land registry and 3.57 % agent commission.`};
+  }
   if(A.track==="purchase"){
     const tax=(CONFIG.transferTax[A.state]||6)/100, ag=(+A.agentFee||0)/100;
     const costs=A.price*(tax+CONFIG.notary+ag), loan=Math.max(0,A.price+costs-A.equity);
-    return {loan, facts:[["Purchase price",eur(A.price)],["Purchase costs",eur(costs)],["Your savings in",eur(A.equity)],["Loan you need",eur(loan)]],
+    const f=affordability(r);
+    return {loan, f, facts:[["Purchase price",eur(A.price)],["Purchase costs",eur(costs)],["Your savings in",eur(A.equity)],["Loan you need",eur(loan)]],
       rates:r.mortgage.rates, pay:x=>mPay(loan,x), cmp:A.budget, cmpLabel:"budget",
       basis:`${CONFIG.fixedYears} years fixed, ${(CONFIG.repayment*100).toLocaleString("en-GB")} % repayment`, src:r.mortgage, kind:"mortgage",
       costNote:`Purchase costs include ${String(CONFIG.transferTax[A.state]||6).replace(".",".")} % transfer tax for ${A.state}, about 2 % notary and land registry${ag?`, and ${(ag*100).toFixed(2)} % agent commission`:""}.`};
@@ -626,7 +665,11 @@ function result(){
   const when=c.kind==="mortgage"
     ? (c.src.week ? `this week's rates (${c.src.week})` : (asOf?`rates for ${monthName(asOf)}`:"current market rates"))
     : (asOf?`rates for ${monthName(asOf)}`:"current market rates");
-  const rows=CONFIG.banks.map(b=>{
+  const rows=c.afford ? CONFIG.banks.map(b=>{ const rate=c.rates[b.tier];
+    return `<tr><td>${b.name}<small>${b.note}</small></td>
+      <td><span class="val">${pc(rate)}</span><span class="sub">interest p.a.</span></td>
+      <td><span class="val">${eur(c.f.maxLoan(rate))}</span><span class="sub">max. loan</span></td>
+      <td><span class="val">${eur(c.f.maxPrice(rate))}</span><span class="sub">max. price</span></td></tr>`; }).join("") : CONFIG.banks.map(b=>{
     const rate=c.rates[b.tier], pay=c.pay(rate);
     let cmp="";
     if(c.cmp){ const d=pay-c.cmp;
@@ -639,16 +682,20 @@ function result(){
       ${c.cmp?`<td class="delta hide-m"><span class="val">${cmp}</span><span class="sub">vs. ${c.cmpLabel==="budget"?"your budget":"today"}</span></td>`:""}</tr>`;
   }).join("");
 
-  const title={purchase:"Your offers are ready",refinance:"Your refinancing offers are ready",personal:"Your loan offers are ready"}[A.track];
+  const fit=(A.track==="purchase"&&c.f)?(()=>{ const lend=c.f.maxLoan(c.rates[1]); const d=lend-c.loan;
+    return `<div class="fitline"><span>What banks would likely lend you</span><b class="val">${eur(lend)}</b><em class="val ${d>=0?"down":"up"}">${d>=0?"Your loan fits":eur(-d)+" more than banks usually lend"}</em></div>`; })():"";
+  const title={afford:"Your price range is ready",purchase:"Your offers are ready",refinance:"Your refinancing offers are ready",personal:"Your loan offers are ready"}[A.track];
   stage.innerHTML=`<div class="step res">
     <h1>${title}</h1>
-    <p class="lead">Here is what your ${A.track==="personal"?"loan":"financing"} could cost with three of the banks we work with, based on ${when}.</p>
+    <p class="lead">${c.afford?`Here is how much the banks we work with would likely lend you, and the property price that means for you, based on ${when}.`:`Here is what your ${A.track==="personal"?"loan":"financing"} could cost with three of the banks we work with, based on ${when}.`}</p>
     <div class="facts" style="--n:${c.facts.length}">${c.facts.map(f=>`<div><span>${f[0]}</span><b>${f[1]}</b></div>`).join("")}</div>
 
     <section class="board locked" id="board" aria-label="Bank offers">
-      <div class="board-head"><h2>Estimated offers for you</h2><p>${c.basis}</p></div>
+      <div class="board-head"><h2>${c.afford?"You could buy for up to":"Estimated offers for you"}</h2><p>${c.basis}</p></div>
+      ${c.afford?`<div class="bigprice val">${eur(c.f.maxPrice(c.rates[1]))}</div><p class="bigsub">with a monthly payment of about <b class="val">${eur(c.f.maxPay)}</b></p>`:""}
+      ${fit}
       <table class="rows">
-        <thead><tr><th>Bank</th><th>Rate</th><th>Monthly</th>${c.cmp?`<th class="hide-m">Difference</th>`:""}</tr></thead>
+        <thead><tr><th>Bank</th><th>Rate</th>${c.afford?`<th>Max. loan</th><th>Max. price</th>`:`<th>Monthly</th>${c.cmp?`<th class="hide-m">Difference</th>`:""}`}</tr></thead>
         <tbody>${rows}</tbody>
       </table>
       <div class="lockbar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Enter your details below to see the numbers.</div>
@@ -656,7 +703,7 @@ function result(){
     </section>
 
     <form class="unlock" id="unlock" novalidate>
-      <h3>See your offers</h3>
+      <h3>${c.afford?"See your price range":"See your offers"}</h3>
       <p>We show the numbers right away. ${CONFIG.advisorName} will then call you ${CONFIG.callPromise} to check them against your full profile and get you the real offers from the banks.</p>
       <div class="grid3">
         <div class="fld"><label for="f-name">First and last name</label><input id="f-name" name="name" autocomplete="name" required></div>
@@ -667,32 +714,34 @@ function result(){
       <label class="tick news"><input type="checkbox" name="marketing"><span><b>Get the weekly Interest Rate Update</b>Every Monday: where mortgage rates are heading, plus new property deals and tips for expats. Free, unsubscribe anytime.<small>${CONFIG.marketingText}</small></span></label>
       <input name="bot-field" style="display:none" tabindex="-1" autocomplete="off">
       <div class="err" id="ue" role="alert"></div>
-      <button class="btn gold" type="submit">Show my offers</button>
+      <button class="btn gold" type="submit">${c.afford?"Show my price range":"Show my offers"}</button>
       <div class="safe"><span>Free and non-binding</span><span>No SCHUFA check</span><span>Your data stays with us</span></div>
     </form>
 
     <div class="done-box" id="donebox"></div>
 
-    <p class="fine">Estimates, not binding offers. Nominal interest rates (Sollzins), ${c.basis}. The rates are worked out from ${when} for your type of loan. Which bank gives you which rate depends on your income, savings, residence status, SCHUFA and the property, and is confirmed in your personal comparison. ${c.costNote}</p>
+    <p class="fine">Estimates, not binding offers. Nominal interest rates (Sollzins), ${c.basis}. The rates are worked out from ${when} for your type of loan. Which bank gives you which rate depends on your income, savings, residence status, SCHUFA and the property, and is confirmed in your personal comparison.${(c.afford||c.f)?` The lending estimate uses a household budget like banks do: at most ${Math.round(CONFIG.maxShare*100)} % of your net income for the loan, after a living allowance and your other loans.`:""} ${c.costNote}</p>
   </div>`;
   $("#unlock").addEventListener("submit",e=>send(e,c));
 }
 
 function summary(c){
   const lab=(id,v)=>{const s=STEPS[id];if(!s||!Array.isArray(s.options))return v;const o=s.options.find(o=>o.value===v);return o?o.label:v;};
-  const T={purchase:"Property purchase",refinance:"Refinancing",personal:"Personal loan"};
+  const T={afford:"Affordability (how much can I afford)",purchase:"Property purchase",refinance:"Refinancing",personal:"Personal loan"};
   const m=[["stage","p_stage","Search stage"],["use",A.track==="refinance"?"r_use":"p_use","Use"],["residence","p_residence","Residence"],
     ["employment","p_job","Employment"],["probationPassed",null,"Probation passed"],["selfEmployed2y",null,"Self-employed 2+ yrs"],
     ["state",null,"State"],["propertyType",A.track==="refinance"?"r_type":"p_type","Property"],["price",null,"Price €"],
     ["agentFee",null,"Agent %"],["equity",null,"Equity €"],["partner",null,"Partner"],["partnerIncome",null,"Partner net €"],
-    ["income",null,"Net income €"],["age",null,"Age"],["otherLoans",null,"Other loans €/mo"],["budget",null,"Budget €/mo"],
+    ["income",null,"Net income €"],["kids",null,"Children"],["age",null,"Age"],["otherLoans",null,"Other loans €/mo"],["budget",null,"Budget €/mo"],
     ["fixedEnds","r_end","Fixed rate ends"],["bank",null,"Current bank"],["value",null,"Value €"],["balance",null,"Balance €"],
     ["currentPayment",null,"Current payment €/mo"],["purpose","k_purpose","Purpose"],["amount",null,"Amount €"],
     ["term",null,"Term months"],["schufa","k_schufa","SCHUFA"]];
   const L=["Track: "+T[A.track]];
   m.forEach(([k,id,l])=>{ if(A[k]!=null&&A[k]!=="") L.push(`${l}: ${id?lab(id,A[k]):A[k]}`); });
   L.push(`Loan (calc): ${Math.round(c.loan)} €`);
-  L.push("Shown: "+CONFIG.banks.map(b=>`${b.name} ${c.rates[b.tier]}% = ${Math.round(c.pay(c.rates[b.tier]))} €/mo`).join(" | "));
+  if(c.afford) L.push("Shown: max. payment "+Math.round(c.f.maxPay)+" €/mo | "+CONFIG.banks.map(b=>`${b.name} ${c.rates[b.tier]}%: loan ${Math.round(c.f.maxLoan(c.rates[b.tier]))} €, price ${Math.round(c.f.maxPrice(c.rates[b.tier]))} €`).join(" | "));
+  else L.push("Shown: "+CONFIG.banks.map(b=>`${b.name} ${c.rates[b.tier]}% = ${Math.round(c.pay(c.rates[b.tier]))} €/mo`).join(" | "));
+  if(c.f&&!c.afford) L.push("Banks would likely lend: "+Math.round(c.f.maxLoan(c.rates[1]))+" €");
   return L.join("\n");
 }
 
