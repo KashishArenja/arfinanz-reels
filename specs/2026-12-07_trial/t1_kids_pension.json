@@ -1,0 +1,17 @@
+{
+ "start": 0.8,
+ "dur": 5.1,
+ "split": 1,
+ "avoid_heads": false,
+ "blocks": [
+  ["Parents~in~Germany~🇩🇪: each child can bring you €30,000 more pension – FREE~MONEY from the~state", 56, "red"],
+  ["1. State pays 3 years per child", 48, "white"],
+  ["2. +€128 pension every month", 48, "white"],
+  ["3. Over 20 years: about €30,000", 48, "white"],
+  ["4. Even if you work full time", 48, "white"],
+  ["5. Not automatic: file form V0800", 48, "white"],
+  ["🇮🇳 Years in India don't count", 48, "red"],
+  ["Comment PENSION 👇", 64, "yellow"],
+  ["Free pension guide for expats", 50, "yellow"]
+ ]
+}

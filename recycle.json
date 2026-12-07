@@ -342,8 +342,14 @@
    "views": 65822,
    "shares": 698,
    "saves": 687,
-   "topic": "Kindererziehungszeiten V0800 bis €30.000 (PENSION) – V0800 am 13.11. erneut gepostet",
-   "recycled": []
+   "topic": "Kindererziehungszeiten V0800 bis €30.000 (PENSION) – V0800 am 13.11. erneut gepostet – Variante als Trial 07.12. → frühestens 18.01.",
+   "recycled": [
+    {
+     "date": "2026-12-07",
+     "uuid": "385740240701637918",
+     "type": "TRIAL_REEL 16:00 (Gewinner-Variante, Muster 37)"
+    }
+   ]
   },
   {
    "posted": "2026-06-09",

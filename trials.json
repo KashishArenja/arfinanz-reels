@@ -1592,9 +1592,9 @@
    "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Urlaubstage-Hit (Urlaubsplanung 2027, 289k/233k; Trial 30.11. Indien-Reise 13.875) + Frist-Liste (Muster 37/38) → Resturlaub verfällt 31.12. – 5 Regeln + Weihnachts-Brückentage",
    "keyword": "Save/Send (allgemein, kein Stichwort)",
    "evaluate_after": "2026-12-07T16:00",
-   "status": "läuft",
+   "status": "kein_gewinner (07.12.)",
    "specs": "specs/2026-12-04_trial",
-   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). Recycling-Liste: alle Hits ≥10k < 6 Wochen inhaltlich gepostet/gesperrt (Ehegattenschaukel ab 17.12., §33a = REEL heute 11:00, doppelte Haushaltsführung ab 08.01., AVD Rahul = AVD-Familie 18.11.). Hypothese: Lifestyle-Geld-Thema Urlaub (größter Gewinner) + Frist 31.12. + Indien-Reise-Haken trägt bei Nicht-Followern wie 30.11.",
+   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). Recycling-Liste: alle Hits ≥10k < 6 Wochen inhaltlich gepostet/gesperrt (Ehegattenschaukel ab 17.12., §33a = REEL heute 11:00, doppelte Haushaltsführung ab 08.01., AVD Rahul = AVD-Familie 18.11.). Hypothese: Lifestyle-Geld-Thema Urlaub (größter Gewinner) + Frist 31.12. + Indien-Reise-Haken trägt bei Nicht-Followern wie 30.11. | 07.12.: ~64 h, 3.777 Aufrufe (+30 in 48 h), Median 4.241 bis zur 72-h-Grenze (16:28) unerreichbar → kein_gewinner.",
    "sources": [
     "§7 Abs. 3 BUrlG (Urlaub im Kalenderjahr, Übertragung nur aus dringenden Gründen bis 31.03.), §7 Abs. 4 BUrlG (Urlaubsabgeltung)",
     "IHK Karlsruhe 'Resturlaub zum Jahreswechsel' (15.01.2026): Verfall nur nach individuellem, rechtzeitigem Hinweis des Arbeitgebers, sonst kein Verfall; Tarif/Vertrag können abweichen",
@@ -1616,17 +1616,17 @@
      "metricool_uuid": "-5593161330825802572",
      "sound": "5490902791025441 C'est La Vie – Jennah Bell",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner",
      "result": {
-      "views": 3747,
-      "reach": 1857,
-      "view_rate_3s": 52.5,
+      "views": 3777,
+      "reach": 1873,
+      "view_rate_3s": 52.4,
       "comments": 0,
-      "saves": 5,
+      "saves": 6,
       "shares": 1,
-      "as_of": "2026-12-06 08:10",
-      "median_normal_reels": 4298,
-      "factor": 0.87
+      "as_of": "2026-12-07 08:10",
+      "median_normal_reels": 4241,
+      "factor": 0.89
      }
     }
    ]
@@ -1671,6 +1671,15 @@
       "as_of": "2026-12-06 08:10",
       "median_normal_reels": 4298,
       "factor": 1.8
+     },
+     "result_latest": {
+      "views": 22417,
+      "reach": 9557,
+      "view_rate_3s": 57.6,
+      "comments": 0,
+      "saves": 58,
+      "shares": 87,
+      "as_of": "2026-12-07 08:10"
      }
     }
    ]
@@ -1702,6 +1711,52 @@
      "persons": 0,
      "metricool_uuid": "6842564055918330433",
      "sound": "851305135953613 Dale – Giulio Cercato",
+     "audioType": "music",
+     "status": "läuft",
+     "result": {
+      "views": 2511,
+      "reach": 1466,
+      "view_rate_3s": 48.5,
+      "comments": 0,
+      "saves": 3,
+      "shares": 2,
+      "as_of": "2026-12-07 08:10",
+      "median_normal_reels": 4241,
+      "factor": 0.59
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Kindererziehungszeiten-Hit (08.10., 65.822 Aufrufe, 698 Shares/687 Saves, 'bis €30.000') im Format der Trial-Hits Muster 37 (Gruppe + Geld vom Staat + 5 Punkte + 🇮🇳-Zeile, Frühstart 05.12. 22.417)",
+   "keyword": "PENSION",
+   "evaluate_after": "2026-12-10T16:00",
+   "status": "läuft",
+   "specs": "specs/2026-12-07_trial",
+   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: kein Hit ≥10k frei (Punkte-Check ab 15.12., Ehegattenschaukel ab 17.12., Kaufnebenkosten = REEL 06.12., Fallbeispiele ab 22.12., Miete=Rate ab 01.01., AVD Rahul ≈ AVD-Trial 06.12.). Säule Rente/Vorsorge, weil heute 11:00 BU (Versicherung) + 13:30 EMI-Indien (Baufi). Basisrente (REEL 03.12. + 11.12.), AVD (Trial 06.12.), bAV + Rente mit 30 (Wochenpaket 10.–13.12.) bewusst nicht gewählt. Abwägung: Farbtabelle 'Kinder-Rente' (Trial 20.11., 2.370, durchgefallen) ist 17 Tage her (< 3 Wochen) – dieses Mal anderes Format (Liste statt Rechen-Tabelle) und Original-Zahl €30.000 statt €128. Hypothese: Muster 37 (Geld vom Staat für Eltern + 5 Punkte + Indien-Haken) rettet das Thema, das als Tabelle an der 'Rechnung im Kopf' scheiterte.",
+   "sources": [
+    "Aktueller Rentenwert €42,52 ab 01.07.2026 (DRV PM 05.03.2026 'Rentenanpassung 2026: +4,24 %'; cash-online.de 'Rentenpunkt 2026')",
+    "§56 SGB VI: 36 Monate Kindererziehungszeit je Kind (Geburt ab 1992), Erziehung im Inland; Ausland nur mit Pflichtversicherung in DE unmittelbar vor Geburt; Zuordnung Mutter, gemeinsame Erklärung möglich (gesetze-im-internet.de)",
+    "§70 Abs. 2 SGB VI: 0,0833 EP/Monat = 3 EP; additiv zu eigenen Beiträgen bis BBG",
+    "Python: 3 × 42,52 = €127,56/Monat; × 12 × 20 = €30.614",
+    "Antrag V0800 (DRV-Formular Kontenklärung/Feststellung Kindererziehungszeiten)"
+   ],
+   "reels": [
+    {
+     "time": "16:00",
+     "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote 🇮🇳-Zeile, 2 gelbe Stichwort-Blöcke PENSION)",
+     "original_date": "2026-10-08",
+     "original_url": "https://www.instagram.com/reel/DeOz19wtvNf/",
+     "original_views": 65822,
+     "hook_old": "Original 08.10.: Kindererziehungszeiten V0800 'bis €30.000' (Wortlaut nicht gespeichert) · Trial 20.11.: 'Have kids in Germany? Each child can bring you about €128 more pension – every month 👶'",
+     "hook": "Parents in Germany 🇩🇪: each child can bring you €30,000 more pension – FREE MONEY from the state",
+     "hook_score": "#14 Callout + Geschenk → 77 STRONG (LENGTH 65, SPEC 90, STAKES 85, FRONT 90, ADDR 95); verworfen: 'Had a baby in Germany? 🇩🇪 The state adds about €128 a month to your pension – FREE MONEY' (#10) 80 – zu nah am durchgefallenen 20.11.-Hook (€128) und nur frische Eltern; 'Nobody tells parents in Germany: each child = 3 years of pension the state pays for you' (#3) 74 – '3 years of pension' braucht Vorwissen. Ziel ≥ 90 nicht erreicht, Verständlichkeit vor Punkten.",
+     "spec": "t1_kids_pension.json",
+     "clip": "IMG_8769.MOV start 0.8 (Klinker-Mehrfamilienhaus mit Hof, keine Person)",
+     "persons": 0,
+     "metricool_uuid": "385740240701637918",
+     "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
      "audioType": "music",
      "status": "läuft"
     }
