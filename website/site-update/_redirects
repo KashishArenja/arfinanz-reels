@@ -1,2 +1,38 @@
 # Weekly interest rates: Netlify fetches the file from GitHub on the server side (visitors never connect to GitHub).
 /api/rates  https://raw.githubusercontent.com/KashishArenja/arfinanz-reels/main/website/rates.json  200!
+
+# Old calculators (removed Dec 2026) -> new checks
+/calculators/*            /#checks                                  301
+/affordability/*          /finanzierung.html?track=afford           301
+/refinancing/*            /finanzierung.html?track=refinance        301
+/rent-vs-buy/*            /finanzierung.html?track=afford           301
+/health/*                 /krankenversicherung.html                 301
+/pension/*                /basisrente.html                          301
+/company-pension/*        /basisrente.html                          301
+/salary/*                 /#checks                                  301
+/self-employed/*          /#checks                                  301
+/embed/*                  /#checks                                  301
+/anleitung.txt            /                                         301
+
+# Guides removed Dec 2026 -> closest remaining guide or check
+/guides/deposit-needed-germany/*            /guides/buying-property-in-germany/   301
+/guides/notary-appointment-germany/*        /guides/buying-property-in-germany/   301
+/guides/rent-vs-buy-germany/*               /guides/buying-property-in-germany/   301
+/guides/mortgage-low-equity/*               /guides/buying-property-in-germany/   301
+/guides/kfw-for-expats/*                    /guides/buying-property-in-germany/   301
+/guides/mortgage-self-employed/*            /guides/buying-property-in-germany/   301
+/guides/mortgage-doctors/*                  /guides/buying-property-in-germany/   301
+/guides/mortgage-permanent-residence/*      /guides/mortgage-eu-blue-card/        301
+/guides/mortgage-it-professionals/*         /guides/mortgage-eu-blue-card/        301
+/guides/german-pension-explained/*          /guides/basisrente-tax-relief/        301
+/guides/company-pension-bav/*               /guides/basisrente-tax-relief/        301
+/guides/voluntary-pension-contributions/*   /guides/basisrente-tax-relief/        301
+/guides/pension-if-you-leave-germany/*      /guides/basisrente-tax-relief/        301
+/guides/pension-contribution-refund/*       /guides/basisrente-tax-relief/        301
+/guides/insurance-basics-germany/*          /guides/income-protection-germany/    301
+/guides/term-life-insurance-germany/*       /guides/income-protection-germany/    301
+/guides/private-liability-insurance-germany/*  /guides/                           301
+/guides/contents-insurance-germany/*        /guides/                              301
+/guides/legal-expenses-insurance-germany/*  /guides/                              301
+/guides/car-insurance-germany/*             /guides/                              301
+/guides/property-investment-expats/*        /rental/                              301

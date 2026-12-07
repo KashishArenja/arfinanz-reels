@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mortgages, Health Insurance &amp; Retirement for Expats in Germany | AR Finanz</title>
+<link rel="canonical" href="https://arfinanz.de/">
 <meta name="description" content="Independent advice for internationals in Germany: mortgages, property investment, private health insurance, retirement and insurance protection. In English, Hindi and German. Free first call.">
 <link rel="icon" href="/apple-touch-icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -513,7 +514,7 @@
     const btn=f.querySelector("button"); btn.disabled=true;
     fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()})
       .then(r=>{ if(!r.ok) throw 0; f.querySelector(".r").remove(); f.querySelector("label").remove();
-        msg.className="nmsg ok"; msg.textContent="Almost done: please confirm your subscription with the link we've just emailed you."; })
+        msg.className="nmsg ok"; msg.textContent="Thanks, you're signed up. The next Interest Rate Update comes on Monday. You can unsubscribe at any time."; })
       .catch(()=>{ btn.disabled=false; msg.className="nmsg err"; msg.textContent="That didn't go through. Please try again."; });
   });
 })();

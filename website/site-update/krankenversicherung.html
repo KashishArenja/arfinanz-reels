@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Private health insurance check for expats | AR Finanz</title>
+<link rel="canonical" href="https://arfinanz.de/krankenversicherung">
 <meta name="description" content="What would private health insurance cost you in Germany? Compare 23 insurers, pick your hospital, dental and deductible, and see what HanseMerkur, ARAG and others could charge you. Free, in English, Hindi or German.">
 <link rel="icon" href="/apple-touch-icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -687,7 +688,7 @@ function reveal(first, phone, subscribed){
   const box=$("#donebox"); box.classList.add("show");
   box.innerHTML=`<h3>Thanks, ${esc(first)}. Which offer do you like best?</h3>
     <p>Tap <b>Choose</b> next to the insurer you prefer. ${CONFIG.advisorName} will then call you on ${esc(phone)} ${CONFIG.callPromise}, go through the health questions with you and prepare your application. Not sure yet? Just wait for the call and we'll decide together.</p>
-    ${subscribed?`<p style="font-size:15px;margin-top:-6px"><b>One more thing:</b> we've sent you an email to confirm your subscription. Please click the link in it.</p>`:""}
+    ${subscribed?`<p style="font-size:15px;margin-top:-6px"><b>One more thing:</b> you're signed up for our weekly Interest Rate Update. You can unsubscribe at any time with the link in every email.</p>`:""}
     <div class="row"><a class="btn line" href="${CONFIG.bookingUrl}" target="_blank" rel="noopener">Book a call instead</a>
     <a class="btn line" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">Message us on WhatsApp</a></div>`;
   board.querySelectorAll(".choose").forEach(btn=>btn.onclick=()=>choose(+btn.dataset.i, first, phone));

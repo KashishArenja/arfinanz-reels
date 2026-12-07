@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mortgage &amp; loan check for expats | AR Finanz</title>
+<link rel="canonical" href="https://arfinanz.de/finanzierung">
 <meta name="description" content="See what Sparkasse, Volksbank and Sparda-Bank could charge you. Answer a few questions about your plans and get your financing estimate in about two minutes. Free, in English, Hindi or German.">
 <link rel="icon" href="/apple-touch-icon.png" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -786,7 +787,7 @@ function reveal(first, phone, subscribed){
   const box=$("#donebox"); box.classList.add("show");
   box.innerHTML=`<h3>Thanks, ${esc(first)}. Your offers are unlocked.</h3>
     <p>${CONFIG.advisorName} will call you on ${esc(phone)} ${CONFIG.callPromise} to go through them and request the real offers from the banks. If you'd rather pick a time yourself, book a call now.</p>
-    ${subscribed?`<p style="font-size:15px;margin-top:-6px"><b>One more thing:</b> we've sent you an email to confirm your Interest Rate Update subscription. Please click the link in it.</p>`:""}
+    ${subscribed?`<p style="font-size:15px;margin-top:-6px"><b>One more thing:</b> you're signed up for our weekly Interest Rate Update. You can unsubscribe at any time with the link in every email.</p>`:""}
     <div class="row"><a class="btn gold" href="${CONFIG.bookingUrl}" target="_blank" rel="noopener">Book a call</a>
     <a class="btn line" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">Message us on WhatsApp</a></div>`;
   board.scrollIntoView({behavior:"smooth",block:"start"});
