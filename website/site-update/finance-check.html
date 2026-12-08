@@ -348,6 +348,20 @@ if(c.get("ref")&&!s&&!c.get("src"))p.push("from "+c.get("ref"));return p.join(" 
 if(c.toString())document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;var raw=a.getAttribute("href")||"";if(raw.charAt(0)==="#")return;
 try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;if(u.pathname===location.pathname&&u.hash)return;c.forEach(function(v,k){if(!u.searchParams.has(k))u.searchParams.set(k,v)});a.href=u.toString()}catch(x){}},true);})();
 </script>
+<style>
+  .seo{max-width:720px;margin:88px 0 0;padding-top:40px;border-top:1px solid #E3E8EF;color:var(--ink);font-size:16px;line-height:1.65}
+  .seo h2{font-size:26px;line-height:1.25;letter-spacing:-.3px;margin:0 0 14px;color:var(--navy)}
+  .seo h3{font-size:19px;line-height:1.3;margin:30px 0 8px;color:var(--navy)}
+  .seo p{margin:0 0 12px}
+  .seo ul{margin:0 0 12px;padding-left:20px}
+  .seo li{margin:0 0 6px}
+  .seo details{border-bottom:1px solid #E3E8EF;padding:14px 0}
+  .seo summary{cursor:pointer;font-weight:600;color:var(--navy);list-style-position:outside}
+  .seo details p{margin:10px 0 0}
+  .seo .cta-line{margin-top:28px;font-weight:600}
+  @media (max-width:720px){.seo{margin-top:56px;padding-top:28px}.seo h2{font-size:22px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the finance check really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You get your results right away, and a first call with us is free and without obligation."}}, {"@type": "Question", "name": "Who is behind AR Finanz?", "acceptedAnswer": {"@type": "Answer", "text": "Arenja & Raj Finanz GmbH in Hamburg, a licensed broker for mortgages and insurance, run by Kashish Arenja and Mayur Raj."}}, {"@type": "Question", "name": "Do you advise in English and Hindi?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Kashish and Mayur advise in English, Hindi and German."}}]}</script>
 </head>
 <body>
 <div class="app">
@@ -384,6 +398,16 @@ try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;if(
         </button>
         <div id="stage"></div>
       </div>
+<section class="seo" aria-labelledby="seo-h">
+<h2 id="seo-h">Financial check for expats in Germany</h2>
+<p>Moving to Germany means dealing with health insurance, taxes, pensions and contracts in a system that works differently from home. Many expats pay too much for years without noticing.</p>
+<p>The finance check above asks a few questions about your situation and shows where you could save or what is missing. It takes about two minutes and is free.</p>
+<h3>What we look at</h3><ul><li><b>Health insurance:</b> public or private, and whether your current cover fits your income and family. <a href="/krankenversicherung">Health insurance check</a></li><li><b>Retirement:</b> how big your pension gap is and how the Basisrente or Altersvorsorgedepot can close it. <a href="/basisrente">Pension check</a></li><li><b>Buying a home:</b> how much you can afford and what banks would charge you. <a href="/finanzierung">Mortgage check</a></li><li><b>Protection:</b> income protection and life cover, especially once you have a family or a mortgage. <a href="/guides/income-protection-germany/">Guide</a></li></ul>
+<h3>Frequently asked questions</h3>
+<details><summary>Is the finance check really free?</summary><p>Yes. You get your results right away, and a first call with us is free and without obligation.</p></details>
+<details><summary>Who is behind AR Finanz?</summary><p>Arenja & Raj Finanz GmbH in Hamburg, a licensed broker for mortgages and insurance, run by Kashish Arenja and Mayur Raj.</p></details>
+<details><summary>Do you advise in English and Hindi?</summary><p>Yes. Kashish and Mayur advise in English, Hindi and German.</p></details>
+<p class="cta-line">Prefer to talk it through? <a href="https://bookings.cloud.microsoft/book/ArenjaRaj@arfinanz.de/">Book a free call</a> or call us on <a href="tel:+4917634498879">0176 34498879</a>.</p></section>
       <footer><a href="/imprint/">Impressum</a> &nbsp; <a href="/privacy/">Privacy</a></footer>
     </main>
   </div>
