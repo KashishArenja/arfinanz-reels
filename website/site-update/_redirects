@@ -20,22 +20,17 @@
 /guides/rent-vs-buy-germany/*               /guides/buying-property-in-germany/   301
 /guides/mortgage-low-equity/*               /guides/buying-property-in-germany/   301
 /guides/kfw-for-expats/*                    /guides/buying-property-in-germany/   301
-/guides/mortgage-self-employed/*            /guides/buying-property-in-germany/   301
-/guides/mortgage-doctors/*                  /guides/buying-property-in-germany/   301
+/guides/mortgage-doctors/*                  /guides/mortgage-self-employed/  301
 /guides/mortgage-permanent-residence/*      /guides/blue-card-permanent-residence-mortgage/  301
-/guides/mortgage-it-professionals/*         /guides/mortgage-eu-blue-card/        301
-/guides/german-pension-explained/*          /guides/basisrente-tax-relief/        301
-/guides/company-pension-bav/*               /guides/basisrente-tax-relief/        301
+/guides/mortgage-it-professionals/*         /guides/mortgage-self-employed/  301
 /guides/voluntary-pension-contributions/*   /guides/basisrente-tax-relief/        301
 /guides/pension-if-you-leave-germany/*      /guides/german-pension-refund-india/  301
 /guides/pension-contribution-refund/*       /guides/german-pension-refund-india/  301
 /guides/insurance-basics-germany/*          /guides/income-protection-germany/    301
-/guides/term-life-insurance-germany/*       /guides/income-protection-germany/    301
 /guides/private-liability-insurance-germany/*  /guides/                           301
 /guides/contents-insurance-germany/*        /guides/                              301
 /guides/legal-expenses-insurance-germany/*  /guides/                              301
 /guides/car-insurance-germany/*             /guides/                              301
-/guides/property-investment-expats/*        /rental/                              301
 
 # Old Google Sites pages (www) -> new pages
 /datenschutz      /privacy/      301
