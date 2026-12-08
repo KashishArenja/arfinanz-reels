@@ -1723,6 +1723,17 @@
       "as_of": "2026-12-07 08:10",
       "median_normal_reels": 4241,
       "factor": 0.59
+     },
+     "result_latest": {
+      "views": 2890,
+      "reach": 1641,
+      "view_rate_3s": 50.0,
+      "comments": 0,
+      "saves": 3,
+      "shares": 3,
+      "as_of": "2026-12-08 (Lauf)",
+      "median_normal_reels": 4247,
+      "factor": 0.68
      }
     }
    ]
@@ -1758,7 +1769,18 @@
      "metricool_uuid": "385740240701637918",
      "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
      "audioType": "music",
-     "status": "läuft"
+     "status": "läuft",
+     "result": {
+      "views": 2531,
+      "reach": 1394,
+      "view_rate_3s": 41.0,
+      "comments": 0,
+      "saves": 6,
+      "shares": 3,
+      "as_of": "2026-12-08 (Lauf)",
+      "median_normal_reels": 4247,
+      "factor": 0.6
+     }
     }
    ]
   }
