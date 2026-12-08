@@ -1,0 +1,56 @@
+{
+ "start": 0.1,
+ "dur": 5.1,
+ "split": 4,
+ "blocks": [
+  [
+   "Saving~dental work for your India~trip?~🇮🇳 But an implant in~Germany: €5,000~SHOCK~🇩🇪",
+   56,
+   "red"
+  ],
+  [
+   "1. Public insurance: fixed sum only",
+   48,
+   "white"
+  ],
+  [
+   "2. Based on the cheapest option",
+   48,
+   "white"
+  ],
+  [
+   "3. Basic crown: you pay about €160",
+   48,
+   "white"
+  ],
+  [
+   "4. Ceramic, implant: rest is yours",
+   48,
+   "white"
+  ],
+  [
+   "🇮🇳 Toothache won't wait for flights",
+   48,
+   "red"
+  ],
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free dental insurance check",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid": [
+  [
+   400,
+   700,
+   940,
+   1110
+  ]
+ ],
+ "avoid_heads": false
+}
