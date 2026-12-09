@@ -1,0 +1,27 @@
+{
+ "start": 1.8,
+ "dur": 5.1,
+ "avoid_heads": false,
+ "table_hook": true,
+ "table": {
+  "title": "Find your gold – 70 m² flat 👇",
+  "headers": ["Your gold", "Worth today", "Insurance pays"],
+  "rows": [
+   ["20 g", "€2,040", "€2,040"],
+   ["50 g", "€5,090", "€5,090"],
+   ["100 g", "€10,180", "€9,100"],
+   ["150 g", "€15,270", "€9,100"],
+   ["200 g", "€20,350", "€9,100"],
+   ["300 g", "€30,530", "€9,100"]
+  ],
+  "highlight": 4,
+  "row_h": 62,
+  "note": "Example: 22k gold €101.77/g (09.12.2026), cover €650/m², valuables max 20%."
+ },
+ "blocks": [
+  ["Family gold at home in Germany? 🇮🇳 The TRAP: home insurance may pay max €9,100", 58, "red"],
+  ["All valuables together: max 20% of your cover", 46, "red"],
+  ["Comment CALL 👇", 64, "yellow"],
+  ["Free home insurance check", 50, "yellow"]
+ ]
+}
