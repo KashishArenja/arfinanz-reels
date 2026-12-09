@@ -104,6 +104,8 @@
   .opt:hover .ico,.opt.sel .ico{background:#E2EAF4}
   .opts.big .opt{padding:18px 20px;min-height:80px}
   .opts.big .rad{display:none}
+  .tmob{display:none}
+  @media (max-width:900px){ .tmob{display:block;margin:-18px 0 22px;font-size:14px;color:var(--slate)} .tmob .st{color:var(--gold);letter-spacing:1.5px;margin-right:4px} .tmob b{color:var(--ink);font-weight:600} .step .trust{display:none} }
   .trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--mist);font-size:14px;color:var(--slate);max-width:520px}
   .trust b{color:var(--ink);font-weight:600}
   .trust .st{color:var(--gold);letter-spacing:1.5px;margin-right:4px}
@@ -265,6 +267,9 @@ try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;if(
   .seo details{border-bottom:1px solid #E3E8EF;padding:14px 0}
   .seo summary{cursor:pointer;font-weight:600;color:var(--navy);list-style-position:outside}
   .seo details p{margin:10px 0 0}
+  .seo .rel{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+  .seo .rel a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--mist)}
+  .seo .rel a:hover{border-color:var(--navy)}
   .seo .cta-line{margin-top:28px;font-weight:600}
   @media (max-width:720px){.seo{margin-top:56px;padding-top:28px}.seo h2{font-size:22px}}
 </style>
@@ -321,6 +326,7 @@ try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;if(
 <details><summary>Do I need a permanent residence permit for a mortgage?</summary><p>No. Many banks also lend to Blue Card holders. The longer your permit and your contract, the more banks are open to you.</p></details>
 <details><summary>How long does it take to get a mortgage approved?</summary><p>Once all documents are ready, a bank decision often takes one to three weeks.</p></details>
 <details><summary>Do you advise in English and Hindi?</summary><p>Yes. Kashish and Mayur advise in English, Hindi and German. The first call is free.</p></details>
+<h3>Guides that help</h3><ul class="rel"><li><a href="/guides/buying-property-in-germany/">Buying property in Germany, step by step</a></li><li><a href="/guides/purchase-costs-germany/">Kaufnebenkosten: the costs on top of the price</a></li><li><a href="/guides/mortgage-eu-blue-card/">Getting a mortgage on an EU Blue Card</a></li><li><a href="/guides/schufa-for-expats/">SCHUFA explained for expats</a></li><li><a href="/guides/mortgage-self-employed/">Mortgages for the self-employed</a></li></ul>
 <p class="cta-line">Want to talk through your plans? <a href="https://bookings.cloud.microsoft/book/ArenjaRaj@arfinanz.de/">Book a free call</a> or call us on <a href="tel:+4917634498879">0176 34498879</a>.</p></section>
       <footer>
         <a href="/imprint/">Impressum</a> &nbsp; <a href="/privacy/">Privacy</a>
@@ -344,7 +350,7 @@ const CONFIG = {
   advisorRole: "Your mortgage advisor",
   advisorPhoto: "img/mayur.jpg",                 // "" = initial instead of photo
   languages: "English, Hindi and German",
-  bookingUrl: "https://outlook.office.com/book/ArenjaRaj@arfinanz.de/",
+  bookingUrl: "https://bookings.cloud.microsoft/book/ArenjaRaj@arfinanz.de/",
   whatsapp: "4917634498879",
   ratesEndpoint: "/api/rates",
   formName: "finance-funnel",
@@ -656,6 +662,7 @@ function render(){
     stage.innerHTML=h; $("#cont").onclick=()=>go(R(s.next)); $("#cont").focus(); return;
   }
   h+=`<h1>${R(s.q)}</h1>${s.lead?`<p class="lead">${R(s.lead)}</p>`:`<div style="height:18px"></div>`}`;
+  if(s.trust) h+=`<p class="tmob"><span class="st">★★★★★</span><b>4.9</b> from 35 Google reviews · licensed under §34i</p>`;
   if(s.type==="choice"){
     h+=`<div class="opts ${s.two?"two":""} ${s.big?"big":""} ${s.cls||""}" role="radiogroup">`+s.options.map((o,i)=>
       `<button type="button" role="radio" aria-checked="${A[s.key]===o.value}" class="opt ${A[s.key]===o.value&&cur!=="start"?"sel":""}" data-i="${i}">
