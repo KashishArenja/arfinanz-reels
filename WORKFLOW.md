@@ -2,6 +2,13 @@
 
 Jeden Montag bis 08:00 (Europe/Berlin) vorbereiten, Kashish gibt frei, dann über Metricool einplanen.
 
+## NEUER ABLAUF AB 09.12.2026 (Kashish – gilt vor allen älteren Slot-/Format-Regeln)
+- **B-Rolls (Text + Clip + Musik) laufen nur noch als Test-Reels (`instagramData.type: TRIAL_REEL`)**, um 16:00 und 16:30, automatisch. Neue B-Rolls direkt als TRIAL_REEL einplanen.
+- **Pro Tag genau EIN normales Reel = ein längeres Talking-Head-Video** (Mayur/Kashish spricht), 11:00, `autoPublish: false` (Push, wegen KI-Übersetzung).
+- Talking-Heads: Claude schneidet (beste Takes, Pausen raus, +15 % Tempo, Untertitel, durchgehende Hook-Leiste oben, Zahlen-Pops auf Brusthöhe, nie aufs Gesicht), lädt hoch und schreibt die Caption.
+- **Captions zuerst als Entwurf (`draft: true`) einplanen, Kashish bestätigt die Caption, erst dann `draft: false`.**
+- Umgestellt 09.12.: alle IG-B-Rolls 10.–19.12. → TRIAL_REEL 16:00/16:30. Talking-Heads 10.–15.12. 11:00 als Entwurf: Steuer 2022, Heiraten/Splitting, Risikoleben, AVD 150k, Budget-Rechner, Zins-Rechner.
+
 ## Quellen
 - Clips: Google-Drive-Ordner „01_Clips roh“ – ID `1VrlzH-tNNoF0emWmWnrY0l8vUKsCQeZs` (per Link freigegeben)
   - Liste: Google-Drive-Connector `search_files` mit `parentId = '<ID>'`
