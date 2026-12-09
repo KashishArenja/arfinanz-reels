@@ -104,6 +104,8 @@
   .opt:hover .ico,.opt.sel .ico{background:#E2EAF4}
   .opts.big .opt{padding:18px 20px;min-height:80px}
   .opts.big .rad{display:none}
+  .tmob{display:none}
+  @media (max-width:900px){ .tmob{display:block;margin:-18px 0 22px;font-size:14px;color:var(--slate)} .tmob .st{color:var(--gold);letter-spacing:1.5px;margin-right:4px} .tmob b{color:var(--ink);font-weight:600} .step .trust{display:none} }
   .trust{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:22px;border-top:1px solid var(--mist);font-size:14px;color:var(--slate);max-width:520px}
   .trust b{color:var(--ink);font-weight:600}
   .trust .st{color:var(--gold);letter-spacing:1.5px;margin-right:4px}
@@ -266,6 +268,9 @@ try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;if(
   .seo details{border-bottom:1px solid #E3E8EF;padding:14px 0}
   .seo summary{cursor:pointer;font-weight:600;color:var(--navy);list-style-position:outside}
   .seo details p{margin:10px 0 0}
+  .seo .rel{margin:26px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+  .seo .rel a{color:var(--navy);font-weight:600;text-decoration:none;border-bottom:1px solid var(--mist)}
+  .seo .rel a:hover{border-color:var(--navy)}
   .seo .cta-line{margin-top:28px;font-weight:600}
   @media (max-width:720px){.seo{margin-top:56px;padding-top:28px}.seo h2{font-size:22px}}
 </style>
@@ -322,6 +327,7 @@ try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;if(
 <details><summary>Does my employer pay part of private health insurance?</summary><p>Yes. As an employee you get an employer contribution of up to half of your premium, capped at the amount your employer would pay in the public system.</p></details>
 <details><summary>Can I go back to public health insurance later?</summary><p>Only in certain cases, for example if your salary drops below the income limit before you turn 55. After 55 it is very difficult. That's why the decision should be well thought through.</p></details>
 <details><summary>Do you advise in English and Hindi?</summary><p>Yes. Kashish and Mayur advise in English, Hindi and German. The first call is free.</p></details>
+<h3>Guides that help</h3><ul class="rel"><li><a href="/guides/health-insurance-germany/">Health insurance in Germany for expats</a></li><li><a href="/guides/income-protection-germany/">Income protection (BU) in Germany</a></li><li><a href="/guides/term-life-insurance-germany/">Term life insurance in Germany</a></li></ul>
 <p class="cta-line">Not sure which option fits you? <a href="https://bookings.cloud.microsoft/book/ArenjaRaj@arfinanz.de/">Book a free call</a> or call us on <a href="tel:+4917634498879">0176 34498879</a>.</p></section>
       <footer>
         <a href="/imprint/">Impressum</a> &nbsp; <a href="/privacy/">Privacy</a>
@@ -349,7 +355,7 @@ const CONFIG = {
   advisorRole: "Your insurance advisor",
   advisorPhoto: "img/mayur.jpg",
   languages: "English, Hindi and German",
-  bookingUrl: "https://outlook.office.com/book/ArenjaRaj@arfinanz.de/",
+  bookingUrl: "https://bookings.cloud.microsoft/book/ArenjaRaj@arfinanz.de/",
   whatsapp: "4917634498879",
   formName: "health-check",
   choiceFormName: "health-check-choice",   // second notification when the client picks one of the three offers
@@ -523,6 +529,7 @@ function render(){
     stage.innerHTML=h; $("#cont").onclick=()=>go(R(s.next)); $("#cont").focus(); return;
   }
   h+=`<h1>${R(s.q)}</h1>${s.lead?`<p class="lead">${R(s.lead)}</p>`:`<div style="height:18px"></div>`}`;
+  if(s.trust) h+=`<p class="tmob"><span class="st">★★★★★</span><b>4.9</b> from 35 Google reviews · advice in English, Hindi and German</p>`;
   if(s.type==="choice"){
     h+=`<div class="opts ${s.two?"two":""} ${s.big?"big":""}" role="radiogroup">`+s.options.map((o,i)=>
       `<button type="button" role="radio" aria-checked="${A[s.key]===o.value}" class="opt ${A[s.key]===o.value&&cur!=="start"?"sel":""}" data-i="${i}">
