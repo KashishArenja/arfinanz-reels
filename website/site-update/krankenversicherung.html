@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Private health insurance check for expats | AR Finanz</title>
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arfinanz.de/krankenversicherung">
+<meta property="og:title" content="Private health insurance check for expats">
+<meta property="og:description" content="What would private health insurance cost you in Germany? Compare 23 insurers, pick your hospital, dental and deductible, and see what HanseMerkur, ARAG and others could charge you. Free, in English, Hindi or German.">
+<meta property="og:image" content="https://arfinanz.de/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="canonical" href="https://arfinanz.de/krankenversicherung">
 <meta name="description" content="What would private health insurance cost you in Germany? Compare 23 insurers, pick your hospital, dental and deductible, and see what HanseMerkur, ARAG and others could charge you. Free, in English, Hindi or German.">
 <link rel="icon" href="/apple-touch-icon.png" type="image/png">
@@ -759,6 +766,7 @@ function choose(i, first, phone){
       $("#donebox").insertAdjacentHTML("beforeend",`<p class="err">That didn't go through. Please try again, or call us on <a href="tel:+4917634498879">0176 34498879</a>.</p>`); });
 }
 
+(function(){var c=(new URLSearchParams(location.search).get("utm_campaign")||"").toLowerCase(); if(/^pkv/.test(c)) STEPS.start.lead="Paying around €600 a month for public health insurance? Answer a few questions and see three private offers and what you could save. About a minute, free.";})();
 advisor();
 (function(){ const t=new URLSearchParams(location.search).get("track");
   if(t && STEPS.start.options.some(o=>o.value===t)){ A.track=t; hist.push("start"); cur=STEPS.start.next(A); }
