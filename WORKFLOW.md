@@ -4,7 +4,8 @@ Jeden Montag bis 08:00 (Europe/Berlin) vorbereiten, Kashish gibt frei, dann übe
 
 ## NEUER ABLAUF AB 09.12.2026 (Kashish – gilt vor allen älteren Slot-/Format-Regeln)
 - **B-Rolls (Text + Clip + Musik) laufen nur noch als Test-Reels (`instagramData.type: TRIAL_REEL`)**, um 16:00 und 16:30, automatisch. Neue B-Rolls direkt als TRIAL_REEL einplanen.
-- **Pro Tag genau EIN normales Reel = ein längeres Talking-Head-Video** (Mayur/Kashish spricht), 11:00, `autoPublish: false` (Push, wegen KI-Übersetzung).
+- **Pro Tag genau EIN normales Reel = ein längeres Talking-Head-Video** (Mayur/Kashish spricht), `autoPublish: false` (Push, wegen KI-Übersetzung), plus eigener TikTok+YouTube-Short-Post zur selben Zeit.
+- **Uhrzeit = Metricool getBestTimeToPostByNetwork (Instagram), 30 Min vor dem Tages-Peak** (Stand 10.12.: Peak 16 Uhr an Sa–Do → 15:30; Freitag Peak 10 Uhr → 09:30). Jede Woche neu abfragen.
 - Talking-Heads: Claude schneidet (beste Takes, Pausen raus, +15 % Tempo, Untertitel, durchgehende Hook-Leiste oben, Zahlen-Pops auf Brusthöhe, nie aufs Gesicht), lädt hoch und schreibt die Caption.
 - **Captions zuerst als Entwurf (`draft: true`) einplanen, Kashish bestätigt die Caption, erst dann `draft: false`.**
 - Umgestellt 09.12.: alle IG-B-Rolls 10.–19.12. → TRIAL_REEL 16:00/16:30. Talking-Heads 10.–15.12. 11:00 als Entwurf: Steuer 2022, Heiraten/Splitting, Risikoleben, AVD 150k, Budget-Rechner, Zins-Rechner.
