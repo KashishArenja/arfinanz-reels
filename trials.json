@@ -1,1826 +1,1837 @@
 {
- "note": "Log der täglichen Trial-Reel-Tests. status: läuft | teilen_empfohlen | geteilt | gewinner_gepostet | kein_gewinner | eigener_task",
- "tests": [
-  {
-   "date": "2026-11-10",
-   "topic": "Altersvorsorgedepot",
-   "keyword": "AVD",
-   "evaluate_after": "2026-11-12T17:00",
-   "status": "gewinner_gepostet",
-   "note": "Ausgewertet 12.11. 09:50 (~40 h): Gewinner Zulagen-Tabelle (2.249 Aufrufe) knapp vor Familie (2.068, <20 % → Shares+Saves+Kommentare 7 vs 6). Hook nachgeschärft ('with 1 kid', Spec avd_table_reel.json), als REEL 12.11. 13:00 eingeplant, Metricool-uuid -1967439341562412205, Sound 1877995702757449. Alle 4 unter Median (4.319) – Repost auf ausdrücklichen Auftrag Kashish 10.11.",
-   "reels": [
+  "note": "Log der täglichen Trial-Reel-Tests. status: läuft | teilen_empfohlen | geteilt | gewinner_gepostet | kein_gewinner | eigener_task",
+  "tests": [
     {
-     "time": "17:15",
-     "format": "Myth/Reality-Karte",
-     "result": {
-      "views": 555,
-      "reach": 303,
-      "view_rate_3s": 61.5,
-      "shares": 0,
-      "saves": 0,
-      "comments": 0
-     }
+      "date": "2026-11-10",
+      "topic": "Altersvorsorgedepot",
+      "keyword": "AVD",
+      "evaluate_after": "2026-11-12T17:00",
+      "status": "gewinner_gepostet",
+      "note": "Ausgewertet 12.11. 09:50 (~40 h): Gewinner Zulagen-Tabelle (2.249 Aufrufe) knapp vor Familie (2.068, <20 % → Shares+Saves+Kommentare 7 vs 6). Hook nachgeschärft ('with 1 kid', Spec avd_table_reel.json), als REEL 12.11. 13:00 eingeplant, Metricool-uuid -1967439341562412205, Sound 1877995702757449. Alle 4 unter Median (4.319) – Repost auf ausdrücklichen Auftrag Kashish 10.11.",
+      "reels": [
+        {
+          "time": "17:15",
+          "format": "Myth/Reality-Karte",
+          "result": {
+            "views": 555,
+            "reach": 303,
+            "view_rate_3s": 61.5,
+            "shares": 0,
+            "saves": 0,
+            "comments": 0
+          }
+        },
+        {
+          "time": "17:45",
+          "format": "Tabelle Zulagen",
+          "result": {
+            "views": 2249,
+            "reach": 1171,
+            "view_rate_3s": 53.8,
+            "shares": 2,
+            "saves": 5,
+            "comments": 0
+          }
+        },
+        {
+          "time": "18:15",
+          "format": "Zahl-Blöcke Familie",
+          "result": {
+            "views": 2068,
+            "reach": 1121,
+            "view_rate_3s": 62.7,
+            "shares": 2,
+            "saves": 4,
+            "comments": 0
+          }
+        },
+        {
+          "time": "18:45",
+          "format": "News-Banner Datum",
+          "result": {
+            "views": 401,
+            "reach": 269,
+            "view_rate_3s": 44.6,
+            "shares": 1,
+            "saves": 1,
+            "comments": 0
+          }
+        }
+      ],
+      "specs": "specs/2026-11-10_avd_trials"
     },
     {
-     "time": "17:45",
-     "format": "Tabelle Zulagen",
-     "result": {
-      "views": 2249,
-      "reach": 1171,
-      "view_rate_3s": 53.8,
-      "shares": 2,
-      "saves": 5,
-      "comments": 0
-     }
+      "date": "2026-11-11",
+      "topic": "Investmentimmobilie",
+      "keyword": "STRATEGY/TAX",
+      "evaluate_after": "2026-11-13T17:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-11_trials_investment",
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Tabelle Mieter zahlt Rate",
+          "spec": "t1.json",
+          "clip": "IMG_1990.MOV",
+          "keyword": "STRATEGY",
+          "metricool_uuid": "407441732833462674",
+          "sound": "262842866768900",
+          "result": {
+            "reach": 1125,
+            "views": 1991,
+            "comments": 4,
+            "saves": 2,
+            "shares": 0,
+            "avg_watch_s": 6.421,
+            "view_rate_3s": 50.4
+          }
+        },
+        {
+          "time": "16:30",
+          "format": "Myth/Reality-Karte",
+          "spec": "t2.json",
+          "clip": "IMG_9990.MOV",
+          "keyword": "STRATEGY",
+          "metricool_uuid": "6708127763986006759",
+          "sound": "3677382602485634",
+          "result": {
+            "reach": 276,
+            "views": 453,
+            "comments": 0,
+            "saves": 1,
+            "shares": 0,
+            "avg_watch_s": 5.271,
+            "view_rate_3s": 54.3
+          }
+        },
+        {
+          "time": "17:00",
+          "format": "News-Banner rot + Zahl (degressive AfA)",
+          "spec": "t3.json",
+          "clip": "IMG_2859.MOV",
+          "keyword": "TAX",
+          "metricool_uuid": "3850042497636322330",
+          "sound": "5213434452215987",
+          "result": {
+            "reach": 292,
+            "views": 475,
+            "comments": 0,
+            "saves": 2,
+            "shares": 0,
+            "avg_watch_s": 5.82,
+            "view_rate_3s": 48.5
+          }
+        },
+        {
+          "time": "17:30",
+          "format": "3-Punkte-Liste",
+          "spec": "t4.json",
+          "clip": "3c84da1e-a7ac-49a8-80e8-d2a305138b82.mp4",
+          "keyword": "STRATEGY",
+          "metricool_uuid": "1685074891355867548",
+          "sound": "3941167316128568",
+          "result": {
+            "reach": 1045,
+            "views": 1725,
+            "comments": 0,
+            "saves": 2,
+            "shares": 0,
+            "avg_watch_s": 5.704,
+            "view_rate_3s": 55.3
+          }
+        }
+      ],
+      "note": "Ausgewertet 14.11. 08:15 (~64 h): Gewinner t1 Tabelle 'Mieter zahlt Rate' 1.991 Aufrufe (2,25× Schnitt der anderen 3, aber nur 0,4× Median 4.930 der normalen Reels 17.10.–13.11.; Shares+Saves 2 vs Median 24) → nicht abgegangen, kein Repost. t4 Liste 1.725, Myth 453, AfA-News 475."
     },
     {
-     "time": "18:15",
-     "format": "Zahl-Blöcke Familie",
-     "result": {
-      "views": 2068,
-      "reach": 1121,
-      "view_rate_3s": 62.7,
-      "shares": 2,
-      "saves": 4,
-      "comments": 0
-     }
+      "date": "2026-11-12",
+      "topic": "Lebensversicherung (Risikoleben)",
+      "keyword": "PROTECT",
+      "evaluate_after": "2026-11-14T17:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-12_trials_lebensversicherung",
+      "sources": [
+        "test.de Risikolebensversicherung-Vergleich, Finanztest 12/2026 (09.11.2026): 500k bis 67, Nichtraucher BMI 22, günstigster 456 €/J (35), 628 €/J (45), teure >3×, Richtwert 3–5× Bruttojahresgehalt",
+        "DRV BW PM 11.08.2025 Hinterbliebenenrente: 5 J. Wartezeit, große Witwenrente 55 %"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Tabelle Absicherung 3–5× Brutto",
+          "spec": "t1.json",
+          "clip": "IMG_7262.mov",
+          "keyword": "PROTECT",
+          "hook": "POV: Only earner in Germany on €70k? Your family needs €210k–€350k life insurance",
+          "hook_score": 80,
+          "metricool_uuid": "256134762364750431",
+          "sound": "1426198805228805"
+        },
+        {
+          "time": "16:30",
+          "format": "Myth/Reality-Karte",
+          "spec": "t2.json",
+          "clip": "IMG_8768.MOV",
+          "keyword": "PROTECT",
+          "hook": "POV: You think €500k life insurance in Germany is too expensive",
+          "hook_score": 80,
+          "metricool_uuid": "2595647920163602708",
+          "sound": "1608625260578425"
+        },
+        {
+          "time": "17:00",
+          "format": "News-Banner rot + Zahl + Datum (Finanztest 12/2026)",
+          "spec": "t3.json",
+          "clip": "IMG_0162.MOV",
+          "keyword": "PROTECT",
+          "hook": "POV: Expat with a home loan. Same €500k life insurance, 3× the price",
+          "hook_score": 80,
+          "metricool_uuid": "657454221895943317",
+          "sound": "1746895239515815"
+        },
+        {
+          "time": "17:30",
+          "format": "Inspo-Liste (finanzherzen): rotes Banner + 5 Emoji-Punkte",
+          "spec": "t4.json",
+          "clip": "IMG_6518.MOV",
+          "keyword": "PROTECT",
+          "hook": "POV: 5 signs you need life insurance as an expat in Germany",
+          "hook_score": 78,
+          "metricool_uuid": "-339663561747445184",
+          "sound": "798148105935087"
+        }
+      ],
+      "note": "12.11. 09:57 neu gerendert: 'life insurance' statt 'life cover' (Kashish), Captions mit 'term plan'/'sum assured'. Metricool-uuids unverändert.",
+      "evaluation": {
+        "date": "2026-11-15 08:10",
+        "hours": "~64 h",
+        "median_normal_reels_4w": 5094,
+        "median_shares_saves": 24,
+        "results": {
+          "t1 Tabelle": {
+            "views": 1235,
+            "reach": 703,
+            "shares": 1,
+            "saves": 1,
+            "comments": 0,
+            "avg_watch_s": 5.53,
+            "rate_3s": 48.1
+          },
+          "t2 Myth/Reality": {
+            "views": 2471,
+            "reach": 1098,
+            "shares": 0,
+            "saves": 0,
+            "comments": 0,
+            "avg_watch_s": 8.73,
+            "rate_3s": 64.5
+          },
+          "t3 News Finanztest": {
+            "views": 1140,
+            "reach": 672,
+            "shares": 0,
+            "saves": 3,
+            "comments": 0,
+            "avg_watch_s": 8.87,
+            "rate_3s": 51.0
+          },
+          "t4 Liste 5 Zeichen": {
+            "views": 1483,
+            "reach": 846,
+            "shares": 0,
+            "saves": 0,
+            "comments": 2,
+            "avg_watch_s": 5.99,
+            "rate_3s": 48.7
+          }
+        },
+        "winner": "t2 Myth/Reality (2.471 = 0,49× Median; 1,92× Schnitt der anderen 1.286 → unter 2×; Shares+Saves 0)",
+        "decision": "nicht posten"
+      }
     },
     {
-     "time": "18:45",
-     "format": "News-Banner Datum",
-     "result": {
-      "views": 401,
-      "reach": 269,
-      "view_rate_3s": 44.6,
-      "shares": 1,
-      "saves": 1,
-      "comments": 0
-     }
-    }
-   ],
-   "specs": "specs/2026-11-10_avd_trials"
-  },
-  {
-   "date": "2026-11-11",
-   "topic": "Investmentimmobilie",
-   "keyword": "STRATEGY/TAX",
-   "evaluate_after": "2026-11-13T17:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-11_trials_investment",
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Tabelle Mieter zahlt Rate",
-     "spec": "t1.json",
-     "clip": "IMG_1990.MOV",
-     "keyword": "STRATEGY",
-     "metricool_uuid": "407441732833462674",
-     "sound": "262842866768900",
-     "result": {
-      "reach": 1125,
-      "views": 1991,
-      "comments": 4,
-      "saves": 2,
-      "shares": 0,
-      "avg_watch_s": 6.421,
-      "view_rate_3s": 50.4
-     }
+      "date": "2026-11-13",
+      "topic": "Berufsunfähigkeit (BU)",
+      "keyword": "CALL",
+      "evaluate_after": "2026-11-15T17:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-13_trials_berufsunfaehigkeit",
+      "sources": [
+        "Bundestag hib 909/2026 (09.11.2026): Ø Zahlbetrag volle EM-Rente Ende 2025 = 1.117 €",
+        "GDV/dieversicherer.de 08.05.2025 (Morgen & Morgen): BU-Ursachen Psyche 35,75 %, Unfälle 6,96 %",
+        "Dr. Klein: EM-Rente 5 J. Wartezeit, 3 J. Pflichtbeiträge, < 3 h/Tag allg. Arbeitsmarkt",
+        "EFZG §3 6 Wochen, SGB V §48 Krankengeld max. 78 Wochen"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Tabelle Netto vs. Ø EM-Rente (Lücke/Monat)",
+          "spec": "t1.json",
+          "clip": "IMG_2855.MOV",
+          "keyword": "CALL",
+          "hook": "Burnout? Your full salary stops after 6 weeks 🇩🇪 (+ Zeitstrahl-Tabelle)",
+          "hook_score": 78,
+          "metricool_uuid": "-2066836224989904334",
+          "sound": "4168948856760090 Light (Reels Sound - Listicle)",
+          "hook_v1_replaced": true,
+          "result": {
+            "views": 3017,
+            "reach": 1417,
+            "view_rate_3s": 57.6,
+            "avg_watch_s": 9.1,
+            "shares": 1,
+            "saves": 1,
+            "comments": 0
+          }
+        },
+        {
+          "time": "16:30",
+          "format": "Myth/Reality-Karte",
+          "spec": "t2.json",
+          "clip": "IMG_0222.mov",
+          "keyword": "CALL",
+          "hook": "#1 reason people in Germany can't work anymore: mental health 🧠",
+          "hook_score": 75,
+          "metricool_uuid": "-3792968090341584917",
+          "sound": "2603949126473975 Dark (Slowed) – Tony Dark Eyes",
+          "hook_v1_replaced": true,
+          "result": {
+            "views": 4091,
+            "reach": 1772,
+            "view_rate_3s": 65.9,
+            "avg_watch_s": 9.5,
+            "shares": 0,
+            "saves": 1,
+            "comments": 0
+          }
+        },
+        {
+          "time": "17:00",
+          "format": "Vergleichskarte State only | State + BU (gleicher Job, anderes Ergebnis)",
+          "spec": "t3.json",
+          "clip": "IMG_1989.MOV",
+          "keyword": "CALL",
+          "hook": "Same job. Same burnout. One lives on €1,117 a month 🇩🇪",
+          "hook_score": 79,
+          "metricool_uuid": "8859807067176191380",
+          "sound": "1108285910189784 Knockout – Adam Griffith",
+          "hook_v1_replaced": true,
+          "result": {
+            "views": 1948,
+            "reach": 1074,
+            "view_rate_3s": 59.6,
+            "avg_watch_s": 6.7,
+            "shares": 0,
+            "saves": 0,
+            "comments": 0
+          }
+        },
+        {
+          "time": "17:30",
+          "format": "Inspo-Liste (finanzherzen): rotes Banner + 5 Emoji-Punkte",
+          "spec": "t4.json",
+          "clip": "IMG_2854.mov",
+          "keyword": "CALL",
+          "hook": "🚨 Can't work anymore? Who pays your family's bills? 🇮🇳",
+          "hook_score": 75,
+          "metricool_uuid": "6736844394102736149",
+          "sound": "4081506028794633 Go (Reels Sound - Listicle)",
+          "hook_v1_replaced": true,
+          "result": {
+            "views": 2152,
+            "reach": 1143,
+            "view_rate_3s": 59.0,
+            "avg_watch_s": 7.1,
+            "shares": 0,
+            "saves": 0,
+            "comments": 0
+          }
+        }
+      ],
+      "note": "13.11. ~09:10 auf v2 umgebaut (Feedback Kashish: 1-Sekunden-Test), Metricool-Posts per update ersetzt (uuids unverändert).",
+      "evaluation": "Ausgewertet 16.11. 08:20 (~63 h): Gewinner Myth/Reality 4.091 Aufrufe (35 % vor Tabelle 3.017) = 0,77× Median normaler Reels 19.10.–15.11. (5.282, 58 Reels) und 1,72× Schnitt der anderen drei (2.372); Shares+Saves 1 (Median 24) → nicht abgegangen, kein Repost."
     },
     {
-     "time": "16:30",
-     "format": "Myth/Reality-Karte",
-     "spec": "t2.json",
-     "clip": "IMG_9990.MOV",
-     "keyword": "STRATEGY",
-     "metricool_uuid": "6708127763986006759",
-     "sound": "3677382602485634",
-     "result": {
-      "reach": 276,
-      "views": 453,
-      "comments": 0,
-      "saves": 1,
-      "shares": 0,
-      "avg_watch_s": 5.271,
-      "view_rate_3s": 54.3
-     }
+      "date": "2026-11-14",
+      "topic": "Private Krankenversicherung (PKV vs GKV)",
+      "keyword": "PKV",
+      "evaluate_after": "2026-11-16T17:30",
+      "status": "teilen_empfohlen",
+      "specs": "specs/2026-11-14_trials_pkv",
+      "sources": [
+        "BMG beitraege: 14,6 % + Ø Zusatzbeitrag 2,9 %, BBG KV 5.812,50 €/Monat (2026) → AN-Anteil KV max 508,59 €",
+        "DRV/Bundesregierung 08.10.2026: JAEG 2026 77.400 €, 2027 84.150 € (Kabinett 07.10.2026, Bundesrat offen), BBG 2027 6.375 €",
+        "Dr. Klein Familienversicherung: Nicht-Erwerbstätige mitversichert; Kinder nicht über GKV-Elternteil, wenn PKV-Partner mehr verdient und über 1/12 JAEG",
+        "test.de: Rückkehr in GKV ab 55 meist versperrt (§6 Abs. 3a SGB V)"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Tabelle (table_hook) 'Find your family' GKV vs PKV",
+          "spec": "t1.json",
+          "clip": "IMG_8769.MOV",
+          "keyword": "PKV",
+          "hook": "Spouse not working? Private health insurance = 1 bill per person 🇩🇪",
+          "hook_score": 75,
+          "metricool_uuid": "3960679452989343959",
+          "sound": "622819303274042 Good Time – Alex Blue",
+          "audioType": "music"
+        },
+        {
+          "time": "16:30",
+          "format": "Myth/Reality-Karte",
+          "spec": "t2.json",
+          "clip": "IMG_8099.MOV",
+          "keyword": "PKV",
+          "hook": "Earning €80k and everyone says 'go private'? Read this first 🇩🇪",
+          "hook_score": 76,
+          "metricool_uuid": "1694471623284441860",
+          "sound": "262842866768900 Bling (Reels Sound - Listicle)",
+          "audioType": "music",
+          "note": "erst 4168948856760090 'Light' = original_sound → sofort per update ersetzt"
+        },
+        {
+          "time": "17:00",
+          "format": "Vergleichskarte 'Gleiches Gehalt, anderes Ergebnis' Private | Public",
+          "spec": "t3.json",
+          "clip": "IMG_4635.MOV",
+          "keyword": "PKV",
+          "hook": "Same €90k salary. One family pays for 4 health plans 🇩🇪",
+          "hook_score": 72,
+          "metricool_uuid": "291633696892865419",
+          "sound": "1108285910189784 Knockout – Adam Griffith",
+          "audioType": "music"
+        },
+        {
+          "time": "17:30",
+          "format": "Inspo-Liste (finanzherzen) + News-Datum (Muster 8/17): rotes Banner + 6 Emoji-Punkte",
+          "spec": "t4.json",
+          "clip": "IMG_9380.MOV",
+          "keyword": "PKV",
+          "hook": "🚨 Going private in 2027? You'll need €84,150+ 🇩🇪",
+          "hook_score": 75,
+          "metricool_uuid": "-1330237345686993622",
+          "sound": "2603949126473975 Dark (Slowed) – Tony Dark Eyes",
+          "audioType": "music",
+          "result": {
+            "views": 5287,
+            "reach": 2484,
+            "view_rate_3s": 65.6,
+            "shares": 0,
+            "saves": 1,
+            "comments": 0
+          }
+        }
+      ],
+      "note": "16.11.: Liste 17:30 'Going private in 2027?' 5.287 Aufrufe ≥ Median 5.282 + 1 Save → Kashish soll in der App mit Followern teilen (neue Regel 16.11.)."
     },
     {
-     "time": "17:00",
-     "format": "News-Banner rot + Zahl (degressive AfA)",
-     "spec": "t3.json",
-     "clip": "IMG_2859.MOV",
-     "keyword": "TAX",
-     "metricool_uuid": "3850042497636322330",
-     "sound": "5213434452215987",
-     "result": {
-      "reach": 292,
-      "views": 475,
-      "comments": 0,
-      "saves": 2,
-      "shares": 0,
-      "avg_watch_s": 5.82,
-      "view_rate_3s": 48.5
-     }
+      "date": "2026-11-15",
+      "topic": "Recycling: Gehalts-Perzentile (TAX) + Rürup/Basisrente (PENSION)",
+      "keyword": "TAX / PENSION",
+      "evaluate_after": "2026-11-17T16:30",
+      "status": "teilen_empfohlen",
+      "specs": "specs/2026-11-15_recycling",
+      "sources": [
+        "Destatis PM 01.04.2026: Median Vollzeit 2025 54.066 €, Top 10 % ab 100.719 €, Top 1 % ab 219.110 €, untere 10 % bis 33.828 €",
+        "§32a EStG 2026 (gesetze-im-internet.de): 42 % ab 69.879 €, 45 % ab 277.826 €",
+        "steuerschroeder.de: Basisrente-Höchstbetrag 2026 30.826 € / 61.652 €, Abzugsquote 100 %"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – table_hook 'Find your salary'",
+          "original_url": "https://www.instagram.com/reel/Dc8REnyNG7y/",
+          "original_date": "2026-09-06",
+          "original_views": 59330,
+          "spec": "r1_salary.json",
+          "clip": "IMG_2855.MOV",
+          "clip_start": 2.8,
+          "persons": 0,
+          "keyword": "TAX",
+          "hook_old": "Most people completely misjudge where they stand. (Median €4,505 / Top 10 % €8,395)",
+          "hook": "Half of Germany's full-timers earn under €4,505. You? 🇩🇪",
+          "hook_score": 73,
+          "metricool_uuid": "5219613121666958502",
+          "sound": "1108285910189784 Knockout – Adam Griffith",
+          "audioType": "music",
+          "result": {
+            "views": 4583,
+            "reach": 2222,
+            "view_rate_3s": 52.4,
+            "shares": 4,
+            "saves": 2,
+            "comments": 2
+          }
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – table_hook 'Rürup – find your income'",
+          "original_url": "https://www.instagram.com/reel/Dcx8uTltlj3/",
+          "original_date": "2026-09-02",
+          "original_views": 94870,
+          "spec": "r2_ruerup.json",
+          "clip": "IMG_1989.MOV",
+          "clip_start": 2.7,
+          "persons": 0,
+          "keyword": "PENSION",
+          "hook_old": "Most expats only know two ways to deal with taxes: pay them or complain (Finanzamt pays up to 42–45 % of your retirement savings)",
+          "hook": "High earner? The tax office pays 42% of your pension savings 🇩🇪",
+          "hook_score": 75,
+          "metricool_uuid": "-1749023431608088436",
+          "sound": "5213434452215987 Tinsel and Memories (Reels Sound - Photo Dump)",
+          "audioType": "music"
+        }
+      ],
+      "note": "16.11.: Gehalts-Perzentile 16:00 4.583 Aufrufe (Metricool, in der App lt. Kashish > 5.000), 2 Kommentare, 4 Shares → Kashish soll mit Followern teilen (neue Regel 16.11.)."
     },
     {
-     "time": "17:30",
-     "format": "3-Punkte-Liste",
-     "spec": "t4.json",
-     "clip": "3c84da1e-a7ac-49a8-80e8-d2a305138b82.mp4",
-     "keyword": "STRATEGY",
-     "metricool_uuid": "1685074891355867548",
-     "sound": "3941167316128568",
-     "result": {
-      "reach": 1045,
-      "views": 1725,
-      "comments": 0,
-      "saves": 2,
-      "shares": 0,
-      "avg_watch_s": 5.704,
-      "view_rate_3s": 55.3
-     }
-    }
-   ],
-   "note": "Ausgewertet 14.11. 08:15 (~64 h): Gewinner t1 Tabelle 'Mieter zahlt Rate' 1.991 Aufrufe (2,25× Schnitt der anderen 3, aber nur 0,4× Median 4.930 der normalen Reels 17.10.–13.11.; Shares+Saves 2 vs Median 24) → nicht abgegangen, kein Repost. t4 Liste 1.725, Myth 453, AfA-News 475."
-  },
-  {
-   "date": "2026-11-12",
-   "topic": "Lebensversicherung (Risikoleben)",
-   "keyword": "PROTECT",
-   "evaluate_after": "2026-11-14T17:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-12_trials_lebensversicherung",
-   "sources": [
-    "test.de Risikolebensversicherung-Vergleich, Finanztest 12/2026 (09.11.2026): 500k bis 67, Nichtraucher BMI 22, günstigster 456 €/J (35), 628 €/J (45), teure >3×, Richtwert 3–5× Bruttojahresgehalt",
-    "DRV BW PM 11.08.2025 Hinterbliebenenrente: 5 J. Wartezeit, große Witwenrente 55 %"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Tabelle Absicherung 3–5× Brutto",
-     "spec": "t1.json",
-     "clip": "IMG_7262.mov",
-     "keyword": "PROTECT",
-     "hook": "POV: Only earner in Germany on €70k? Your family needs €210k–€350k life insurance",
-     "hook_score": 80,
-     "metricool_uuid": "256134762364750431",
-     "sound": "1426198805228805"
+      "date": "2026-11-16",
+      "topic": "Recycling: Vermögen nach Alter (STRATEGY) + Gehalt nach Bundesland (HOME)",
+      "keyword": "STRATEGY / HOME",
+      "evaluate_after": "2026-11-18T16:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-16_recycling",
+      "sources": [
+        "IW-Kurzbericht 59/2025 (09.07.2025) auf Basis Bundesbank PHF 2023: Median Nettovermögen Haushalte < 35 J. 17.300 €, 55–64 J. 241.100 €",
+        "Bundesbank PHF 2023 (Pressegespräch / Monatsbericht 04/2025): Median alle Haushalte 103.200 € nominal",
+        "BA Presseinfo 27 (20.07.2026): Median Bruttomonatsentgelt Vollzeit 31.12.2025: DE 4.217 €, HH 4.768, BW 4.546, HE 4.530, ST 3.563, TH 3.508, MV 3.497",
+        "BIAJ-Tabelle 21.07.2026 (BA Entgeltstatistik 31.12.2025, Arbeitsort): Erlangen 6.083, Wolfsburg 5.775, München 5.600, Stuttgart 5.551, Frankfurt 5.469, Hamburg 4.768, Berlin 4.459, Leipzig 4.026, Erfurt 3.763 €"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – table_hook 'Find your age'",
+          "original_url": "https://www.instagram.com/reel/DdB8S5atA-Y/",
+          "original_date": "2026-09-08",
+          "original_views": 47619,
+          "spec": "r1_wealth.json",
+          "clip": "3e0890b3.mp4 (4,15 s) + IMG_0570.MOV (4,0 s)",
+          "persons": 0,
+          "keyword": "STRATEGY",
+          "hook_old": "Be honest – are you ahead or behind? (Under 35: €17,300)",
+          "hook": "Half of under-35s in Germany have less than €17,300 💰",
+          "hook_score": 74,
+          "metricool_uuid": "-3672778826494030330",
+          "sound": "2603949126473975 Dark (Slowed) – Tony Dark Eyes",
+          "audioType": "music",
+          "result": {
+            "views": 2294,
+            "reach": 1177,
+            "view_rate_3s": 51.7,
+            "comments": 0,
+            "saves": 0,
+            "shares": 0,
+            "as_of": "2026-11-19 08:15"
+          }
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – table_hook 'Find your city' (v3: Städte statt Bundesländer, Wunsch Kashish)",
+          "original_url": "https://www.instagram.com/reel/Db0wDOqMHgY/",
+          "original_date": "2026-08-09",
+          "original_views": 39206,
+          "spec": "r2_states.json",
+          "clip": "IMG_8776.mov (3,9 s) + IMG_8769.MOV (4,4 s)",
+          "persons": 0,
+          "keyword": "HOME",
+          "hook_old": "Average gross salary by German state (BW €4,356 / MV €3,204)",
+          "hook": "Same country, other city: up to €2,057 more salary a month 🇩🇪",
+          "hook_score": 77,
+          "metricool_uuid": "8233412776494711923",
+          "sound": "2488847887958999 Euphoria – Giulio Cercato",
+          "audioType": "music",
+          "result": {
+            "views": 3048,
+            "reach": 1480,
+            "view_rate_3s": 55.5,
+            "comments": 0,
+            "saves": 1,
+            "shares": 3,
+            "as_of": "2026-11-19 08:15"
+          }
+        }
+      ],
+      "note": "16.11. ~08:55 auf v2 umgebaut (Feedback Kashish: schwer verständlich) – Fachwörter raus (median, net wealth, own), Tabellen-Spalte 'Half have less than', Bundesländer auf Englisch, Expat-Zeile mit klarem Bezug zum Stichwort ('Higher salary = bigger home loan'). Metricool-Posts per update ersetzt (uuids unverändert). ~09:05 Reel 16:30 auf Städte umgebaut (Kashish: 'du kannst doch viel mehr Städte vergleichen'): 7 Städte im Bild, 23 Städte in der Caption, Expat-Zeile aus Platzgründen nur in der Caption. 17.11. Prüfung (~16 h): 2.189 / 2.250 Aufrufe < Median 5.297 (normale Reels 20.10.–16.11.) → läuft weiter, 72-h-Grenze 19.11. 16:00/16:30. 18.11. Prüfung (~40 h): 2.241 / 2.950 Aufrufe < Median 5.797 (normale Reels 21.10.–17.11., 57 Reels) → läuft, 72-h-Grenze 19.11. | 19.11. Prüfung (~65 h): 2.294 / 3.048 Aufrufe = 0,39× / 0,52× Median 5.908 (normale Reels 22.10.–18.11., 59 Reels); Zuwachs seit 18.11. nur +53 / +98 → Median bis 72 h unerreichbar → kein_gewinner, Learning in WORKFLOW.md."
     },
     {
-     "time": "16:30",
-     "format": "Myth/Reality-Karte",
-     "spec": "t2.json",
-     "clip": "IMG_8768.MOV",
-     "keyword": "PROTECT",
-     "hook": "POV: You think €500k life insurance in Germany is too expensive",
-     "hook_score": 80,
-     "metricool_uuid": "2595647920163602708",
-     "sound": "1608625260578425"
+      "date": "2026-11-17",
+      "topic": "Recycling: €100K brutto → Netto (TAX) + EU-Bargeldobergrenze 2027 (HOME)",
+      "keyword": "TAX / HOME",
+      "evaluate_after": "2026-11-20T16:30",
+      "status": "teilen_empfohlen",
+      "specs": "specs/2026-11-17_recycling",
+      "sources": [
+        "§32a EStG ab VZ 2026 (gesetze-im-internet.de): Zonen 12.348/17.799/69.878/277.825; eigene Python-Rechnung: zvE 81.866 €, ESt 23.248 €, Soli 345 € (Freigrenze 20.350, Milderungszone), RV 9,3 %, AV 1,3 %, KV 8,75 % + PV 2,4 % bis BBG 69.750 € → Netto 58.030 € (Online-Rechner nettocalc/brutto-netto-rechner.digital zeigen 56.2–56.9k, u. a. Soli ohne Milderungszone)",
+        "finanz.de News Bargeld-Grenze 2027: €10.000 für Unternehmen ab 10.07.2027 (VO (EU) 2024/1624), Identifizierung ab €3.000, privat ohne Obergrenze, Immobilien bar verboten seit 04/2023"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – table_hook 'Where the other €42K goes'",
+          "original_url": "https://www.instagram.com/reel/DcbPyvZNx7c/",
+          "original_date": "2026-08-24",
+          "original_views": 36970,
+          "spec": "r1_net.json",
+          "clip": "IMG_2858.mov 4,6–6,0 s + IMG_2355.MOV 4,4–6,6 s (je 0,7× verlangsamt)",
+          "persons": 0,
+          "keyword": "TAX",
+          "hook_old": "I wish more people knew this before negotiating their salary in Germany (Out of €100K gross, you keep roughly €58K)",
+          "hook": "€100K salary? Only about €58K reaches your account 🇩🇪",
+          "hook_score": 82,
+          "metricool_uuid": "6809376162051408770",
+          "sound": "262842866768900 Bling (Reels Sound - Listicle)",
+          "audioType": "music",
+          "result": {
+            "views": 2037,
+            "reach": 1115,
+            "view_rate_3s": 48.6,
+            "comments": 0,
+            "saves": 0,
+            "shares": 0,
+            "as_of": "2026-11-20 08:15"
+          },
+          "status": "kein_gewinner"
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – News-Blöcke (rotes Banner + 3 Punkte + Expat-Zeile)",
+          "original_url": "https://www.instagram.com/reel/DbdJ5O1tJkM/",
+          "original_date": "2026-07-31",
+          "original_views": 26029,
+          "spec": "r2_cash.json",
+          "clip": "IMG_7874.mov (0,3 s)",
+          "persons": 1,
+          "keyword": "HOME",
+          "hook_old": "From 10 July 2027, new EU rules kick in — and most people in Germany have no idea.",
+          "hook": "🚨 Paying cash in Germany? From July 2027, max €10,000",
+          "hook_score": 78,
+          "metricool_uuid": "531085808794158600",
+          "sound": "5213434452215987 Tinsel and Memories (Reels Sound - Photo Dump)",
+          "audioType": "music",
+          "result": {
+            "views": 11356,
+            "reach": 4816,
+            "view_rate_3s": 64.1,
+            "comments": 2,
+            "saves": 14,
+            "shares": 8,
+            "as_of": "2026-11-20 08:15"
+          },
+          "status": "teilen_empfohlen"
+        }
+      ],
+      "note": "18.11. Prüfung (~16 h): 1.331 / 4.110 Aufrufe (16:30 Bargeld: 3-s-Rate 63,9 %, 3 Reaktionen) < Median 5.797 → läuft, 72-h-Grenze 20.11. | 19.11. Prüfung: 16:30 Bargeld-News 10.537 Aufrufe (3,7× Median 2.867 der letzten 2 Wochen inkl. Trials; ≥ Median normale Reels 5.797), 2 Kommentare, 14 Saves, 8 Shares, 3-s-Rate 63,9 % → Kashish soll in der App mit Followern teilen. 16:00 €100K-Netto 2.036, 0 Reaktionen → läuft bis 20.11., voraussichtlich kein_gewinner. | 20.11. Prüfung (~64 h): 16:00 €100K-Netto 2.037 Aufrufe (+1 seit 19.11.), 0 Reaktionen = 0,34× Median 5.940 (normale Reels 23.10.–19.11., 59 Reels) → Median bis 72 h unerreichbar → kein_gewinner. 16:30 Bargeld 11.356 (bereits 19.11. gemeldet, nicht erneut)."
     },
     {
-     "time": "17:00",
-     "format": "News-Banner rot + Zahl + Datum (Finanztest 12/2026)",
-     "spec": "t3.json",
-     "clip": "IMG_0162.MOV",
-     "keyword": "PROTECT",
-     "hook": "POV: Expat with a home loan. Same €500k life insurance, 3× the price",
-     "hook_score": 80,
-     "metricool_uuid": "657454221895943317",
-     "sound": "1746895239515815"
+      "date": "2026-11-18",
+      "topic": "Recycling: Gehalt vs. Preise seit 2015 (STRATEGY) + Tilgung 1/2/3 % (HOME)",
+      "keyword": "STRATEGY / HOME",
+      "evaluate_after": "2026-11-21T16:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-18_recycling",
+      "sources": [
+        "Destatis Nominallohnindex 2015 73,9 → 2025 100 (+35 %), Reallohnindex 95,3 → 100 (+5 %), 2019 100,5 (über Stuttgarter Zeitung 'Alles wird immer teurer', 2026); Destatis PM 068 vom 27.02.2026: Reallohnindex 2025 = 100 vs 2019 = 100,5",
+        "Dr. Klein aktuelle Bauzinsen Stand 17.11.2026: 10 J. Sollzins 4,01 %, eff. 4,11 %; eigene Python-Annuitätenrechnung €350.000, Zins für Gesamtlaufzeit konstant"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – table_hook Beispiel €4.000 Schritt für Schritt (5 Zeilen)",
+          "original_url": "https://www.instagram.com/reel/DdbYDV5tjsH/",
+          "original_date": "2026-09-18",
+          "original_views": 23837,
+          "spec": "r1_prices.json",
+          "clip": "IMG_2855.MOV 0–1,85 s (0,7×) + IMG_1989.MOV 4,0–6,6 s",
+          "persons": 0,
+          "keyword": "STRATEGY",
+          "hook_old": "Prices doubled in some places. Salaries didn't.",
+          "hook": "Your salary went up. But prices went up almost as much 🇩🇪",
+          "hook_score": 92,
+          "metricool_uuid": "4353490518346122833",
+          "sound": "262842866768900 Bling (Reels Sound - Listicle)",
+          "audioType": "music",
+          "note": "Original-Behauptung 'Preise teils verdoppelt, Gehalt +34 %' nicht je Posten belegbar → nur belegte Destatis-Indizes (Gehalt +35 %, Preise +29 %, Kaufkraft +5 %).",
+          "result": {
+            "views": 2482,
+            "reach": 1318,
+            "view_rate_3s": 50.0,
+            "comments": 0,
+            "saves": 1,
+            "shares": 0,
+            "as_of": "2026-11-21 08:10"
+          }
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – table_hook 'Find your EMI' (6 Zeilen)",
+          "original_url": "https://www.instagram.com/reel/DdEDn77NnGt/",
+          "original_date": "2026-09-09",
+          "original_views": 21219,
+          "spec": "r2_emi.json",
+          "clip": "IMG_1990.MOV 2,0–5,6 s (0,7×)",
+          "persons": 0,
+          "keyword": "HOME",
+          "hook_old": "I wish more people knew this before signing their mortgage in Germany (Same €350,000 loan, 3.95 %)",
+          "hook": "Lower monthly EMI sounds good. But you pay the bank €185,000 more 🇩🇪",
+          "hook_score": 92,
+          "metricool_uuid": "-6304706528385087247",
+          "sound": "622819303274042 Good Time – Alex Blue",
+          "audioType": "music",
+          "result": {
+            "views": 2025,
+            "reach": 1083,
+            "view_rate_3s": 45.9,
+            "comments": 0,
+            "saves": 1,
+            "shares": 0,
+            "as_of": "2026-11-21 08:10"
+          }
+        }
+      ],
+      "note": "18.11. ~09:00 v2 nach Feedback Kashish (Tabellen größer, Hook besser, Englisch zu schwer): 6 Tabellenzeilen ('Find your pay' / 'Find your EMI'), neue Hooks, kurze Alltagssätze; Metricool-Posts per update ersetzt (uuids gleich, audioType music). ~09:07 v3: Hooks ≥ 90 (Kashish), Metricool erneut per update ersetzt (music). ~10:50 v4: Kashish – v3-Hooks trotz 92 Punkten unverständlich → Alltagssätze, länger erlaubt; r1-Tabelle als Beispiel-Rechnung (€4.000 → €5.413, +€1.413, −€1.159 Preise, +€254 wirklich mehr), r2-Spalten 'You pay monthly / Years to pay / Extra to the bank'. | 19.11. Prüfung (~17 h): 2.264 / 1.956 Aufrufe < Median 5.908 → läuft, 72-h-Grenze 21.11. 16:00/16:30. | 20.11. Prüfung (~40 h): 2.420 / 2.025 Aufrufe (+156 / +69 in 24 h) < Median 5.940 → läuft, 72-h-Grenze 21.11.; Median praktisch unerreichbar. | 21.11. Prüfung (~64 h, 72-h-Grenze heute 16:00/16:30): 2.482 / 2.025 Aufrufe (+62 / +0 in 24 h), je 1 Save < Median 5.697 (58 normale Reels 24.10.–20.11.) → kein_gewinner (Abstand uneinholbar)."
     },
     {
-     "time": "17:30",
-     "format": "Inspo-Liste (finanzherzen): rotes Banner + 5 Emoji-Punkte",
-     "spec": "t4.json",
-     "clip": "IMG_6518.MOV",
-     "keyword": "PROTECT",
-     "hook": "POV: 5 signs you need life insurance as an expat in Germany",
-     "hook_score": 78,
-     "metricool_uuid": "-339663561747445184",
-     "sound": "798148105935087"
-    }
-   ],
-   "note": "12.11. 09:57 neu gerendert: 'life insurance' statt 'life cover' (Kashish), Captions mit 'term plan'/'sum assured'. Metricool-uuids unverändert.",
-   "evaluation": {
-    "date": "2026-11-15 08:10",
-    "hours": "~64 h",
-    "median_normal_reels_4w": 5094,
-    "median_shares_saves": 24,
-    "results": {
-     "t1 Tabelle": {
-      "views": 1235,
-      "reach": 703,
-      "shares": 1,
-      "saves": 1,
-      "comments": 0,
-      "avg_watch_s": 5.53,
-      "rate_3s": 48.1
-     },
-     "t2 Myth/Reality": {
-      "views": 2471,
-      "reach": 1098,
-      "shares": 0,
-      "saves": 0,
-      "comments": 0,
-      "avg_watch_s": 8.73,
-      "rate_3s": 64.5
-     },
-     "t3 News Finanztest": {
-      "views": 1140,
-      "reach": 672,
-      "shares": 0,
-      "saves": 3,
-      "comments": 0,
-      "avg_watch_s": 8.87,
-      "rate_3s": 51.0
-     },
-     "t4 Liste 5 Zeichen": {
-      "views": 1483,
-      "reach": 846,
-      "shares": 0,
-      "saves": 0,
-      "comments": 2,
-      "avg_watch_s": 5.99,
-      "rate_3s": 48.7
-     }
-    },
-    "winner": "t2 Myth/Reality (2.471 = 0,49× Median; 1,92× Schnitt der anderen 1.286 → unter 2×; Shares+Saves 0)",
-    "decision": "nicht posten"
-   }
-  },
-  {
-   "date": "2026-11-13",
-   "topic": "Berufsunfähigkeit (BU)",
-   "keyword": "CALL",
-   "evaluate_after": "2026-11-15T17:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-13_trials_berufsunfaehigkeit",
-   "sources": [
-    "Bundestag hib 909/2026 (09.11.2026): Ø Zahlbetrag volle EM-Rente Ende 2025 = 1.117 €",
-    "GDV/dieversicherer.de 08.05.2025 (Morgen & Morgen): BU-Ursachen Psyche 35,75 %, Unfälle 6,96 %",
-    "Dr. Klein: EM-Rente 5 J. Wartezeit, 3 J. Pflichtbeiträge, < 3 h/Tag allg. Arbeitsmarkt",
-    "EFZG §3 6 Wochen, SGB V §48 Krankengeld max. 78 Wochen"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Tabelle Netto vs. Ø EM-Rente (Lücke/Monat)",
-     "spec": "t1.json",
-     "clip": "IMG_2855.MOV",
-     "keyword": "CALL",
-     "hook": "Burnout? Your full salary stops after 6 weeks 🇩🇪 (+ Zeitstrahl-Tabelle)",
-     "hook_score": 78,
-     "metricool_uuid": "-2066836224989904334",
-     "sound": "4168948856760090 Light (Reels Sound - Listicle)",
-     "hook_v1_replaced": true,
-     "result": {
-      "views": 3017,
-      "reach": 1417,
-      "view_rate_3s": 57.6,
-      "avg_watch_s": 9.1,
-      "shares": 1,
-      "saves": 1,
-      "comments": 0
-     }
+      "date": "2026-11-19/20",
+      "topic": "Farbtabellen (Inspo Sandeep) – Extra-Runde",
+      "keyword": "HOME/PKV/PENSION",
+      "evaluate_after": "2026-11-22T16:30",
+      "status": "abgeschlossen (19.11. 16:00 teilen_empfohlen, Rest kein_gewinner)",
+      "specs": "specs/2026-11-18_colortables",
+      "reels": [
+        {
+          "time": "19.11. 16:00",
+          "format": "Farbtabelle Miete 10 Jahre",
+          "metricool_uuid": "-6610656892305128928",
+          "sound": "2603949126473975",
+          "audioType": "music",
+          "result": {
+            "views": 6795,
+            "reach": 3284,
+            "view_rate_3s": 52.2,
+            "comments": 7,
+            "saves": 10,
+            "shares": 10,
+            "as_of": "2026-11-21 08:10"
+          },
+          "status": "teilen_empfohlen",
+          "teilen_empfohlen": "2026-11-21",
+          "hook": "You pay €1,238 rent in Hamburg. In 10 years that's €148,500 – and you own nothing 🇩🇪"
+        },
+        {
+          "time": "19.11. 16:30",
+          "format": "Farbtabelle PKV +15%",
+          "metricool_uuid": "-669262268622877361",
+          "sound": "2488847887958999",
+          "audioType": "music",
+          "result": {
+            "views": 1916,
+            "reach": 1064,
+            "view_rate_3s": 44.8,
+            "comments": 0,
+            "saves": 0,
+            "shares": 0,
+            "as_of": "2026-11-22 08:10"
+          },
+          "status": "kein_gewinner"
+        },
+        {
+          "time": "20.11. 16:00",
+          "format": "Farbtabelle Kinder-Rente",
+          "metricool_uuid": "-3378893037468038946",
+          "sound": "5490902791025441",
+          "audioType": "music",
+          "sound_name": "C'est La Vie – Jennah Bell",
+          "result": {
+            "views": 2370,
+            "reach": 1356,
+            "view_rate_3s": 43.8,
+            "comments": 0,
+            "saves": 10,
+            "shares": 8,
+            "as_of": "2026-11-23 08:10"
+          },
+          "status": "kein_gewinner"
+        },
+        {
+          "time": "20.11. 16:30",
+          "format": "Farbtabelle Gehalt→Kredit",
+          "metricool_uuid": "2351670009418105996",
+          "sound": "1220205582894644",
+          "audioType": "music",
+          "sound_name": "Sheesh – Sugartapes",
+          "result": {
+            "views": 2648,
+            "reach": 1390,
+            "view_rate_3s": 44.3,
+            "comments": 0,
+            "saves": 4,
+            "shares": 0,
+            "as_of": "2026-11-23 08:10"
+          },
+          "status": "kein_gewinner"
+        }
+      ],
+      "note": "19.11.: Slots 19.11./20.11. 16:00/16:30 damit belegt → an diesen Tagen kein Recycling (max. 2 Trials/Tag, Kashish 18.11.); alle 4 audioType music geprüft. | 20.11. Prüfung (~16 h): 19.11. 16:00 Miete 10 J. 3.518 Aufrufe, 5 Kommentare, 3 Saves, 3 Shares (bestes Kommentar-Trial bisher) · 16:30 PKV +15 % 720, 0 Reaktionen, 3-s-Rate 38,3 % – beide < Median 5.940 → läuft bis 22.11. Sounds 20.11. laut Metricool (getScheduledPosts 20.11.): C'est La Vie / Sheesh, audioType music. 20.11. kein Recycling (Slots belegt). | 21.11. Prüfung: Median 5.697. 19.11. 16:00 Miete 10 J. 6.795 Aufrufe, 7 Kommentare, 10 Saves, 10 Shares → ABGEGANGEN, Kashish per Push + Nachricht 21.11. ~08:10 gebeten, es ‚mit Followern teilen‘ (teilen_empfohlen). 19.11. 16:30 PKV 1.908 (0 Reaktionen), 20.11. 16:00 Kinder-Rente 1.409 (2 Saves, 3 Shares), 20.11. 16:30 Gehalt→Kredit 2.257 (4 Saves) → laufen weiter (72 h: 22.11./23.11.). | 22.11. Prüfung: Median normale Reels 25.10.–21.11. = 5.246 (61 Reels). 19.11. 16:30 PKV +15 % 1.916 Aufrufe (+8 in 24 h), 0 Reaktionen, ~64 h → Median bis 72 h unerreichbar → kein_gewinner. 20.11. 16:00 Kinder-Rente 2.253 (10 Saves, 8 Shares) · 20.11. 16:30 Gehalt→Kredit 2.532 (4 Saves) < Median → laufen bis 23.11. 16:00/16:30."
     },
     {
-     "time": "16:30",
-     "format": "Myth/Reality-Karte",
-     "spec": "t2.json",
-     "clip": "IMG_0222.mov",
-     "keyword": "CALL",
-     "hook": "#1 reason people in Germany can't work anymore: mental health 🧠",
-     "hook_score": 75,
-     "metricool_uuid": "-3792968090341584917",
-     "sound": "2603949126473975 Dark (Slowed) – Tony Dark Eyes",
-     "hook_v1_replaced": true,
-     "result": {
-      "views": 4091,
-      "reach": 1772,
-      "view_rate_3s": 65.9,
-      "avg_watch_s": 9.5,
-      "shares": 0,
-      "saves": 1,
-      "comments": 0
-     }
+      "date": "2026-11-21",
+      "topic": "Recycling: Autokredit → weniger Baufinanzierung (HOME) + Mietkaution/Mietrechtsschutz (CALL)",
+      "keyword": "HOME / CALL",
+      "evaluate_after": "2026-11-24T16:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-21_recycling",
+      "sources": [
+        "Dr. Klein aktuelle Bauzinsen, Stand 21.11.2026: 10 J. Sollzins 4,01 %, eff. 4,11 % (Bestzins); eigene Rechnung €600×12 ÷ (4,01 % + 2 % Tilgung) = €119.800",
+        "RVG/GKG-Tabellen seit 01.06.2025 (KostBRÄG 2025, steuerschroeder.de Rechtsstand 01.07.2026, aequifin.com): Streitwert bis €3.000 RVG 1,0 = €235,50, GKG 1,0 = €125,50 → je Anwalt (1,3+1,2+€20, 19 % USt) €724,41, Gericht 3,0 = €376,50, Kostenrisiko bei Verlust €1.825,32",
+        "test.de Rechtsschutzversicherung im Vergleich (16.06.2026): Mietrechtsschutz allein für Mieter um die €100/Jahr; Wartezeit meist 3 Monate; bestehender Streit nicht versichert (auch transparent-beraten.de 20.10.2026, verivox)"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – Blöcke (Hook rot + 3 weiße Punkte + rote Expat-Zeile, Stichwort unten, split 5)",
+          "original_url": "https://www.instagram.com/reel/DblGffAswT8/",
+          "original_date": "2026-08-03",
+          "original_views": 15836,
+          "spec": "r1_carloan.json",
+          "clip": "IMG_9380.MOV ab 2,3 s (Mann geht zum Auto, Rückenansicht)",
+          "persons": 1,
+          "keyword": "HOME",
+          "hook_old": "Nobody in Germany stayed a renter because of a €5 coffee. But a €40k car loan?",
+          "hook": "Buying a car on EMI in Germany? The HIDDEN cost: €120,000 less home loan 🇩🇪",
+          "hook_score": 77,
+          "metricool_uuid": "8919141065126857256",
+          "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "note": "Zahl geprüft: 4,01 % + 2 % → €119.800 ≈ €120.000 (Original-Zahl bleibt).",
+          "result": {
+            "views": 2187,
+            "reach": 1041,
+            "view_rate_3s": 50.9,
+            "comments": 0,
+            "saves": 0,
+            "shares": 0,
+            "as_of": "2026-11-24 08:05"
+          },
+          "status": "kein_gewinner"
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – Blöcke (Hook rot oben, 3 weiße Punkte + rote Expat-Zeile + Stichwort unten)",
+          "original_url": "https://www.instagram.com/reel/DdEQawKN1jW/",
+          "original_date": "2026-09-09",
+          "original_views": 10633,
+          "spec": "r2_legal.json",
+          "clip": "IMG_8776.mov ab 1,1 s (Mann zeigt auf Mietshaus, dann Fassade)",
+          "persons": 1,
+          "keyword": "CALL",
+          "hook_old": "I wish more people knew this before signing their rental contract in Germany (landlord keeps €2,400 deposit, lawyer €1,500+)",
+          "hook": "Landlord in Germany keeps your €2,400 deposit? BRUTAL truth: a lawyer costs extra 🇩🇪",
+          "hook_score": 75,
+          "metricool_uuid": "-5680083683169450218",
+          "sound": "1351750949663964 Showcase – Shanice",
+          "audioType": "music",
+          "note": "Original 'lawyer €1,500+' und 'from ~€10/month' aktualisiert: Kostenrisiko bei Verlust ≈ €1.825 (RVG/GKG 2025), Mietrechtsschutz ≈ €100/Jahr (test.de 2026); 'most expats give up' (unbelegt) weggelassen.",
+          "result": {
+            "views": 2304,
+            "reach": 1226,
+            "view_rate_3s": 60.2,
+            "comments": 0,
+            "saves": 2,
+            "shares": 3,
+            "as_of": "2026-11-24 08:05"
+          },
+          "status": "kein_gewinner"
+        }
+      ],
+      "note": "22.11. Prüfung (~16 h): 16:00 Autokredit 1.527 Aufrufe, 0 Reaktionen, 3-s-Rate 50,1 % · 16:30 Mietkaution/Rechtsschutz 2.190, 2 Saves + 3 Shares, 59,4 % – beide < Median 5.246 (normale Reels 25.10.–21.11.) → läuft, 72-h-Grenze 24.11. | 24.11. Prüfung (~64 h, 72-h-Grenze heute): Median normale Reels 27.10.–23.11. = 4.215 (62 Reels). 16:00 Autokredit 2.187 Aufrufe, 0 Reaktionen, 3-s-Rate 50,9 % · 16:30 Mietkaution/Rechtsschutz 2.304, 2 Saves + 3 Shares, 60,2 % → beide < Median → kein_gewinner (Learning in WORKFLOW.md)."
     },
     {
-     "time": "17:00",
-     "format": "Vergleichskarte State only | State + BU (gleicher Job, anderes Ergebnis)",
-     "spec": "t3.json",
-     "clip": "IMG_1989.MOV",
-     "keyword": "CALL",
-     "hook": "Same job. Same burnout. One lives on €1,117 a month 🇩🇪",
-     "hook_score": 79,
-     "metricool_uuid": "8859807067176191380",
-     "sound": "1108285910189784 Knockout – Adam Griffith",
-     "hook_v1_replaced": true,
-     "result": {
-      "views": 1948,
-      "reach": 1074,
-      "view_rate_3s": 59.6,
-      "avg_watch_s": 6.7,
-      "shares": 0,
-      "saves": 0,
-      "comments": 0
-     }
+      "date": "2026-11-22",
+      "topic": "Recycling: ShadeMap – Garten im Winterschatten vor dem Kauf prüfen (HOME) + Bausparen – Zins heute sichern (HOME)",
+      "keyword": "HOME / HOME",
+      "evaluate_after": "2026-11-25T16:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-22_recycling",
+      "sources": [
+        "shademap.app/help (App aktiv, Schatten nach Adresse/Datum/Uhrzeit); 21.12. = Wintersonnenwende, längste Schatten",
+        "Verbraucherzentrale Wohnungsbauprämie FAQ (Stand 10.11.2025) + Finanztip (Stand 18.03.2026): 10 % auf max. €700/€1.400 → max. €70/€140 pro Jahr, zvE-Grenze €35.000/€70.000, wohnwirtschaftliche Verwendung, 7 Jahre; Abschlussgebühr meist ~1 % der Bausparsumme",
+        "finanzierung-mit-kopf.de Bauspartarif-Vergleich (geprüft 06.11.2026): Sollzins 0,45–4,25 %, Niedrigzins-Tarife ~1–2 %"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – Blöcke (Hook rot oben, 3 weiße Punkte + rote Expat-Zeile + Stichwort unten, split 1)",
+          "original_url": "https://www.instagram.com/reel/DePGHSbMDlf/",
+          "original_date": "2026-10-08",
+          "original_views": 10483,
+          "spec": "r1_shademap.json",
+          "clip": "IMG_2864.MOV ab 0,6 s (Mann kickt Ball im sonnigen Garten, lange Schatten)",
+          "persons": 1,
+          "keyword": "HOME",
+          "hook_old": "POV: You're about to buy your dream home… but nobody told you the garden is in shadow 6 months a year 😳",
+          "hook": "Your dream home in Germany has a garden. But the HIDDEN catch: no sun in winter ☀️",
+          "hook_score": 75,
+          "metricool_uuid": "8933479318440199168",
+          "sound": "503254218286065 Last Summer – Giulio Cercato",
+          "audioType": "music",
+          "note": "'6 months a year' (nicht belegbar) weggelassen; 21. Dezember = längste Schatten. Original 125 Saves.",
+          "result": {
+            "views": 587,
+            "reach": 414,
+            "view_rate_3s": 31.1,
+            "comments": 0,
+            "saves": 0,
+            "shares": 0,
+            "as_of": "2026-11-25 08:10"
+          },
+          "status": "kein_gewinner"
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – Blöcke (Hook rot oben, 3 weiße Punkte + rote Expat-Zeile + Stichwort unten)",
+          "original_url": "https://www.instagram.com/reel/DdYyxjoNWaa/",
+          "original_date": "2026-09-17",
+          "original_views": 10562,
+          "spec": "r2_bausparen.json",
+          "clip": "IMG_6518.MOV ab 1,3 s (Straße mit Altbau-Villen, Schwenk, keine Person)",
+          "persons": 0,
+          "keyword": "HOME",
+          "hook_old": "The dream is the same – a home for your family. The system here is just different (Bausparen)",
+          "hook": "Buying a home in Germany in 3–8 years? Germans lock today's loan interest – their BEST-KEPT secret 🏠",
+          "hook_score": 74,
+          "metricool_uuid": "1514566292160466610",
+          "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
+          "audioType": "music",
+          "note": "Wohnungsbauprämie ergänzt (bis €140/Jahr Paare, mit Einkommensgrenze), Kosten (~1 % Gebühr) in der Caption genannt. | 22.11. ~10:05 v2 (Kashish): Zeile 'Loan interest 1–2%, fixed from day 1' + Caption (Niedrigzins-Tarife ~1–2 %, andere bis ~4 %; Quelle Tarifvergleich finanzierung-mit-kopf.de, geprüft 06.11.2026: z. B. LBS NordOst Classic20 0,95 %, BHW FI1 1,00 %, Wüstenrot Premium 1,50 %, Alte Leipziger Niedrig 1,75 %). Metricool per update ersetzt (uuid gleich, audioType music).",
+          "result": {
+            "views": 2001,
+            "reach": 1145,
+            "view_rate_3s": 42.4,
+            "comments": 0,
+            "saves": 4,
+            "shares": 6,
+            "as_of": "2026-11-25 08:10"
+          },
+          "status": "kein_gewinner"
+        }
+      ],
+      "note": "24.11. Prüfung: alle < Median 4.215 → läuft. | 25.11. Prüfung (~64 h, 72-h-Grenze heute): beide < Median 4.491 → kein_gewinner."
     },
     {
-     "time": "17:30",
-     "format": "Inspo-Liste (finanzherzen): rotes Banner + 5 Emoji-Punkte",
-     "spec": "t4.json",
-     "clip": "IMG_2854.mov",
-     "keyword": "CALL",
-     "hook": "🚨 Can't work anymore? Who pays your family's bills? 🇮🇳",
-     "hook_score": 75,
-     "metricool_uuid": "6736844394102736149",
-     "sound": "4081506028794633 Go (Reels Sound - Listicle)",
-     "hook_v1_replaced": true,
-     "result": {
-      "views": 2152,
-      "reach": 1143,
-      "view_rate_3s": 59.0,
-      "avg_watch_s": 7.1,
-      "shares": 0,
-      "saves": 0,
-      "comments": 0
-     }
-    }
-   ],
-   "note": "13.11. ~09:10 auf v2 umgebaut (Feedback Kashish: 1-Sekunden-Test), Metricool-Posts per update ersetzt (uuids unverändert).",
-   "evaluation": "Ausgewertet 16.11. 08:20 (~63 h): Gewinner Myth/Reality 4.091 Aufrufe (35 % vor Tabelle 3.017) = 0,77× Median normaler Reels 19.10.–15.11. (5.282, 58 Reels) und 1,72× Schnitt der anderen drei (2.372); Shares+Saves 1 (Median 24) → nicht abgegangen, kein Repost."
-  },
-  {
-   "date": "2026-11-14",
-   "topic": "Private Krankenversicherung (PKV vs GKV)",
-   "keyword": "PKV",
-   "evaluate_after": "2026-11-16T17:30",
-   "status": "teilen_empfohlen",
-   "specs": "specs/2026-11-14_trials_pkv",
-   "sources": [
-    "BMG beitraege: 14,6 % + Ø Zusatzbeitrag 2,9 %, BBG KV 5.812,50 €/Monat (2026) → AN-Anteil KV max 508,59 €",
-    "DRV/Bundesregierung 08.10.2026: JAEG 2026 77.400 €, 2027 84.150 € (Kabinett 07.10.2026, Bundesrat offen), BBG 2027 6.375 €",
-    "Dr. Klein Familienversicherung: Nicht-Erwerbstätige mitversichert; Kinder nicht über GKV-Elternteil, wenn PKV-Partner mehr verdient und über 1/12 JAEG",
-    "test.de: Rückkehr in GKV ab 55 meist versperrt (§6 Abs. 3a SGB V)"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Tabelle (table_hook) 'Find your family' GKV vs PKV",
-     "spec": "t1.json",
-     "clip": "IMG_8769.MOV",
-     "keyword": "PKV",
-     "hook": "Spouse not working? Private health insurance = 1 bill per person 🇩🇪",
-     "hook_score": 75,
-     "metricool_uuid": "3960679452989343959",
-     "sound": "622819303274042 Good Time – Alex Blue",
-     "audioType": "music"
+      "date": "2026-11-23",
+      "topic": "Recycling: Immobilie an Kinder verkaufen statt verschenken (STRATEGY) + 5 Zeichen, dass es dir finanziell besser geht (CALL)",
+      "keyword": "STRATEGY / CALL",
+      "evaluate_after": "2026-11-26T16:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-23_recycling",
+      "sources": [
+        "§3 Nr. 6 GrEStG (Erwerb durch Verwandte in gerader Linie steuerfrei), u. a. haufe.de Weilbach-Kommentar, immobilienscout24.de 'Haus innerhalb der Familie verkaufen – Steuern', biallo.de 'Immobilie an die Kinder verkaufen'"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – Blöcke (Hook rot oben, 4 weiße Punkte + rote Expat-Zeile + Stichwort, split 1)",
+          "original_date": "2026-06-08",
+          "original_time_utc": "12:45",
+          "original_url": null,
+          "original_views": 1822210,
+          "spec": "r1_selltokids.json",
+          "clip": "IMG_6330.MOV ab 4,3 s (Mann vor weißer Villa, läuft zum Auto)",
+          "persons": 1,
+          "keyword": "STRATEGY",
+          "hook_old": "Most parents in Germany gift their property to their kids. Smart families sell it instead 👇",
+          "hook": "Own a flat in Germany? The legal LOOPHOLE: sell it to your kids – they pay €0 buying tax 🇩🇪",
+          "hook_score": 74,
+          "metricool_uuid": "3438073831103810837",
+          "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "note": "Original fehlte in recycle.json (vor 29.07.). Personenzahl im Original unbekannt; Inhalt = Verhaltens-Vergleich, kein A/B-Personen-Vergleich.",
+          "result": {
+            "views": 3091,
+            "reach": 1447,
+            "view_rate_3s": 50.8,
+            "comments": 0,
+            "saves": 1,
+            "shares": 0,
+            "as_of": "2026-11-26 08:10",
+            "median_normal_reels": 4535
+          },
+          "status": "kein_gewinner"
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – Liste 5 Zeichen (Hook rot oben, 5 weiße Punkte + rote Zeile + Stichwort, split 1)",
+          "original_date": "2026-07-15",
+          "original_time_utc": "09:44",
+          "original_url": null,
+          "original_views": 215492,
+          "spec": "r2_fivesigns.json",
+          "clip": "IMG_7200.MOV ab 0,8 s (schwarzer Mercedes an Straße, Mann kommt ab ~2 s rechts ins Bild)",
+          "persons": 1,
+          "keyword": "CALL",
+          "hook_old": "Five quiet signs you're actually doing better than you think. 💸",
+          "hook": "Living in Germany? 5 HIDDEN signs you're richer than you think 💸",
+          "hook_score": 71,
+          "metricool_uuid": "-2613537408027177516",
+          "sound": "344621657711735 Dirty – Tony Dark Eyes",
+          "audioType": "music",
+          "note": "Original-Caption nennt 3 Zeichen (bestellen ohne Preis, ersetzen ohne Stress, ruhig bei Rechnung); 2 ergänzt (Geld am Monatsende, erst sparen). v1 mit IMG_8768 verworfen (Liste lag über dem gesenkten Kopf) → v2 IMG_7200, Metricool update 08:17, music.",
+          "result": {
+            "views": 1557,
+            "reach": 809,
+            "view_rate_3s": 47.6,
+            "comments": 0,
+            "saves": 0,
+            "shares": 0,
+            "as_of": "2026-11-26 08:10",
+            "median_normal_reels": 4535
+          },
+          "status": "kein_gewinner"
+        }
+      ],
+      "note": "24.11. Prüfung: alle < Median 4.215 → läuft. | 25.11. Prüfung: alle < Median 4.491 → läuft."
     },
     {
-     "time": "16:30",
-     "format": "Myth/Reality-Karte",
-     "spec": "t2.json",
-     "clip": "IMG_8099.MOV",
-     "keyword": "PKV",
-     "hook": "Earning €80k and everyone says 'go private'? Read this first 🇩🇪",
-     "hook_score": 76,
-     "metricool_uuid": "1694471623284441860",
-     "sound": "262842866768900 Bling (Reels Sound - Listicle)",
-     "audioType": "music",
-     "note": "erst 4168948856760090 'Light' = original_sound → sofort per update ersetzt"
+      "date": "2026-11-24",
+      "topic": "Recycling: 15-%-Regel Renovierung Kapitalanlage (TAX) + Ehepartner-Zuschlag GKV ab 2028 (CALL)",
+      "keyword": "TAX / CALL",
+      "evaluate_after": "2026-11-27T16:30",
+      "status": "abgeschlossen (16:00 kein_gewinner 27.11., 16:30 teilen_empfohlen 26.11.)",
+      "specs": "specs/2026-11-24_recycling",
+      "sources": [
+        "§6 Abs. 1 Nr. 1a EStG (anschaffungsnahe Herstellungskosten: >15 % der Gebäude-AK netto in 3 Jahren); BMF-Schreiben 26.01.2026 Abgrenzung Erhaltungsaufwand (kpmg.com, forvismazars.com Newsletter 2/2026); AfA §7 Abs. 4 EStG 2 % (Baujahr 1925–2022) = 50 J.; 15 % × €200.000 = €30.000 (Python)",
+        "GKV-Beitragssatzstabilisierungsgesetz, Bundestag 10.07.2026 (bundestag.de kw28-de-gkv), Zuschlag 2,5 % der beitragspflichtigen Einnahmen für familienversicherte Ehepartner ab 01.01.2028, allein vom Mitglied getragen, Ausnahmen u. a. Kind unter 12 (Entwurf: 7), Pflege, Regelaltersgrenze (rechner-hub.de 23.08.2026, ritzerfeld-partner.de 06.10.2026); 2,5 % × €5.000 = €125/Monat; Zuzahlungen 2027 €7,50–15, Zahnersatz-Festzuschuss −10 Pp."
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – Blöcke (Hook rot oben, 3 weiße Punkte als Beispielrechnung + rote Expat-Zeile + Stichwort; Zeilen auf Kopfhöhe schmal, max. 440 px)",
+          "original_url": "https://www.instagram.com/reel/DZ7YG7nMP5v/",
+          "original_date": "2026-06-23",
+          "original_views": 78386,
+          "spec": "r1_15rule.json",
+          "clip": "IMG_9990.MOV ab 1,3 s (leerer Büroraum, Mann rechts im Bild, Rückenansicht)",
+          "persons": 1,
+          "keyword": "TAX",
+          "hook_old": "The 15% rule decides whether you start saving tax tomorrow — or leave money on the table for the next 30 years.",
+          "hook": "Rental flat in Germany? The renovation TRAP: spend too much and your tax refund can take 50 years 🇩🇪",
+          "hook_score": 76,
+          "metricool_uuid": "-5098028441756282928",
+          "sound": "1220205582894644 Sheesh – Sugartapes",
+          "audioType": "music",
+          "note": "Original-Stichwort STRATEGY → TAX (Steuer-Guide). '33 to 50 years' → 'up to 50 years' (2 % AfA). Original-Clip-Personenzahl unbekannt, kein A/B-Vergleich.",
+          "result": {
+            "views": 2168,
+            "reach": 1121,
+            "view_rate_3s": 45.0,
+            "comments": 0,
+            "saves": 2,
+            "shares": 0,
+            "as_of": "2026-11-26 08:10",
+            "median_normal_reels": 4535
+          },
+          "status": "kein_gewinner",
+          "result_27_11": "~64 h: 2.181 Aufrufe, 1.123 Reichweite, 0 Kommentare, 2 Saves, 0 Shares, 3-s-Rate 45,1 % (Median 4.340)"
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – News-Blöcke (Hook rot + 3 weiße Punkte + rote Expat-Zeile + Stichwort)",
+          "original_url": "https://www.instagram.com/reel/DasrX3ZtK4N/",
+          "original_date": "2026-07-12",
+          "original_views": 35839,
+          "spec": "r2_spouse.json",
+          "clip": "IMG_2854.mov ab 0,8 s (Autofahrt, Fahrer von hinten links)",
+          "persons": 1,
+          "keyword": "CALL",
+          "hook_old": "They passed it on 10 July. 318 votes to 284. And almost nobody in the expat community noticed.",
+          "hook": "Husband or wife not working in Germany? From 2028 their FREE health insurance ends for many 🇩🇪",
+          "hook_score": 79,
+          "metricool_uuid": "-5492022895734339129",
+          "sound": "1351750949663964 Showcase – Shanice",
+          "audioType": "music",
+          "note": "Korrektur ggü. Original: Ausnahme Kind unter 12 (nicht 7, im Verfahren geändert). Stimmenzahl weggelassen (Quellen uneinheitlich 318/284 vs. 319/286). €6.000-Beispiel weggelassen (BBG 2028 noch offen).",
+          "result": {
+            "views": 13007,
+            "reach": 5053,
+            "view_rate_3s": 60.5,
+            "comments": 0,
+            "saves": 11,
+            "shares": 20,
+            "as_of": "2026-11-26 08:10",
+            "median_normal_reels": 4535
+          },
+          "status": "teilen_empfohlen",
+          "teilen_empfohlen": "2026-11-26"
+        }
+      ],
+      "note": "25.11. Prüfung: alle < Median 4.491 → läuft."
     },
     {
-     "time": "17:00",
-     "format": "Vergleichskarte 'Gleiches Gehalt, anderes Ergebnis' Private | Public",
-     "spec": "t3.json",
-     "clip": "IMG_4635.MOV",
-     "keyword": "PKV",
-     "hook": "Same €90k salary. One family pays for 4 health plans 🇩🇪",
-     "hook_score": 72,
-     "metricool_uuid": "291633696892865419",
-     "sound": "1108285910189784 Knockout – Adam Griffith",
-     "audioType": "music"
+      "date": "2026-11-25",
+      "topic": "Recycling: Rentenbescheid = brutto, vor KV/PV/Steuer (PENSION) + 2027-Immobilien-Hype vs. echte Änderung Systemrisikopuffer (HOME)",
+      "keyword": "PENSION / HOME",
+      "evaluate_after": "2026-11-28T16:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-25_recycling",
+      "sources": [
+        "Python-Rechnung: €3.500/Monat, Durchschnittsentgelt 2026 €51.944, Rentenwert €42,52 (ab 01.07.2026): 45 J. = 36,39 EP = €1.547 brutto; KV 7,3 % + 1,45 % Zusatz, PV 3,6 % → €1.356; ESt §32a 2026 (zvE €16.134 → €661/Jahr) → ~€1.301; 37 J. → €1.272 brutto / ~€1.104 netto",
+        "IW-Kurzbericht 23/2026 (18.03.2026): +3,1 %/Jahr nominal bis 2035, Hoch von 2022 nominal ~2027 wieder erreicht; IW-Wohnindex Q3 2026 (IW-Report 44/2026, 23.10.2026): ETW +0,3 % ggü. Vorjahr, gut 10 % unter Hoch 2022",
+        "Bundesbank/AFS: BaFin senkt sektoralen Systemrisikopuffer Wohnimmobilienkredite von 2 % auf 1 % zum 1. Mai 2025",
+        "Dr. Klein Bauzinsen Stand 25.11.2026: 10 J. Sollzins 3,97 %, eff. 4,07 % (Topzins)"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – Blöcke (Hook rot oben, 4 weiße Rechen-Zeilen + rote Expat-Zeile + Stichwort)",
+          "original_url": null,
+          "original_date": "2026-07-14",
+          "original_time_utc": "11:52",
+          "original_views": 26176,
+          "spec": "r1_pensionletter.json",
+          "clip": "IMG_0621.MOV ab 2,4 s (Alpen-Weide mit Kühen, keine Person)",
+          "persons": 0,
+          "keyword": "PENSION",
+          "hook_old": "Your Rentenbescheid shows a big number. It's a lie of omission.",
+          "hook": "Your pension letter in Germany says €1,550. HIDDEN catch: that's before tax and health insurance 🇩🇪",
+          "hook_score": 77,
+          "metricool_uuid": "-8485164015822680452",
+          "sound": "5490902791025441 C'est La Vie – Jennah Bell",
+          "audioType": "music",
+          "note": "Original-Stichwort STRATEGY → PENSION (Thema Rente). Hamburg-Miete-Vergleich weggelassen (nicht neu belegt). Original-Personenzahl unbekannt, kein A/B-Vergleich. v1 mit IMG_0162 verworfen (Text über Kopf).",
+          "result": {
+            "views": 2250,
+            "reach": 1116,
+            "view_rate_3s": 50.2,
+            "comments": 2,
+            "saves": 5,
+            "shares": 1,
+            "as_of": "2026-11-28 08:10",
+            "median_normal_reels": 4367
+          },
+          "status": "kein_gewinner"
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – ❌/✅-Liste (Hook rot, 3 ❌ weiß, ✅ gelb, rote Expat-Zeile, Stichwort)",
+          "original_url": null,
+          "original_date": "2026-07-07",
+          "original_time_utc": "15:16",
+          "original_views": 24636,
+          "spec": "r2_hype2027.json",
+          "clip": "IMG_7878.MOV ab 2,3 s (Dachboden, keine Person)",
+          "persons": 0,
+          "keyword": "HOME",
+          "hook_old": "3 of these 2027 headlines are hype. 1 is already law. 👇",
+          "hook": "Waiting for 2027 to buy a home in Germany? 3 claims are HYPE. 1 is real 🇩🇪",
+          "hook_score": 76,
+          "metricool_uuid": "-8745122237249994373",
+          "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
+          "audioType": "music",
+          "note": "'already law' → 'real' (Puffer = BaFin-Allgemeinverfügung, kein Gesetz). Zahlen aktualisiert: Zins ~4 % (3,97 %), IW +3 %/Jahr, Puffer 2→1 % seit 01.05.2025 (Original: 'freeing €2–2.5bn' weggelassen, nicht belegt). Stichwort STRATEGY → HOME. v1 mit IMG_6328 verworfen (Text über Gesicht).",
+          "result": {
+            "views": 3128,
+            "reach": 1447,
+            "view_rate_3s": 53.5,
+            "comments": 0,
+            "saves": 0,
+            "shares": 1,
+            "as_of": "2026-11-28 08:10",
+            "median_normal_reels": 4367
+          },
+          "status": "kein_gewinner"
+        }
+      ],
+      "checks": [
+        {
+          "date": "2026-11-27",
+          "median": 4340
+        }
+      ]
     },
     {
-     "time": "17:30",
-     "format": "Inspo-Liste (finanzherzen) + News-Datum (Muster 8/17): rotes Banner + 6 Emoji-Punkte",
-     "spec": "t4.json",
-     "clip": "IMG_9380.MOV",
-     "keyword": "PKV",
-     "hook": "🚨 Going private in 2027? You'll need €84,150+ 🇩🇪",
-     "hook_score": 75,
-     "metricool_uuid": "-1330237345686993622",
-     "sound": "2603949126473975 Dark (Slowed) – Tony Dark Eyes",
-     "audioType": "music",
-     "result": {
-      "views": 5287,
-      "reach": 2484,
-      "view_rate_3s": 65.6,
-      "shares": 0,
-      "saves": 1,
-      "comments": 0
-     }
-    }
-   ],
-   "note": "16.11.: Liste 17:30 'Going private in 2027?' 5.287 Aufrufe ≥ Median 5.282 + 1 Save → Kashish soll in der App mit Followern teilen (neue Regel 16.11.)."
-  },
-  {
-   "date": "2026-11-15",
-   "topic": "Recycling: Gehalts-Perzentile (TAX) + Rürup/Basisrente (PENSION)",
-   "keyword": "TAX / PENSION",
-   "evaluate_after": "2026-11-17T16:30",
-   "status": "teilen_empfohlen",
-   "specs": "specs/2026-11-15_recycling",
-   "sources": [
-    "Destatis PM 01.04.2026: Median Vollzeit 2025 54.066 €, Top 10 % ab 100.719 €, Top 1 % ab 219.110 €, untere 10 % bis 33.828 €",
-    "§32a EStG 2026 (gesetze-im-internet.de): 42 % ab 69.879 €, 45 % ab 277.826 €",
-    "steuerschroeder.de: Basisrente-Höchstbetrag 2026 30.826 € / 61.652 €, Abzugsquote 100 %"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – table_hook 'Find your salary'",
-     "original_url": "https://www.instagram.com/reel/Dc8REnyNG7y/",
-     "original_date": "2026-09-06",
-     "original_views": 59330,
-     "spec": "r1_salary.json",
-     "clip": "IMG_2855.MOV",
-     "clip_start": 2.8,
-     "persons": 0,
-     "keyword": "TAX",
-     "hook_old": "Most people completely misjudge where they stand. (Median €4,505 / Top 10 % €8,395)",
-     "hook": "Half of Germany's full-timers earn under €4,505. You? 🇩🇪",
-     "hook_score": 73,
-     "metricool_uuid": "5219613121666958502",
-     "sound": "1108285910189784 Knockout – Adam Griffith",
-     "audioType": "music",
-     "result": {
-      "views": 4583,
-      "reach": 2222,
-      "view_rate_3s": 52.4,
-      "shares": 4,
-      "saves": 2,
-      "comments": 2
-     }
+      "date": "2026-11-26",
+      "topic": "Recycling: Ein Gehalt leben, eins in Mietwohnungen (Millionaire Couple, STRATEGY) + 7 Dinge für Expats, die glauben, sie können nicht kaufen (HOME)",
+      "keyword": "STRATEGY / HOME",
+      "evaluate_after": "2026-11-29T16:30",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-26_recycling",
+      "sources": [
+        "Dr. Klein Bauzinsen Stand 26.11.2026: 10 J. Topzins 3,88 % Soll / 3,98 % eff.",
+        "Eigene Python-Simulation (scratch model.py, Annahmen in Caption): €33.000/J Sparrate, Wohnung €200k +2 %/J, Miete 4,5 % brutto +2 %/J, NK 10 % aus Ersparnis, 100 % Finanzierung 3,9 % + 2 % Tilgung, €100/Monat nicht umlagefähig, 42 % Steuer, AfA 2 % auf 80 %, Puffer → 20 J.: 11 Wohnungen, Wert €3,27 Mio, Restschuld €1,66 Mio, netto €1,61 Mio (bei 1,5 %/J Wachstum €1,36 Mio). Original-€6,4 Mio/37 Wohnungen nicht belegbar → ersetzt",
+        "rechner-hub.de Grunderwerbsteuer Bundesländer (Stand 16.07.2026): BY 3,5 %, HH 5,5 %, BE 6,0 %; + ~2 % Notar/Grundbuch + 3,57 % Makler → HH €300k ≈ €33.200"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – 2 Personen (IMG_2860), Hook oben weiß, Gehalt 1/Gehalt 2, Ergebnis-Zeile, rote Expat-Zeile, Stichwort",
+          "original_url": "https://www.instagram.com/reel/Deg3pQLt-I4/",
+          "original_date": "2026-10-15",
+          "original_views": 255622,
+          "spec": "r1_onesalary.json",
+          "clip": "IMG_2860.MOV ab 2,2 s (zwei Männer am Audi, stoßen an)",
+          "persons": 2,
+          "keyword": "STRATEGY",
+          "hook_old": "He earns €3,600 net. She earns €2,750 net. Together they built €6.4 million in 20 years.",
+          "hook": "One salary to live on. The SECRET: the other builds €1.6 million in Germany 🇩🇪",
+          "hook_score": 75,
+          "metricool_uuid": "7464743088022569718",
+          "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "note": "Original He/She = 2-Personen-Vergleich → 2-Personen-Clip. Labels über Köpfen getestet (Text zu klein, letzte Zeile fiel weg) → ohne Labels, Gehälter als Zeilen. €6,4 Mio nicht belegbar → eigene Python-Beispielrechnung €1,6 Mio.",
+          "result": {
+            "views": 3234,
+            "reach": 1590,
+            "view_rate_3s": 51.9,
+            "comments": 1,
+            "saves": 3,
+            "shares": 2,
+            "as_of": "2026-11-29 08:15",
+            "median_normal_reels": 4372
+          },
+          "status": "kein_gewinner"
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – Liste 7 Punkte (Hook rot, 7 weiße Punkte, rote Expat-Zeile, Stichwort)",
+          "original_url": "https://www.instagram.com/reel/DeeUX9KtwdH/",
+          "original_date": "2026-10-14",
+          "original_views": 11663,
+          "spec": "r2_7things.json",
+          "clip": "IMG_1989.MOV ab 0,3 s (Flachdach, Bäume, keine Person)",
+          "persons": 0,
+          "keyword": "HOME",
+          "hook_old": "7 things I tell every expat who thinks they can't afford to buy 👇",
+          "hook": "Think you can't afford a home in Germany? 7 things I tell every expat. #2 is the TRAP 🇩🇪",
+          "hook_score": 73,
+          "metricool_uuid": "-6685152402818906857",
+          "sound": "344621657711735 Dirty – Tony Dark Eyes",
+          "audioType": "music",
+          "note": "Original-Personenzahl unbekannt, kein A/B-Vergleich. Bonus-Zeile (€15k → €135k/€200k) weggelassen. Kaufnebenkosten-Zahlen neu geprüft.",
+          "result": {
+            "views": 2210,
+            "reach": 1095,
+            "view_rate_3s": 48.4,
+            "comments": 0,
+            "saves": 2,
+            "shares": 1,
+            "as_of": "2026-11-29 08:15",
+            "median_normal_reels": 4372
+          },
+          "status": "kein_gewinner"
+        }
+      ],
+      "checks": [
+        {
+          "date": "2026-11-27",
+          "median": 4340
+        }
+      ]
     },
     {
-     "time": "16:30",
-     "format": "Recycling – table_hook 'Rürup – find your income'",
-     "original_url": "https://www.instagram.com/reel/Dcx8uTltlj3/",
-     "original_date": "2026-09-02",
-     "original_views": 94870,
-     "spec": "r2_ruerup.json",
-     "clip": "IMG_1989.MOV",
-     "clip_start": 2.7,
-     "persons": 0,
-     "keyword": "PENSION",
-     "hook_old": "Most expats only know two ways to deal with taxes: pay them or complain (Finanzamt pays up to 42–45 % of your retirement savings)",
-     "hook": "High earner? The tax office pays 42% of your pension savings 🇩🇪",
-     "hook_score": 75,
-     "metricool_uuid": "-1749023431608088436",
-     "sound": "5213434452215987 Tinsel and Memories (Reels Sound - Photo Dump)",
-     "audioType": "music"
-    }
-   ],
-   "note": "16.11.: Gehalts-Perzentile 16:00 4.583 Aufrufe (Metricool, in der App lt. Kashish > 5.000), 2 Kommentare, 4 Shares → Kashish soll mit Followern teilen (neue Regel 16.11.)."
-  },
-  {
-   "date": "2026-11-16",
-   "topic": "Recycling: Vermögen nach Alter (STRATEGY) + Gehalt nach Bundesland (HOME)",
-   "keyword": "STRATEGY / HOME",
-   "evaluate_after": "2026-11-18T16:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-16_recycling",
-   "sources": [
-    "IW-Kurzbericht 59/2025 (09.07.2025) auf Basis Bundesbank PHF 2023: Median Nettovermögen Haushalte < 35 J. 17.300 €, 55–64 J. 241.100 €",
-    "Bundesbank PHF 2023 (Pressegespräch / Monatsbericht 04/2025): Median alle Haushalte 103.200 € nominal",
-    "BA Presseinfo 27 (20.07.2026): Median Bruttomonatsentgelt Vollzeit 31.12.2025: DE 4.217 €, HH 4.768, BW 4.546, HE 4.530, ST 3.563, TH 3.508, MV 3.497",
-    "BIAJ-Tabelle 21.07.2026 (BA Entgeltstatistik 31.12.2025, Arbeitsort): Erlangen 6.083, Wolfsburg 5.775, München 5.600, Stuttgart 5.551, Frankfurt 5.469, Hamburg 4.768, Berlin 4.459, Leipzig 4.026, Erfurt 3.763 €"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – table_hook 'Find your age'",
-     "original_url": "https://www.instagram.com/reel/DdB8S5atA-Y/",
-     "original_date": "2026-09-08",
-     "original_views": 47619,
-     "spec": "r1_wealth.json",
-     "clip": "3e0890b3.mp4 (4,15 s) + IMG_0570.MOV (4,0 s)",
-     "persons": 0,
-     "keyword": "STRATEGY",
-     "hook_old": "Be honest – are you ahead or behind? (Under 35: €17,300)",
-     "hook": "Half of under-35s in Germany have less than €17,300 💰",
-     "hook_score": 74,
-     "metricool_uuid": "-3672778826494030330",
-     "sound": "2603949126473975 Dark (Slowed) – Tony Dark Eyes",
-     "audioType": "music",
-     "result": {
-      "views": 2294,
-      "reach": 1177,
-      "view_rate_3s": 51.7,
-      "comments": 0,
-      "saves": 0,
-      "shares": 0,
-      "as_of": "2026-11-19 08:15"
-     }
+      "date": "2026-11-27",
+      "topic": "Recycling: Kredit abbezahlen India vs. Germany – Investoren behalten den Kredit (STRATEGY) + €2.500 netto aufteilen (CALL/Versicherungs-Check)",
+      "keyword": "STRATEGY / CALL",
+      "evaluate_after": "2026-11-30T16:30",
+      "status": "abgeschlossen (16:00 teilen_empfohlen 29.11., 16:30 kein_gewinner 30.11.)",
+      "specs": "specs/2026-11-27_recycling",
+      "sources": [
+        "Dr. Klein Bauzinsen (Stand 26.11.2026): 10 J. ~3,88 % → €100.000 Sondertilgung spart ~€3.880 Zinsen/Jahr",
+        "Destatis PM Okt. 2026: Inflation 2,8 % (Beispiel mit 2,5 %/J.: €300.000 → real ~€234.360 nach 10 J., Python)",
+        "§9 Abs. 1 Nr. 1 EStG: Schuldzinsen bei Vermietung = Werbungskosten; Eigennutzung nicht absetzbar",
+        "Budget-Aufteilung = Beispiel (Summe per Python geprüft: 1.000+200+150+150+350+650 = 2.500)"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – Blöcke (Hook rot, 4 weiße Punkte, rote Expat-Zeile, Stichwort)",
+          "original_url": "None (Original 23.07.2026 09:07 UTC, 11.145 Aufrufe)",
+          "hook": "In India you pay off your loan fast 🇮🇳 In Germany, smart investors keep it – the SECRET 🇩🇪",
+          "clip": "IMG_6518.MOV start 0.3 (Villen-Straße, keine Person)",
+          "metricool_uuid": "-932881005363705288",
+          "sound": "1220205582894644 Sheesh – Sugartapes",
+          "audioType": "music",
+          "result": {
+            "views": 6611,
+            "reach": 2854,
+            "view_rate_3s": 53.3,
+            "comments": 0,
+            "saves": 20,
+            "shares": 19,
+            "as_of": "2026-11-29 08:15",
+            "median_normal_reels": 4372
+          },
+          "status": "teilen_empfohlen",
+          "teilen_empfohlen": "2026-11-29"
+        },
+        {
+          "time": "16:30",
+          "format": "Recycling – Liste 6 Posten (Hook rot, 6 weiße Zeilen, rote Expat-Zeile, Stichwort)",
+          "original_url": "None (Original 21.05.2026 09:56 UTC, 10.228 Aufrufe)",
+          "hook": "Earning €2,500 net in Germany? Split it like this before it's GONE 🇩🇪",
+          "clip": "IMG_7878.MOV start 4.5 (Dachboden, keine Person)",
+          "metricool_uuid": "6946829031622921933",
+          "sound": "503254218286065 Last Summer – Giulio Cercato",
+          "audioType": "music",
+          "result": {
+            "views": 2676,
+            "reach": 1380,
+            "view_rate_3s": 50.6,
+            "comments": 2,
+            "saves": 5,
+            "shares": 3,
+            "as_of": "2026-11-30 08:10",
+            "median_normal_reels": 4210
+          },
+          "status": "kein_gewinner"
+        }
+      ]
     },
     {
-     "time": "16:30",
-     "format": "Recycling – table_hook 'Find your city' (v3: Städte statt Bundesländer, Wunsch Kashish)",
-     "original_url": "https://www.instagram.com/reel/Db0wDOqMHgY/",
-     "original_date": "2026-08-09",
-     "original_views": 39206,
-     "spec": "r2_states.json",
-     "clip": "IMG_8776.mov (3,9 s) + IMG_8769.MOV (4,4 s)",
-     "persons": 0,
-     "keyword": "HOME",
-     "hook_old": "Average gross salary by German state (BW €4,356 / MV €3,204)",
-     "hook": "Same country, other city: up to €2,057 more salary a month 🇩🇪",
-     "hook_score": 77,
-     "metricool_uuid": "8233412776494711923",
-     "sound": "2488847887958999 Euphoria – Giulio Cercato",
-     "audioType": "music",
-     "result": {
-      "views": 3048,
-      "reach": 1480,
-      "view_rate_3s": 55.5,
-      "comments": 0,
-      "saves": 1,
-      "shares": 3,
-      "as_of": "2026-11-19 08:15"
-     }
-    }
-   ],
-   "note": "16.11. ~08:55 auf v2 umgebaut (Feedback Kashish: schwer verständlich) – Fachwörter raus (median, net wealth, own), Tabellen-Spalte 'Half have less than', Bundesländer auf Englisch, Expat-Zeile mit klarem Bezug zum Stichwort ('Higher salary = bigger home loan'). Metricool-Posts per update ersetzt (uuids unverändert). ~09:05 Reel 16:30 auf Städte umgebaut (Kashish: 'du kannst doch viel mehr Städte vergleichen'): 7 Städte im Bild, 23 Städte in der Caption, Expat-Zeile aus Platzgründen nur in der Caption. 17.11. Prüfung (~16 h): 2.189 / 2.250 Aufrufe < Median 5.297 (normale Reels 20.10.–16.11.) → läuft weiter, 72-h-Grenze 19.11. 16:00/16:30. 18.11. Prüfung (~40 h): 2.241 / 2.950 Aufrufe < Median 5.797 (normale Reels 21.10.–17.11., 57 Reels) → läuft, 72-h-Grenze 19.11. | 19.11. Prüfung (~65 h): 2.294 / 3.048 Aufrufe = 0,39× / 0,52× Median 5.908 (normale Reels 22.10.–18.11., 59 Reels); Zuwachs seit 18.11. nur +53 / +98 → Median bis 72 h unerreichbar → kein_gewinner, Learning in WORKFLOW.md."
-  },
-  {
-   "date": "2026-11-17",
-   "topic": "Recycling: €100K brutto → Netto (TAX) + EU-Bargeldobergrenze 2027 (HOME)",
-   "keyword": "TAX / HOME",
-   "evaluate_after": "2026-11-20T16:30",
-   "status": "teilen_empfohlen",
-   "specs": "specs/2026-11-17_recycling",
-   "sources": [
-    "§32a EStG ab VZ 2026 (gesetze-im-internet.de): Zonen 12.348/17.799/69.878/277.825; eigene Python-Rechnung: zvE 81.866 €, ESt 23.248 €, Soli 345 € (Freigrenze 20.350, Milderungszone), RV 9,3 %, AV 1,3 %, KV 8,75 % + PV 2,4 % bis BBG 69.750 € → Netto 58.030 € (Online-Rechner nettocalc/brutto-netto-rechner.digital zeigen 56.2–56.9k, u. a. Soli ohne Milderungszone)",
-    "finanz.de News Bargeld-Grenze 2027: €10.000 für Unternehmen ab 10.07.2027 (VO (EU) 2024/1624), Identifizierung ab €3.000, privat ohne Obergrenze, Immobilien bar verboten seit 04/2023"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – table_hook 'Where the other €42K goes'",
-     "original_url": "https://www.instagram.com/reel/DcbPyvZNx7c/",
-     "original_date": "2026-08-24",
-     "original_views": 36970,
-     "spec": "r1_net.json",
-     "clip": "IMG_2858.mov 4,6–6,0 s + IMG_2355.MOV 4,4–6,6 s (je 0,7× verlangsamt)",
-     "persons": 0,
-     "keyword": "TAX",
-     "hook_old": "I wish more people knew this before negotiating their salary in Germany (Out of €100K gross, you keep roughly €58K)",
-     "hook": "€100K salary? Only about €58K reaches your account 🇩🇪",
-     "hook_score": 82,
-     "metricool_uuid": "6809376162051408770",
-     "sound": "262842866768900 Bling (Reels Sound - Listicle)",
-     "audioType": "music",
-     "result": {
-      "views": 2037,
-      "reach": 1115,
-      "view_rate_3s": 48.6,
-      "comments": 0,
-      "saves": 0,
-      "shares": 0,
-      "as_of": "2026-11-20 08:15"
-     },
-     "status": "kein_gewinner"
+      "date": "2026-11-28",
+      "topic": "Recycling: Beste Städte für Inder 2010 vs 2026 – Gehalt vs. Community, Miete Munich vs Berlin (HOME)",
+      "keyword": "HOME",
+      "evaluate_after": "2026-12-01T16:00",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-11-28_recycling",
+      "sources": [
+        "GREIX-Mietpreisindex (IfW Kiel) Q2 2026 via dpa (22.07.2026): 75 m², Angebotsmiete kalt – München €1.778, Frankfurt €1.335, Hamburg €1.238, Berlin €1.148, Leipzig €788; Differenz München–Berlin €630/Monat = €7.560/Jahr (Python)"
+      ],
+      "note": "Nur 1 Trial: kein zweiter recycelbarer Hit ≥ 10k frei (alle übrigen < 6 Wochen inhaltlich gepostet, abgelaufen oder nicht belegbar). 16:30 frei.",
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling – Blöcke split 1 (Hook rot oben, 3 weiße Zeilen + rote Expat-Zeile + Stichwort)",
+          "original_date": "2026-04-02",
+          "original_url": "None (Original 02.04.2026 13:29 UTC, 16.534 Aufrufe)",
+          "original_hook": "Your friend in 2010: “Move to Ingolstadt. Great job, good pay.” You in 2026: “Where’s Ingolstadt?”",
+          "hook": "Great pay in Germany – but LONELY every weekend? 🇩🇪",
+          "hook_score": "#13 Before/After → 70 STRONG (LENGTH 90, SPEC 60, STAKES 80, FRONT 80, ADDR 75)",
+          "clip": "IMG_6328.MOV start 2.0 (1 Person, Mann mit Laptoptasche allein auf Straße)",
+          "metricool_uuid": "2744801347680881215",
+          "sound": "1351750949663964 Showcase – Shanice",
+          "audioType": "music",
+          "status": "kein_gewinner",
+          "result": {
+            "views": 2484,
+            "reach": 1249,
+            "view_rate_3s": 55.3,
+            "comments": 0,
+            "saves": 1,
+            "shares": 1,
+            "as_of": "2026-12-01 08:10",
+            "median_normal_reels": 4312
+          },
+          "teilen_empfohlen": null
+        }
+      ]
     },
     {
-     "time": "16:30",
-     "format": "Recycling – News-Blöcke (rotes Banner + 3 Punkte + Expat-Zeile)",
-     "original_url": "https://www.instagram.com/reel/DbdJ5O1tJkM/",
-     "original_date": "2026-07-31",
-     "original_views": 26029,
-     "spec": "r2_cash.json",
-     "clip": "IMG_7874.mov (0,3 s)",
-     "persons": 1,
-     "keyword": "HOME",
-     "hook_old": "From 10 July 2027, new EU rules kick in — and most people in Germany have no idea.",
-     "hook": "🚨 Paying cash in Germany? From July 2027, max €10,000",
-     "hook_score": 78,
-     "metricool_uuid": "531085808794158600",
-     "sound": "5213434452215987 Tinsel and Memories (Reels Sound - Photo Dump)",
-     "audioType": "music",
-     "result": {
-      "views": 11356,
-      "reach": 4816,
-      "view_rate_3s": 64.1,
-      "comments": 2,
-      "saves": 14,
-      "shares": 8,
-      "as_of": "2026-11-20 08:15"
-     },
-     "status": "teilen_empfohlen"
-    }
-   ],
-   "note": "18.11. Prüfung (~16 h): 1.331 / 4.110 Aufrufe (16:30 Bargeld: 3-s-Rate 63,9 %, 3 Reaktionen) < Median 5.797 → läuft, 72-h-Grenze 20.11. | 19.11. Prüfung: 16:30 Bargeld-News 10.537 Aufrufe (3,7× Median 2.867 der letzten 2 Wochen inkl. Trials; ≥ Median normale Reels 5.797), 2 Kommentare, 14 Saves, 8 Shares, 3-s-Rate 63,9 % → Kashish soll in der App mit Followern teilen. 16:00 €100K-Netto 2.036, 0 Reaktionen → läuft bis 20.11., voraussichtlich kein_gewinner. | 20.11. Prüfung (~64 h): 16:00 €100K-Netto 2.037 Aufrufe (+1 seit 19.11.), 0 Reaktionen = 0,34× Median 5.940 (normale Reels 23.10.–19.11., 59 Reels) → Median bis 72 h unerreichbar → kein_gewinner. 16:30 Bargeld 11.356 (bereits 19.11. gemeldet, nicht erneut)."
-  },
-  {
-   "date": "2026-11-18",
-   "topic": "Recycling: Gehalt vs. Preise seit 2015 (STRATEGY) + Tilgung 1/2/3 % (HOME)",
-   "keyword": "STRATEGY / HOME",
-   "evaluate_after": "2026-11-21T16:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-18_recycling",
-   "sources": [
-    "Destatis Nominallohnindex 2015 73,9 → 2025 100 (+35 %), Reallohnindex 95,3 → 100 (+5 %), 2019 100,5 (über Stuttgarter Zeitung 'Alles wird immer teurer', 2026); Destatis PM 068 vom 27.02.2026: Reallohnindex 2025 = 100 vs 2019 = 100,5",
-    "Dr. Klein aktuelle Bauzinsen Stand 17.11.2026: 10 J. Sollzins 4,01 %, eff. 4,11 %; eigene Python-Annuitätenrechnung €350.000, Zins für Gesamtlaufzeit konstant"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – table_hook Beispiel €4.000 Schritt für Schritt (5 Zeilen)",
-     "original_url": "https://www.instagram.com/reel/DdbYDV5tjsH/",
-     "original_date": "2026-09-18",
-     "original_views": 23837,
-     "spec": "r1_prices.json",
-     "clip": "IMG_2855.MOV 0–1,85 s (0,7×) + IMG_1989.MOV 4,0–6,6 s",
-     "persons": 0,
-     "keyword": "STRATEGY",
-     "hook_old": "Prices doubled in some places. Salaries didn't.",
-     "hook": "Your salary went up. But prices went up almost as much 🇩🇪",
-     "hook_score": 92,
-     "metricool_uuid": "4353490518346122833",
-     "sound": "262842866768900 Bling (Reels Sound - Listicle)",
-     "audioType": "music",
-     "note": "Original-Behauptung 'Preise teils verdoppelt, Gehalt +34 %' nicht je Posten belegbar → nur belegte Destatis-Indizes (Gehalt +35 %, Preise +29 %, Kaufkraft +5 %).",
-     "result": {
-      "views": 2482,
-      "reach": 1318,
-      "view_rate_3s": 50.0,
-      "comments": 0,
-      "saves": 1,
-      "shares": 0,
-      "as_of": "2026-11-21 08:10"
-     }
+      "date": "2026-11-29",
+      "topic": "NEUER TEST (kein Recycling, Kashish 29.11.: 'such dir was Neues aus'): Steuer-Deadline 31.12. India vs Germany – Basisrente wie 80C (PENSION)",
+      "status": "kein_gewinner",
+      "note": "Recycling-Pool leer → Kashish: neues Thema testen. Hypothese: Das Muster des Gewinners 27.11. (India-Gewohnheit vs. Germany im roten Hook + 4 nummerierte weiße Punkte + rote Expat-Zeile, personenfreier Clip) trägt auch ein anderes Thema. Gewählt: Basisrente als Jahresend-Deadline (Themenwoche Basisrente, Kurskorrektur: 'Steuer zurück vor dem 31.12.'), Brücke über 80C/31. März, das jeder Inder kennt.",
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "NEU – India-vs-Germany-Gewohnheits-Hook (rot) + 4 nummerierte weiße Punkte + rote Expat-Zeile + Stichwort (Format des Gewinners 27.11., neues Thema)",
+          "spec": "t1_deadline.json",
+          "clip": "IMG_2859.MOV start 0.3 (Baustelle + Windräder, keine Person, avoid_heads false)",
+          "persons": 0,
+          "keyword": "PENSION",
+          "hook": "In India you save tax before 31 March 🇮🇳 In Germany your DEADLINE is 31 December 🇩🇪",
+          "hook_score": "#Kontrast India/Germany → 79 STRONG (LENGTH 80, SPEC 85, STAKES 75, FRONT 85, ADDR 85)",
+          "metricool_uuid": "1879428331648076264",
+          "sound": "5490902791025441 C'est La Vie – Jennah Bell",
+          "audioType": "music",
+          "status": "kein_gewinner",
+          "result": {
+            "views": 2467,
+            "reach": 1301,
+            "view_rate_3s": 49.4,
+            "comments": 0,
+            "saves": 2,
+            "shares": 1,
+            "as_of": "2026-12-02 08:10",
+            "median_normal_reels": 4284
+          }
+        }
+      ],
+      "keyword": "PENSION",
+      "evaluate_after": "2026-12-02T16:00",
+      "specs": "specs/2026-11-29_trial_neu",
+      "sources": [
+        "WORKFLOW.md Basisrente-Fakten 2026 (geprüft 26.11.): 100 % absetzbar bis €30.826/€61.652 abzgl. gesetzl. RV, Zahlung bis 31.12. beim Anbieter; Websuche 29.11. steuerschroeder.de Rürup-Rechner 2025/2026, lohn-info.de Basisrente",
+        "Python: €10.000 × 42 % = €4.200; Angestellter €70.000 × 18,6 % RV = €13.020 → Spielraum €17.806 ≥ €10.000",
+        "80C: ₹1,5 Lakh, Deadline 31. März (altes Steuer-Regime) – businesstoday.in 25./29.03.2026, business-standard.com"
+      ]
     },
     {
-     "time": "16:30",
-     "format": "Recycling – table_hook 'Find your EMI' (6 Zeilen)",
-     "original_url": "https://www.instagram.com/reel/DdEDn77NnGt/",
-     "original_date": "2026-09-09",
-     "original_views": 21219,
-     "spec": "r2_emi.json",
-     "clip": "IMG_1990.MOV 2,0–5,6 s (0,7×)",
-     "persons": 0,
-     "keyword": "HOME",
-     "hook_old": "I wish more people knew this before signing their mortgage in Germany (Same €350,000 loan, 3.95 %)",
-     "hook": "Lower monthly EMI sounds good. But you pay the bank €185,000 more 🇩🇪",
-     "hook_score": 92,
-     "metricool_uuid": "-6304706528385087247",
-     "sound": "622819303274042 Good Time – Alex Blue",
-     "audioType": "music",
-     "result": {
-      "views": 2025,
-      "reach": 1083,
-      "view_rate_3s": 45.9,
-      "comments": 0,
-      "saves": 1,
-      "shares": 0,
-      "as_of": "2026-11-21 08:10"
-     }
-    }
-   ],
-   "note": "18.11. ~09:00 v2 nach Feedback Kashish (Tabellen größer, Hook besser, Englisch zu schwer): 6 Tabellenzeilen ('Find your pay' / 'Find your EMI'), neue Hooks, kurze Alltagssätze; Metricool-Posts per update ersetzt (uuids gleich, audioType music). ~09:07 v3: Hooks ≥ 90 (Kashish), Metricool erneut per update ersetzt (music). ~10:50 v4: Kashish – v3-Hooks trotz 92 Punkten unverständlich → Alltagssätze, länger erlaubt; r1-Tabelle als Beispiel-Rechnung (€4.000 → €5.413, +€1.413, −€1.159 Preise, +€254 wirklich mehr), r2-Spalten 'You pay monthly / Years to pay / Extra to the bank'. | 19.11. Prüfung (~17 h): 2.264 / 1.956 Aufrufe < Median 5.908 → läuft, 72-h-Grenze 21.11. 16:00/16:30. | 20.11. Prüfung (~40 h): 2.420 / 2.025 Aufrufe (+156 / +69 in 24 h) < Median 5.940 → läuft, 72-h-Grenze 21.11.; Median praktisch unerreichbar. | 21.11. Prüfung (~64 h, 72-h-Grenze heute 16:00/16:30): 2.482 / 2.025 Aufrufe (+62 / +0 in 24 h), je 1 Save < Median 5.697 (58 normale Reels 24.10.–20.11.) → kein_gewinner (Abstand uneinholbar)."
-  },
-  {
-   "date": "2026-11-19/20",
-   "topic": "Farbtabellen (Inspo Sandeep) – Extra-Runde",
-   "keyword": "HOME/PKV/PENSION",
-   "evaluate_after": "2026-11-22T16:30",
-   "status": "abgeschlossen (19.11. 16:00 teilen_empfohlen, Rest kein_gewinner)",
-   "specs": "specs/2026-11-18_colortables",
-   "reels": [
-    {
-     "time": "19.11. 16:00",
-     "format": "Farbtabelle Miete 10 Jahre",
-     "metricool_uuid": "-6610656892305128928",
-     "sound": "2603949126473975",
-     "audioType": "music",
-     "result": {
-      "views": 6795,
-      "reach": 3284,
-      "view_rate_3s": 52.2,
-      "comments": 7,
-      "saves": 10,
-      "shares": 10,
-      "as_of": "2026-11-21 08:10"
-     },
-     "status": "teilen_empfohlen",
-     "teilen_empfohlen": "2026-11-21",
-     "hook": "You pay €1,238 rent in Hamburg. In 10 years that's €148,500 – and you own nothing 🇩🇪"
+      "date": "2026-11-30",
+      "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, nur Varianten echter Gewinner): Urlaubstage 2027 (254k/289k) → Expat-Dreh Indien-Reise",
+      "keyword": "Save/Send (allgemein, kein Stichwort)",
+      "evaluate_after": "2026-12-03T16:00",
+      "status": "teilen_empfohlen (01.12.)",
+      "specs": "specs/2026-11-30_trial",
+      "note": "Nur 1 Trial (16:00), 16:30 bleibt frei (Kurskorrektur 27.11. Punkt 5). Hypothese: Der größte eigene Gewinner (Brückentage 2027) zieht als Trial bei Nicht-Followern noch besser mit Indien-Reise-Dreh (3 Wochen Heimat für 13 Urlaubstage) – Lifestyle-Geld-Thema, das fast jeden Expat betrifft, Dezember = Urlaubsplanung.",
+      "sources": [
+        "Feiertage 2027 per Python (dateutil.easter): Neujahr Fr 01.01., Karfreitag 26.03., Ostermontag 29.03., 1. Mai Sa, Himmelfahrt Do 06.05., Pfingstmontag 17.05., Fronleichnam 27.05. (nur einige Länder), 25./26.12. Sa/So, 01.01.2028 Sa; Heilige Drei Könige 06.01. nur BW/BY/ST",
+        "Zählung Werktage ohne Feiertage (Python): 01.–23.05. 13/23, 20.03.–04.04. 8/16, 01.–10.01. 5/10, 25.12.–02.01.2028 5/9",
+        "Original-Hit 01.11.2026 15:29 UTC Repost 254.007 Aufrufe (Original 18.08. DcLiZs_gbPo 288.838): „30 vacation days → up to 62 days off in 2027“ – Hinweis: 62 zählt 22./23.05. doppelt, korrekt 60"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Gewinner-Variante – Blöcke (Hook rot oben, 3 weiße Datums-Zeilen, rote Expat-Zeile, 2 gelbe CTA-Zeilen Save/Send)",
+          "original_url": "https://www.instagram.com/reel/DfNDc8eNan9/",
+          "original_date": "2026-11-01",
+          "original_views": 254007,
+          "hook_old": "30 vacation days → up to 62 days off in 2027 🇩🇪✈️",
+          "hook": "Visiting India in 2027? 🇮🇳 HIDDEN German trick: 23 days off for 13 leave days 🇩🇪",
+          "hook_score": "#10 If This → 78 STRONG (LENGTH 80, SPEC 95, STAKES 70, FRONT 90, ADDR 85); verworfen: #13 Before/After „30 vacation days in Germany = 60 days off in 2027“ 70, #4-artig „Germany gives you 10 FREE days“ 77 (irreführend: Wochenenden sind ohnehin frei)",
+          "spec": "t1_india_trip_2027.json",
+          "clip": "IMG_2355.MOV start 0.0 (Cabrio auf Alpenstraße, 1 Person fährt, Kopf unten frei)",
+          "persons": 1,
+          "keyword": "Save/Send",
+          "metricool_uuid": "4994920771899572472",
+          "sound": "503254218286065 Last Summer – Giulio Cercato",
+          "audioType": "music",
+          "status": "teilen_empfohlen",
+          "result": {
+            "views": 5768,
+            "reach": 2869,
+            "view_rate_3s": 52.1,
+            "comments": 0,
+            "saves": 13,
+            "shares": 8,
+            "as_of": "2026-12-01 08:10",
+            "median_normal_reels": 4312
+          },
+          "teilen_empfohlen": "2026-12-01",
+          "result_update": {
+            "views": 12953,
+            "reach": 6294,
+            "view_rate_3s": 52.6,
+            "comments": 1,
+            "saves": 37,
+            "shares": 36,
+            "as_of": "2026-12-02 08:10",
+            "median_normal_reels": 4284,
+            "note": "bereits teilen_empfohlen 01.12., nicht erneut gemeldet"
+          }
+        }
+      ]
     },
     {
-     "time": "19.11. 16:30",
-     "format": "Farbtabelle PKV +15%",
-     "metricool_uuid": "-669262268622877361",
-     "sound": "2488847887958999",
-     "audioType": "music",
-     "result": {
-      "views": 1916,
-      "reach": 1064,
-      "view_rate_3s": 44.8,
-      "comments": 0,
-      "saves": 0,
-      "shares": 0,
-      "as_of": "2026-11-22 08:10"
-     },
-     "status": "kein_gewinner"
+      "date": "2026-12-01",
+      "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Rente nach Indien (14.11., 84.558) – neues Bild + Hook mit 5-Jahres-Zahl",
+      "keyword": "PENSION",
+      "evaluate_after": "2026-12-04T16:00",
+      "status": "kein_gewinner",
+      "specs": "specs/2026-12-01_trial",
+      "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5). Eltern-Steuer §33a bewusst nicht gewählt: normales REEL 04.12. 11:00 ist schon §33a (Familie in Indien). 70-%-Kürzung als Hook verworfen – seit 10/2013 abgeschafft.",
+      "sources": [
+        "DRV Länderseite Indien (Stand 2026): Abkommen gilt unabhängig von Staatsangehörigkeit, Rente wird nach Indien gezahlt, Zeiten beider Länder werden zusammengerechnet",
+        "§50 SGB VI allgemeine Wartezeit 5 Jahre",
+        "ihre-vorsorge.de 15.08.2025: volle Rente im Ausland seit 10/2013"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Recycling/Gewinner-Variante – Blöcke (Hook rot, 2 weiße Checkpunkte, rote Expat-Zeile, 2 gelbe Stichwort-Blöcke)",
+          "original_date": "2026-11-14",
+          "original_url": "None (14.11. 09:05 UTC, 84.558 Aufrufe; 2. Version 16.11. 13:30 Liste)",
+          "original_views": 84558,
+          "hook_old": "Planning to move back to India one day? Your German pension doesn't stay behind.",
+          "hook": "Moving back to India one day? 🇮🇳 HIDDEN rule: 5 years in Germany = pension for life 🇩🇪",
+          "hook_score": "#10 If This → 82 STRONG (LENGTH 80, SPEC 85, STAKES 80, FRONT 85, ADDR 85); verworfen: #20 Permission „Leaving Germany for India? Your pension is NOT lost“ 76, #3 Nobody tells you … 68",
+          "spec": "t1_pension_india.json",
+          "clip": "IMG_6328.MOV start 0.0 (Mann mit Laptoptasche steht vor Villa, Kopf oben frei)",
+          "persons": 1,
+          "metricool_uuid": "-937987937873605212",
+          "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "status": "kein_gewinner",
+          "result": {
+            "views": 2643,
+            "reach": 1298,
+            "view_rate_3s": 55.0,
+            "comments": 0,
+            "saves": 3,
+            "shares": 0,
+            "as_of": "2026-12-02 08:10",
+            "median_normal_reels": 4284
+          },
+          "result_update": {
+            "views": 2915,
+            "reach": 1406,
+            "view_rate_3s": 56.6,
+            "comments": 0,
+            "saves": 3,
+            "shares": 0,
+            "as_of": "2026-12-03 08:10",
+            "median_normal_reels": 4174,
+            "note": "unter Median, 72-h-Grenze 04.12. 16:00"
+          },
+          "result_final": {
+            "views": 2986,
+            "reach": 1433,
+            "view_rate_3s": 56.7,
+            "comments": 2,
+            "saves": 3,
+            "shares": 0,
+            "as_of": "2026-12-04 08:10",
+            "median_normal_reels": 4201,
+            "note": "~64 h, 72-h-Grenze heute 16:00, 0,71× Median"
+          }
+        }
+      ]
     },
     {
-     "time": "20.11. 16:00",
-     "format": "Farbtabelle Kinder-Rente",
-     "metricool_uuid": "-3378893037468038946",
-     "sound": "5490902791025441",
-     "audioType": "music",
-     "sound_name": "C'est La Vie – Jennah Bell",
-     "result": {
-      "views": 2370,
-      "reach": 1356,
-      "view_rate_3s": 43.8,
-      "comments": 0,
-      "saves": 10,
-      "shares": 8,
-      "as_of": "2026-11-23 08:10"
-     },
-     "status": "kein_gewinner"
+      "date": "2026-12-02",
+      "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen): 'November: 7 Geld-Änderungen' (25.10., 50.005 Aufrufe) → 5 Geld-Änderungen ab 1. Januar 2027, stärkster Punkt AVD-Zulage zuletzt",
+      "keyword": "AVD",
+      "evaluate_after": "2026-12-05T16:00",
+      "status": "teilen_empfohlen (03.12.)",
+      "specs": "specs/2026-12-02_trial",
+      "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5). Hypothese: Monats-Änderungen-Format (Juli 117k, Sep 90k, Nov 50k) trägt als Jahreswechsel-Version bei Nicht-Followern; Dezember = alle suchen 'was ändert sich 2027'. Ehegattenschaukel (frühestens 17.12.), §33a (REEL 04.12.), doppelte Haushaltsführung (27.11., zu frisch) bewusst nicht gewählt.",
+      "sources": [
+        "Mindestlohn €13,90 → €14,60 ab 01.01.2027, Minijob €603 → €633 (finanz.de 'Was ändert sich 2027', 29.11.2026; dpa-AFX/ariva 01.12.2026)",
+        "Deutschlandticket €66,80 ab 01/2027 (zdfheute, ADAC)",
+        "Kindergeld €259 → €267 und Grundfreibetrag €12.564 = geplant, noch nicht beschlossen (finanz.de 29.11.2026, dpa-AFX 01.12.2026) → im Bild 'planned'",
+        "Altersvorsorgedepot Start 01.01.2027, Bundesrat-Zustimmung Mai 2026 (otto-schmidt.de 11.05.2026); Grundzulage 50 ct/€ bis €360 + 25 ct/€ bis €1.800 = max. €540 (Python: 180+360), Kinderzulage €300 ab €25/Monat (dpa-AFX 01.12.2026)"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Gewinner-Variante News – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote Expat-Zeile, 2 gelbe Stichwort-Blöcke)",
+          "original_date": "2026-10-25",
+          "original_url": "None (25.10.2026 16:28 UTC, 50.005 Aufrufe, 151 Saves, 107 Kommentare)",
+          "original_views": 50005,
+          "hook_old": "POV: It's November in Germany and 7 money changes just hit your wallet 👇",
+          "hook": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
+          "hook_score": "#19 Deadline → 77 STRONG (LENGTH 70, SPEC 95, STAKES 75, FRONT 85, ADDR 85); verworfen: #14 Callout 'Indians in Germany … #4 = €540 FREE MONEY' 75, POV-Umformulierung des Originals 67",
+          "spec": "t1_january_2027.json",
+          "clip": "IMG_1990.MOV start 0.5 (Hausfassade/Straße, keine Person)",
+          "persons": 0,
+          "metricool_uuid": "4733047825747823245",
+          "sound": "1220205582894644 Sheesh – Sugartapes",
+          "audioType": "music",
+          "status": "teilen_empfohlen",
+          "teilen_empfohlen": "2026-12-03",
+          "result": {
+            "views": 48877,
+            "reach": 19595,
+            "view_rate_3s": 54.2,
+            "comments": 8,
+            "saves": 41,
+            "shares": 55,
+            "as_of": "2026-12-03 08:10",
+            "median_normal_reels": 4174,
+            "url": "https://www.instagram.com/reel/Dgc2QlhmYR5/"
+          },
+          "result_update": {
+            "views": 130604,
+            "reach": 52619,
+            "comments": 53,
+            "saves": 124,
+            "shares": 180,
+            "as_of": "2026-12-04 08:10",
+            "note": "nicht erneut gemeldet"
+          }
+        }
+      ]
     },
     {
-     "time": "20.11. 16:30",
-     "format": "Farbtabelle Gehalt→Kredit",
-     "metricool_uuid": "2351670009418105996",
-     "sound": "1220205582894644",
-     "audioType": "music",
-     "sound_name": "Sheesh – Sugartapes",
-     "result": {
-      "views": 2648,
-      "reach": 1390,
-      "view_rate_3s": 44.3,
-      "comments": 0,
-      "saves": 4,
-      "shares": 0,
-      "as_of": "2026-11-23 08:10"
-     },
-     "status": "kein_gewinner"
-    }
-   ],
-   "note": "19.11.: Slots 19.11./20.11. 16:00/16:30 damit belegt → an diesen Tagen kein Recycling (max. 2 Trials/Tag, Kashish 18.11.); alle 4 audioType music geprüft. | 20.11. Prüfung (~16 h): 19.11. 16:00 Miete 10 J. 3.518 Aufrufe, 5 Kommentare, 3 Saves, 3 Shares (bestes Kommentar-Trial bisher) · 16:30 PKV +15 % 720, 0 Reaktionen, 3-s-Rate 38,3 % – beide < Median 5.940 → läuft bis 22.11. Sounds 20.11. laut Metricool (getScheduledPosts 20.11.): C'est La Vie / Sheesh, audioType music. 20.11. kein Recycling (Slots belegt). | 21.11. Prüfung: Median 5.697. 19.11. 16:00 Miete 10 J. 6.795 Aufrufe, 7 Kommentare, 10 Saves, 10 Shares → ABGEGANGEN, Kashish per Push + Nachricht 21.11. ~08:10 gebeten, es ‚mit Followern teilen‘ (teilen_empfohlen). 19.11. 16:30 PKV 1.908 (0 Reaktionen), 20.11. 16:00 Kinder-Rente 1.409 (2 Saves, 3 Shares), 20.11. 16:30 Gehalt→Kredit 2.257 (4 Saves) → laufen weiter (72 h: 22.11./23.11.). | 22.11. Prüfung: Median normale Reels 25.10.–21.11. = 5.246 (61 Reels). 19.11. 16:30 PKV +15 % 1.916 Aufrufe (+8 in 24 h), 0 Reaktionen, ~64 h → Median bis 72 h unerreichbar → kein_gewinner. 20.11. 16:00 Kinder-Rente 2.253 (10 Saves, 8 Shares) · 20.11. 16:30 Gehalt→Kredit 2.532 (4 Saves) < Median → laufen bis 23.11. 16:00/16:30."
-  },
-  {
-   "date": "2026-11-21",
-   "topic": "Recycling: Autokredit → weniger Baufinanzierung (HOME) + Mietkaution/Mietrechtsschutz (CALL)",
-   "keyword": "HOME / CALL",
-   "evaluate_after": "2026-11-24T16:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-21_recycling",
-   "sources": [
-    "Dr. Klein aktuelle Bauzinsen, Stand 21.11.2026: 10 J. Sollzins 4,01 %, eff. 4,11 % (Bestzins); eigene Rechnung €600×12 ÷ (4,01 % + 2 % Tilgung) = €119.800",
-    "RVG/GKG-Tabellen seit 01.06.2025 (KostBRÄG 2025, steuerschroeder.de Rechtsstand 01.07.2026, aequifin.com): Streitwert bis €3.000 RVG 1,0 = €235,50, GKG 1,0 = €125,50 → je Anwalt (1,3+1,2+€20, 19 % USt) €724,41, Gericht 3,0 = €376,50, Kostenrisiko bei Verlust €1.825,32",
-    "test.de Rechtsschutzversicherung im Vergleich (16.06.2026): Mietrechtsschutz allein für Mieter um die €100/Jahr; Wartezeit meist 3 Monate; bestehender Streit nicht versichert (auch transparent-beraten.de 20.10.2026, verivox)"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – Blöcke (Hook rot + 3 weiße Punkte + rote Expat-Zeile, Stichwort unten, split 5)",
-     "original_url": "https://www.instagram.com/reel/DblGffAswT8/",
-     "original_date": "2026-08-03",
-     "original_views": 15836,
-     "spec": "r1_carloan.json",
-     "clip": "IMG_9380.MOV ab 2,3 s (Mann geht zum Auto, Rückenansicht)",
-     "persons": 1,
-     "keyword": "HOME",
-     "hook_old": "Nobody in Germany stayed a renter because of a €5 coffee. But a €40k car loan?",
-     "hook": "Buying a car on EMI in Germany? The HIDDEN cost: €120,000 less home loan 🇩🇪",
-     "hook_score": 77,
-     "metricool_uuid": "8919141065126857256",
-     "sound": "851305135953613 Dale – Giulio Cercato",
-     "audioType": "music",
-     "note": "Zahl geprüft: 4,01 % + 2 % → €119.800 ≈ €120.000 (Original-Zahl bleibt).",
-     "result": {
-      "views": 2187,
-      "reach": 1041,
-      "view_rate_3s": 50.9,
-      "comments": 0,
-      "saves": 0,
-      "shares": 0,
-      "as_of": "2026-11-24 08:05"
-     },
-     "status": "kein_gewinner"
+      "date": "2026-12-03",
+      "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen, Muster 37): neues Änderungs-Paket ab 1. Januar 2027 für Inder in Deutschland – Blue-Card-Grenzen, Minijob Ehepartner, PKV-Grenze, AVD-Kinderzulage €300 als #5",
+      "keyword": "AVD",
+      "evaluate_after": "2026-12-06T16:00",
+      "status": "teilen_empfohlen (04.12.)",
+      "specs": "specs/2026-12-03_trial",
+      "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5). Hypothese: Das Format des Trial-Hits 02.12. (48.877) trägt mit neuem Inhalt für eine konkrete Gruppe (Indians in Germany, Blue Card) und Familien-Haken (#5 pro Kind, Kids in India = kein Bonus). Achtung: normales REEL 03.12. 11:00 (Dezember-Poster) nennt ebenfalls die Blue-Card-Grenze – Überschneidung 1 Punkt. Kindergeld €267/Grundfreibetrag bewusst weggelassen (nur geplant).",
+      "sources": [
+        "Bundesrat 20.11.2026 SV-Rechengrößen 2027 (Deutsche Rentenversicherung): BBG RV €8.850/Monat, VPG €84.150",
+        "Blue Card §18g AufenthG: 50 % bzw. 45,3 % der BBG RV → €53.100 / €48.108,60 (Python; 2026: €50.700 / €45.934,20)",
+        "Minijob-Grenze = Mindestlohn €14,60 × 130 / 3 → €633 (2026: €603, Python)",
+        "AVD-Kinderzulage bis €300/Kind/Jahr ab Beitragsjahr 2027, voll ab €300 Eigenbeitrag, nur mit Kindergeld-Festsetzung (vr.de, Rechtsstand 08/2026)"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Gewinner-Variante News – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote Expat-Zeile, 2 gelbe Stichwort-Blöcke)",
+          "original_date": "2026-10-25",
+          "original_url": "None (25.10.2026 16:28 UTC, 50.005 Aufrufe) + Trial-Hit 02.12. https://www.instagram.com/reel/Dgc2QlhmYR5/ (48.877)",
+          "original_views": 50005,
+          "hook_old": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
+          "hook": "Indians in Germany 🇮🇳: 5 money changes from 1 January 2027 – #5 is a €300 BONUS per child",
+          "hook_score": "#19 Deadline + #14 Callout → 76 STRONG (LENGTH 65, SPEC 95, STAKES 75, FRONT 85, ADDR 95); verworfen: 'Blue Card holders … you need €53,100 – #5 €300' 74 (zwei Zahlen, Hook-Regel 4), '1 January 2027 … 5 changes for Indians' 73 (fast wortgleich mit 02.12.)",
+          "spec": "t1_indians_2027.json",
+          "clip": "IMG_2855.MOV start 1.3 (Wohnblock/Baustelle, keine Person)",
+          "persons": 0,
+          "metricool_uuid": "-7434026178601006741",
+          "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
+          "audioType": "music",
+          "status": "teilen_empfohlen",
+          "teilen_empfohlen": "2026-12-04",
+          "result": {
+            "views": 21304,
+            "reach": 8836,
+            "view_rate_3s": 57.9,
+            "comments": 0,
+            "saves": 26,
+            "shares": 33,
+            "as_of": "2026-12-04 08:10",
+            "median_normal_reels": 4201,
+            "factor": 5.1
+          }
+        }
+      ]
     },
     {
-     "time": "16:30",
-     "format": "Recycling – Blöcke (Hook rot oben, 3 weiße Punkte + rote Expat-Zeile + Stichwort unten)",
-     "original_url": "https://www.instagram.com/reel/DdEQawKN1jW/",
-     "original_date": "2026-09-09",
-     "original_views": 10633,
-     "spec": "r2_legal.json",
-     "clip": "IMG_8776.mov ab 1,1 s (Mann zeigt auf Mietshaus, dann Fassade)",
-     "persons": 1,
-     "keyword": "CALL",
-     "hook_old": "I wish more people knew this before signing their rental contract in Germany (landlord keeps €2,400 deposit, lawyer €1,500+)",
-     "hook": "Landlord in Germany keeps your €2,400 deposit? BRUTAL truth: a lawyer costs extra 🇩🇪",
-     "hook_score": 75,
-     "metricool_uuid": "-5680083683169450218",
-     "sound": "1351750949663964 Showcase – Shanice",
-     "audioType": "music",
-     "note": "Original 'lawyer €1,500+' und 'from ~€10/month' aktualisiert: Kostenrisiko bei Verlust ≈ €1.825 (RVG/GKG 2025), Mietrechtsschutz ≈ €100/Jahr (test.de 2026); 'most expats give up' (unbelegt) weggelassen.",
-     "result": {
-      "views": 2304,
-      "reach": 1226,
-      "view_rate_3s": 60.2,
-      "comments": 0,
-      "saves": 2,
-      "shares": 3,
-      "as_of": "2026-11-24 08:05"
-     },
-     "status": "kein_gewinner"
-    }
-   ],
-   "note": "22.11. Prüfung (~16 h): 16:00 Autokredit 1.527 Aufrufe, 0 Reaktionen, 3-s-Rate 50,1 % · 16:30 Mietkaution/Rechtsschutz 2.190, 2 Saves + 3 Shares, 59,4 % – beide < Median 5.246 (normale Reels 25.10.–21.11.) → läuft, 72-h-Grenze 24.11. | 24.11. Prüfung (~64 h, 72-h-Grenze heute): Median normale Reels 27.10.–23.11. = 4.215 (62 Reels). 16:00 Autokredit 2.187 Aufrufe, 0 Reaktionen, 3-s-Rate 50,9 % · 16:30 Mietkaution/Rechtsschutz 2.304, 2 Saves + 3 Shares, 60,2 % → beide < Median → kein_gewinner (Learning in WORKFLOW.md)."
-  },
-  {
-   "date": "2026-11-22",
-   "topic": "Recycling: ShadeMap – Garten im Winterschatten vor dem Kauf prüfen (HOME) + Bausparen – Zins heute sichern (HOME)",
-   "keyword": "HOME / HOME",
-   "evaluate_after": "2026-11-25T16:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-22_recycling",
-   "sources": [
-    "shademap.app/help (App aktiv, Schatten nach Adresse/Datum/Uhrzeit); 21.12. = Wintersonnenwende, längste Schatten",
-    "Verbraucherzentrale Wohnungsbauprämie FAQ (Stand 10.11.2025) + Finanztip (Stand 18.03.2026): 10 % auf max. €700/€1.400 → max. €70/€140 pro Jahr, zvE-Grenze €35.000/€70.000, wohnwirtschaftliche Verwendung, 7 Jahre; Abschlussgebühr meist ~1 % der Bausparsumme",
-    "finanzierung-mit-kopf.de Bauspartarif-Vergleich (geprüft 06.11.2026): Sollzins 0,45–4,25 %, Niedrigzins-Tarife ~1–2 %"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – Blöcke (Hook rot oben, 3 weiße Punkte + rote Expat-Zeile + Stichwort unten, split 1)",
-     "original_url": "https://www.instagram.com/reel/DePGHSbMDlf/",
-     "original_date": "2026-10-08",
-     "original_views": 10483,
-     "spec": "r1_shademap.json",
-     "clip": "IMG_2864.MOV ab 0,6 s (Mann kickt Ball im sonnigen Garten, lange Schatten)",
-     "persons": 1,
-     "keyword": "HOME",
-     "hook_old": "POV: You're about to buy your dream home… but nobody told you the garden is in shadow 6 months a year 😳",
-     "hook": "Your dream home in Germany has a garden. But the HIDDEN catch: no sun in winter ☀️",
-     "hook_score": 75,
-     "metricool_uuid": "8933479318440199168",
-     "sound": "503254218286065 Last Summer – Giulio Cercato",
-     "audioType": "music",
-     "note": "'6 months a year' (nicht belegbar) weggelassen; 21. Dezember = längste Schatten. Original 125 Saves.",
-     "result": {
-      "views": 587,
-      "reach": 414,
-      "view_rate_3s": 31.1,
-      "comments": 0,
-      "saves": 0,
-      "shares": 0,
-      "as_of": "2026-11-25 08:10"
-     },
-     "status": "kein_gewinner"
+      "date": "2026-12-04",
+      "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Urlaubstage-Hit (Urlaubsplanung 2027, 289k/233k; Trial 30.11. Indien-Reise 13.875) + Frist-Liste (Muster 37/38) → Resturlaub verfällt 31.12. – 5 Regeln + Weihnachts-Brückentage",
+      "keyword": "Save/Send (allgemein, kein Stichwort)",
+      "evaluate_after": "2026-12-07T16:00",
+      "status": "kein_gewinner (07.12.)",
+      "specs": "specs/2026-12-04_trial",
+      "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). Recycling-Liste: alle Hits ≥10k < 6 Wochen inhaltlich gepostet/gesperrt (Ehegattenschaukel ab 17.12., §33a = REEL heute 11:00, doppelte Haushaltsführung ab 08.01., AVD Rahul = AVD-Familie 18.11.). Hypothese: Lifestyle-Geld-Thema Urlaub (größter Gewinner) + Frist 31.12. + Indien-Reise-Haken trägt bei Nicht-Followern wie 30.11. | 07.12.: ~64 h, 3.777 Aufrufe (+30 in 48 h), Median 4.241 bis zur 72-h-Grenze (16:28) unerreichbar → kein_gewinner.",
+      "sources": [
+        "§7 Abs. 3 BUrlG (Urlaub im Kalenderjahr, Übertragung nur aus dringenden Gründen bis 31.03.), §7 Abs. 4 BUrlG (Urlaubsabgeltung)",
+        "IHK Karlsruhe 'Resturlaub zum Jahreswechsel' (15.01.2026): Verfall nur nach individuellem, rechtzeitigem Hinweis des Arbeitgebers, sonst kein Verfall; Tarif/Vertrag können abweichen",
+        "Kalender (Python): 24.12.2026 Do, 25.12. Fr, 1.1.2027 Fr, 3.1. So → 24./28./29./30./31.12. = 5 Urlaubstage → 11 freie Tage"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote 🇮🇳-Zeile, 2 gelbe Save/Send-Blöcke)",
+          "original_date": "2026-11-01 (Urlaubsplanung 2027 Repost) / Trial 2026-11-30",
+          "original_url": "None (Urlaubsplanung 2027, 288.838 / 233.424 Aufrufe) + Trial 30.11. (13.875)",
+          "original_views": 288838,
+          "hook_old": "Visiting India in 2027? 🇮🇳 HIDDEN German trick: 23 days off for 13 leave days 🇩🇪",
+          "hook": "Leave days left in Germany? 🇩🇪 DEADLINE 31 December – or they can be GONE",
+          "hook_score": "#19 Deadline → 78 STRONG (LENGTH 70, SPEC 85, STAKES 85, FRONT 90, ADDR 85); verworfen: 'Unused leave in Germany can VANISH on 31 December – unless HR forgot this' 74, 'POV: You saved leave days for India – DEADLINE 31 December' 72",
+          "spec": "t1_leave_days.json",
+          "clip": "IMG_0621.MOV start 2.0 (Alpenwiese mit Kühen, keine Person)",
+          "persons": 0,
+          "metricool_uuid": "-5593161330825802572",
+          "sound": "5490902791025441 C'est La Vie – Jennah Bell",
+          "audioType": "music",
+          "status": "kein_gewinner",
+          "result": {
+            "views": 3777,
+            "reach": 1873,
+            "view_rate_3s": 52.4,
+            "comments": 0,
+            "saves": 6,
+            "shares": 1,
+            "as_of": "2026-12-07 08:10",
+            "median_normal_reels": 4241,
+            "factor": 0.89
+          }
+        }
+      ]
     },
     {
-     "time": "16:30",
-     "format": "Recycling – Blöcke (Hook rot oben, 3 weiße Punkte + rote Expat-Zeile + Stichwort unten)",
-     "original_url": "https://www.instagram.com/reel/DdYyxjoNWaa/",
-     "original_date": "2026-09-17",
-     "original_views": 10562,
-     "spec": "r2_bausparen.json",
-     "clip": "IMG_6518.MOV ab 1,3 s (Straße mit Altbau-Villen, Schwenk, keine Person)",
-     "persons": 0,
-     "keyword": "HOME",
-     "hook_old": "The dream is the same – a home for your family. The system here is just different (Bausparen)",
-     "hook": "Buying a home in Germany in 3–8 years? Germans lock today's loan interest – their BEST-KEPT secret 🏠",
-     "hook_score": 74,
-     "metricool_uuid": "1514566292160466610",
-     "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
-     "audioType": "music",
-     "note": "Wohnungsbauprämie ergänzt (bis €140/Jahr Paare, mit Einkommensgrenze), Kosten (~1 % Gebühr) in der Caption genannt. | 22.11. ~10:05 v2 (Kashish): Zeile 'Loan interest 1–2%, fixed from day 1' + Caption (Niedrigzins-Tarife ~1–2 %, andere bis ~4 %; Quelle Tarifvergleich finanzierung-mit-kopf.de, geprüft 06.11.2026: z. B. LBS NordOst Classic20 0,95 %, BHW FI1 1,00 %, Wüstenrot Premium 1,50 %, Alte Leipziger Niedrig 1,75 %). Metricool per update ersetzt (uuid gleich, audioType music).",
-     "result": {
-      "views": 2001,
-      "reach": 1145,
-      "view_rate_3s": 42.4,
-      "comments": 0,
-      "saves": 4,
-      "shares": 6,
-      "as_of": "2026-11-25 08:10"
-     },
-     "status": "kein_gewinner"
-    }
-   ],
-   "note": "24.11. Prüfung: alle < Median 4.215 → läuft. | 25.11. Prüfung (~64 h, 72-h-Grenze heute): beide < Median 4.491 → kein_gewinner."
-  },
-  {
-   "date": "2026-11-23",
-   "topic": "Recycling: Immobilie an Kinder verkaufen statt verschenken (STRATEGY) + 5 Zeichen, dass es dir finanziell besser geht (CALL)",
-   "keyword": "STRATEGY / CALL",
-   "evaluate_after": "2026-11-26T16:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-23_recycling",
-   "sources": [
-    "§3 Nr. 6 GrEStG (Erwerb durch Verwandte in gerader Linie steuerfrei), u. a. haufe.de Weilbach-Kommentar, immobilienscout24.de 'Haus innerhalb der Familie verkaufen – Steuern', biallo.de 'Immobilie an die Kinder verkaufen'"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – Blöcke (Hook rot oben, 4 weiße Punkte + rote Expat-Zeile + Stichwort, split 1)",
-     "original_date": "2026-06-08",
-     "original_time_utc": "12:45",
-     "original_url": null,
-     "original_views": 1822210,
-     "spec": "r1_selltokids.json",
-     "clip": "IMG_6330.MOV ab 4,3 s (Mann vor weißer Villa, läuft zum Auto)",
-     "persons": 1,
-     "keyword": "STRATEGY",
-     "hook_old": "Most parents in Germany gift their property to their kids. Smart families sell it instead 👇",
-     "hook": "Own a flat in Germany? The legal LOOPHOLE: sell it to your kids – they pay €0 buying tax 🇩🇪",
-     "hook_score": 74,
-     "metricool_uuid": "3438073831103810837",
-     "sound": "851305135953613 Dale – Giulio Cercato",
-     "audioType": "music",
-     "note": "Original fehlte in recycle.json (vor 29.07.). Personenzahl im Original unbekannt; Inhalt = Verhaltens-Vergleich, kein A/B-Personen-Vergleich.",
-     "result": {
-      "views": 3091,
-      "reach": 1447,
-      "view_rate_3s": 50.8,
-      "comments": 0,
-      "saves": 1,
-      "shares": 0,
-      "as_of": "2026-11-26 08:10",
-      "median_normal_reels": 4535
-     },
-     "status": "kein_gewinner"
+      "date": "2026-12-05",
+      "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen, Muster 37): Trial-Hits 02.12. (139.882) / 03.12. (33.665) – Geld vom Staat ab 1. Januar 2027 für eine Gruppe; hier EINE neue Änderung im Detail: Frühstart-Rente €10/Monat für Kinder (Parents in Germany)",
+      "keyword": "Save/Send (allgemein, kein Stichwort – Frühstart-Depot = Wertpapier, kein eigenes Produkt)",
+      "evaluate_after": "2026-12-08T16:00",
+      "status": "teilen_empfohlen (06.12.)",
+      "specs": "specs/2026-12-05_trial",
+      "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: alle Hits ≥10k weiter < 6 Wochen inhaltlich gepostet/gesperrt (Kaufnebenkosten bis 03.01., Schulden-India 27.11., AVD Rahul ≈ AVD-Bonus-Trials 02./03.12.). Hypothese: Geld-vom-Staat-ab-Datum + breite Gruppe (Eltern) + Indien-Haken (Kind in Indien = €0) trägt wie Muster 37. Überschneidung: Frühstart war 1 Zeile im Dezember-Poster 03.12. 11:00.",
+      "sources": [
+        "brutto-zu-netto.de 28.11.2026: Bundestag 16.10., Bundesrat 20.11.2026; Start 01.01.2027; Jahrgänge 2020/2021 zuerst, 2020 rückwirkend ab 01.01.2026; €10/Monat vom 6. bis 18. Lebensjahr = max. €1.440; erster Wohnsitz in Deutschland; Standarddepot ≤1 % Kosten; kein Antrag, Anbieter beantragt, Steuer-ID nötig; ohne Vertrag legt der Bund das Geld an (Bundesbank); Auszahlung frühestens ab 65; Eltern dürfen zuzahlen",
+        "Verbraucherzentrale NRW PM 23.11.2026 (Frühstartrente beschlossen, Jahrgänge 2020/2021)"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote 🇮🇳-Zeile, 2 gelbe Save/Send-Blöcke)",
+          "original_date": "2026-12-02 / 2026-12-03 (Trials Geld-Änderungen 2027)",
+          "original_url": "None (Trial 02.12. 16:12, 139.882 Aufrufe; Trial 03.12. 16:10, 33.665)",
+          "original_views": 139882,
+          "hook_old": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
+          "hook": "Parents in Germany 🇩🇪: from 1 January the state pays your child €10 a month – FREE MONEY",
+          "hook_score": "#Callout + Geschenk → 81 STRONG (LENGTH 75, SPEC 85, STAKES 85, FRONT 85, ADDR 95); verworfen: 'Kids born 2020 or later in Germany? From January the state pays them €10 a month – FREE MONEY' 78, 'Nobody tells Indian parents in Germany: your child gets €1,440 FREE from the state' 75",
+          "spec": "t1_kids_10_euro.json",
+          "clip": "IMG_0570.MOV start 0.6 (Wohnblock/Garten von oben, keine Person)",
+          "persons": 0,
+          "metricool_uuid": "7561718729078228445",
+          "sound": "344621657711735 Dirty – Tony Dark Eyes",
+          "audioType": "music",
+          "status": "teilen_empfohlen",
+          "teilen_empfohlen": "2026-12-06",
+          "result": {
+            "views": 7790,
+            "reach": 3455,
+            "view_rate_3s": 54.5,
+            "comments": 0,
+            "saves": 19,
+            "shares": 20,
+            "as_of": "2026-12-06 08:10",
+            "median_normal_reels": 4298,
+            "factor": 1.8
+          },
+          "result_latest": {
+            "views": 22417,
+            "reach": 9557,
+            "view_rate_3s": 57.6,
+            "comments": 0,
+            "saves": 58,
+            "shares": 87,
+            "as_of": "2026-12-07 08:10"
+          }
+        }
+      ]
     },
     {
-     "time": "16:30",
-     "format": "Recycling – Liste 5 Zeichen (Hook rot oben, 5 weiße Punkte + rote Zeile + Stichwort, split 1)",
-     "original_date": "2026-07-15",
-     "original_time_utc": "09:44",
-     "original_url": null,
-     "original_views": 215492,
-     "spec": "r2_fivesigns.json",
-     "clip": "IMG_7200.MOV ab 0,8 s (schwarzer Mercedes an Straße, Mann kommt ab ~2 s rechts ins Bild)",
-     "persons": 1,
-     "keyword": "CALL",
-     "hook_old": "Five quiet signs you're actually doing better than you think. 💸",
-     "hook": "Living in Germany? 5 HIDDEN signs you're richer than you think 💸",
-     "hook_score": 71,
-     "metricool_uuid": "-2613537408027177516",
-     "sound": "344621657711735 Dirty – Tony Dark Eyes",
-     "audioType": "music",
-     "note": "Original-Caption nennt 3 Zeichen (bestellen ohne Preis, ersetzen ohne Stress, ruhig bei Rechnung); 2 ergänzt (Geld am Monatsende, erst sparen). v1 mit IMG_8768 verworfen (Liste lag über dem gesenkten Kopf) → v2 IMG_7200, Metricool update 08:17, music.",
-     "result": {
-      "views": 1557,
-      "reach": 809,
-      "view_rate_3s": 47.6,
-      "comments": 0,
-      "saves": 0,
-      "shares": 0,
-      "as_of": "2026-11-26 08:10",
-      "median_normal_reels": 4535
-     },
-     "status": "kein_gewinner"
-    }
-   ],
-   "note": "24.11. Prüfung: alle < Median 4.215 → läuft. | 25.11. Prüfung: alle < Median 4.491 → läuft."
-  },
-  {
-   "date": "2026-11-24",
-   "topic": "Recycling: 15-%-Regel Renovierung Kapitalanlage (TAX) + Ehepartner-Zuschlag GKV ab 2028 (CALL)",
-   "keyword": "TAX / CALL",
-   "evaluate_after": "2026-11-27T16:30",
-   "status": "abgeschlossen (16:00 kein_gewinner 27.11., 16:30 teilen_empfohlen 26.11.)",
-   "specs": "specs/2026-11-24_recycling",
-   "sources": [
-    "§6 Abs. 1 Nr. 1a EStG (anschaffungsnahe Herstellungskosten: >15 % der Gebäude-AK netto in 3 Jahren); BMF-Schreiben 26.01.2026 Abgrenzung Erhaltungsaufwand (kpmg.com, forvismazars.com Newsletter 2/2026); AfA §7 Abs. 4 EStG 2 % (Baujahr 1925–2022) = 50 J.; 15 % × €200.000 = €30.000 (Python)",
-    "GKV-Beitragssatzstabilisierungsgesetz, Bundestag 10.07.2026 (bundestag.de kw28-de-gkv), Zuschlag 2,5 % der beitragspflichtigen Einnahmen für familienversicherte Ehepartner ab 01.01.2028, allein vom Mitglied getragen, Ausnahmen u. a. Kind unter 12 (Entwurf: 7), Pflege, Regelaltersgrenze (rechner-hub.de 23.08.2026, ritzerfeld-partner.de 06.10.2026); 2,5 % × €5.000 = €125/Monat; Zuzahlungen 2027 €7,50–15, Zahnersatz-Festzuschuss −10 Pp."
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – Blöcke (Hook rot oben, 3 weiße Punkte als Beispielrechnung + rote Expat-Zeile + Stichwort; Zeilen auf Kopfhöhe schmal, max. 440 px)",
-     "original_url": "https://www.instagram.com/reel/DZ7YG7nMP5v/",
-     "original_date": "2026-06-23",
-     "original_views": 78386,
-     "spec": "r1_15rule.json",
-     "clip": "IMG_9990.MOV ab 1,3 s (leerer Büroraum, Mann rechts im Bild, Rückenansicht)",
-     "persons": 1,
-     "keyword": "TAX",
-     "hook_old": "The 15% rule decides whether you start saving tax tomorrow — or leave money on the table for the next 30 years.",
-     "hook": "Rental flat in Germany? The renovation TRAP: spend too much and your tax refund can take 50 years 🇩🇪",
-     "hook_score": 76,
-     "metricool_uuid": "-5098028441756282928",
-     "sound": "1220205582894644 Sheesh – Sugartapes",
-     "audioType": "music",
-     "note": "Original-Stichwort STRATEGY → TAX (Steuer-Guide). '33 to 50 years' → 'up to 50 years' (2 % AfA). Original-Clip-Personenzahl unbekannt, kein A/B-Vergleich.",
-     "result": {
-      "views": 2168,
-      "reach": 1121,
-      "view_rate_3s": 45.0,
-      "comments": 0,
-      "saves": 2,
-      "shares": 0,
-      "as_of": "2026-11-26 08:10",
-      "median_normal_reels": 4535
-     },
-     "status": "kein_gewinner",
-     "result_27_11": "~64 h: 2.181 Aufrufe, 1.123 Reichweite, 0 Kommentare, 2 Saves, 0 Shares, 3-s-Rate 45,1 % (Median 4.340)"
+      "date": "2026-12-06",
+      "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): #5 des Trial-Hits 02.12. (145.902, AVD €540) als EIN Punkt im Detail – Format des Trial-Hits 05.12. Frühstart (Gruppe + Geld vom Staat + 5 Punkte) – Altersvorsorgedepot-Zulage für Angestellte, 'Find your amount'",
+      "keyword": "AVD",
+      "evaluate_after": "2026-12-09T16:00",
+      "status": "kein_gewinner (10.12.)",
+      "specs": "specs/2026-12-06_trial",
+      "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: kein Hit ≥10k frei (Punkte-Check ab 15.12., Ehegattenschaukel ab 17.12., Kaufnebenkosten bis 03.01. – heute 13:30 als REEL). Säule Rente/Vorsorge gewählt, weil heute schon Versicherung (11:00 Haftpflicht) und Baufi (13:30 Kaufnebenkosten) laufen (Themen-Regel 05.12.: nie 2× dieselbe Säule am Tag). Kein '1. Januar'-Hook (Winkel 02./03./05.12. schon genutzt), Powerwort GIFT statt BONUS/FREE MONEY. Hypothese: Geld-vom-Staat für eine breite Gruppe (Angestellte) + Zeile zum Selbstfinden (eigene Sparrate) trägt auch mit Produkt-CTA AVD.",
+      "sources": [
+        "Grundzulage 50 ct/€ bis €360 + 25 ct/€ bis €1.800 = max. €540, Kinderzulage bis €300 (allianz.de Förderung Altersvorsorgedepot, Stand 28.07.2026; stuttgarter-zeitung.de; gegen-hartz.de) – Beträge per Python: €300→150, €600→240, €1.200→390, €1.800→540",
+        "Rückforderung Zulagen bei Wegzug außerhalb EU/EWR möglich (aktienrenterechner.de Ratgeber Auswanderung, bundesfinanzministerium.de FAQ Reform private Altersvorsorge) → in Caption vorsichtig 'can mean'"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße 'Find your amount'-Zeilen, rote 🇮🇳-Zeile, 2 gelbe Stichwort-Blöcke AVD)",
+          "original_date": "2026-12-02 / 2026-12-05 (Trials)",
+          "original_url": "None (Trial 02.12. 16:12, 145.902; Trial 05.12. 16:03, 7.790)",
+          "original_views": 145902,
+          "hook_old": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
+          "hook": "Employees in Germany 🇩🇪: the state will GIFT you up to €540 a year for your pension",
+          "hook_score": "#14 Callout + Geschenk → 81 STRONG (LENGTH 75, SPEC 85, STAKES 80, FRONT 90, ADDR 95); verworfen: 'Nobody tells Indians in Germany: the state adds up to €540 a year to your savings' (#3) 75, 'New in Germany from 2027: up to €540 a year FREE for your pension' (#19) 74 – Datum-Winkel diese Woche schon 3×",
+          "spec": "t1_avd_540.json",
+          "clip": "IMG_1989.MOV start 2.3 (Flachdach/Bäume/Himmel, keine Person)",
+          "persons": 0,
+          "metricool_uuid": "6842564055918330433",
+          "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "status": "kein_gewinner",
+          "result": {
+            "views": 2511,
+            "reach": 1466,
+            "view_rate_3s": 48.5,
+            "comments": 0,
+            "saves": 3,
+            "shares": 2,
+            "as_of": "2026-12-07 08:10",
+            "median_normal_reels": 4241,
+            "factor": 0.59
+          },
+          "result_latest": {
+            "views": 2901,
+            "reach": 1651,
+            "view_rate_3s": 49.9,
+            "comments": 0,
+            "saves": 3,
+            "shares": 3,
+            "as_of": "2026-12-09 08:15",
+            "median_normal_reels": 4311,
+            "factor": 0.67
+          },
+          "result_final": {
+            "views": 2945,
+            "reach": 1669,
+            "view_rate_3s": 50.0,
+            "comments": 0,
+            "saves": 3,
+            "shares": 3,
+            "as_of": "2026-12-10 08:10",
+            "median_normal_reels": 4334,
+            "factor": 0.68
+          }
+        }
+      ]
     },
     {
-     "time": "16:30",
-     "format": "Recycling – News-Blöcke (Hook rot + 3 weiße Punkte + rote Expat-Zeile + Stichwort)",
-     "original_url": "https://www.instagram.com/reel/DasrX3ZtK4N/",
-     "original_date": "2026-07-12",
-     "original_views": 35839,
-     "spec": "r2_spouse.json",
-     "clip": "IMG_2854.mov ab 0,8 s (Autofahrt, Fahrer von hinten links)",
-     "persons": 1,
-     "keyword": "CALL",
-     "hook_old": "They passed it on 10 July. 318 votes to 284. And almost nobody in the expat community noticed.",
-     "hook": "Husband or wife not working in Germany? From 2028 their FREE health insurance ends for many 🇩🇪",
-     "hook_score": 79,
-     "metricool_uuid": "-5492022895734339129",
-     "sound": "1351750949663964 Showcase – Shanice",
-     "audioType": "music",
-     "note": "Korrektur ggü. Original: Ausnahme Kind unter 12 (nicht 7, im Verfahren geändert). Stimmenzahl weggelassen (Quellen uneinheitlich 318/284 vs. 319/286). €6.000-Beispiel weggelassen (BBG 2028 noch offen).",
-     "result": {
-      "views": 13007,
-      "reach": 5053,
-      "view_rate_3s": 60.5,
-      "comments": 0,
-      "saves": 11,
-      "shares": 20,
-      "as_of": "2026-11-26 08:10",
-      "median_normal_reels": 4535
-     },
-     "status": "teilen_empfohlen",
-     "teilen_empfohlen": "2026-11-26"
-    }
-   ],
-   "note": "25.11. Prüfung: alle < Median 4.491 → läuft."
-  },
-  {
-   "date": "2026-11-25",
-   "topic": "Recycling: Rentenbescheid = brutto, vor KV/PV/Steuer (PENSION) + 2027-Immobilien-Hype vs. echte Änderung Systemrisikopuffer (HOME)",
-   "keyword": "PENSION / HOME",
-   "evaluate_after": "2026-11-28T16:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-25_recycling",
-   "sources": [
-    "Python-Rechnung: €3.500/Monat, Durchschnittsentgelt 2026 €51.944, Rentenwert €42,52 (ab 01.07.2026): 45 J. = 36,39 EP = €1.547 brutto; KV 7,3 % + 1,45 % Zusatz, PV 3,6 % → €1.356; ESt §32a 2026 (zvE €16.134 → €661/Jahr) → ~€1.301; 37 J. → €1.272 brutto / ~€1.104 netto",
-    "IW-Kurzbericht 23/2026 (18.03.2026): +3,1 %/Jahr nominal bis 2035, Hoch von 2022 nominal ~2027 wieder erreicht; IW-Wohnindex Q3 2026 (IW-Report 44/2026, 23.10.2026): ETW +0,3 % ggü. Vorjahr, gut 10 % unter Hoch 2022",
-    "Bundesbank/AFS: BaFin senkt sektoralen Systemrisikopuffer Wohnimmobilienkredite von 2 % auf 1 % zum 1. Mai 2025",
-    "Dr. Klein Bauzinsen Stand 25.11.2026: 10 J. Sollzins 3,97 %, eff. 4,07 % (Topzins)"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – Blöcke (Hook rot oben, 4 weiße Rechen-Zeilen + rote Expat-Zeile + Stichwort)",
-     "original_url": null,
-     "original_date": "2026-07-14",
-     "original_time_utc": "11:52",
-     "original_views": 26176,
-     "spec": "r1_pensionletter.json",
-     "clip": "IMG_0621.MOV ab 2,4 s (Alpen-Weide mit Kühen, keine Person)",
-     "persons": 0,
-     "keyword": "PENSION",
-     "hook_old": "Your Rentenbescheid shows a big number. It's a lie of omission.",
-     "hook": "Your pension letter in Germany says €1,550. HIDDEN catch: that's before tax and health insurance 🇩🇪",
-     "hook_score": 77,
-     "metricool_uuid": "-8485164015822680452",
-     "sound": "5490902791025441 C'est La Vie – Jennah Bell",
-     "audioType": "music",
-     "note": "Original-Stichwort STRATEGY → PENSION (Thema Rente). Hamburg-Miete-Vergleich weggelassen (nicht neu belegt). Original-Personenzahl unbekannt, kein A/B-Vergleich. v1 mit IMG_0162 verworfen (Text über Kopf).",
-     "result": {
-      "views": 2250,
-      "reach": 1116,
-      "view_rate_3s": 50.2,
-      "comments": 2,
-      "saves": 5,
-      "shares": 1,
-      "as_of": "2026-11-28 08:10",
-      "median_normal_reels": 4367
-     },
-     "status": "kein_gewinner"
+      "date": "2026-12-07",
+      "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Kindererziehungszeiten-Hit (08.10., 65.822 Aufrufe, 698 Shares/687 Saves, 'bis €30.000') im Format der Trial-Hits Muster 37 (Gruppe + Geld vom Staat + 5 Punkte + 🇮🇳-Zeile, Frühstart 05.12. 22.417)",
+      "keyword": "PENSION",
+      "evaluate_after": "2026-12-10T16:00",
+      "status": "läuft",
+      "specs": "specs/2026-12-07_trial",
+      "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: kein Hit ≥10k frei (Punkte-Check ab 15.12., Ehegattenschaukel ab 17.12., Kaufnebenkosten = REEL 06.12., Fallbeispiele ab 22.12., Miete=Rate ab 01.01., AVD Rahul ≈ AVD-Trial 06.12.). Säule Rente/Vorsorge, weil heute 11:00 BU (Versicherung) + 13:30 EMI-Indien (Baufi). Basisrente (REEL 03.12. + 11.12.), AVD (Trial 06.12.), bAV + Rente mit 30 (Wochenpaket 10.–13.12.) bewusst nicht gewählt. Abwägung: Farbtabelle 'Kinder-Rente' (Trial 20.11., 2.370, durchgefallen) ist 17 Tage her (< 3 Wochen) – dieses Mal anderes Format (Liste statt Rechen-Tabelle) und Original-Zahl €30.000 statt €128. Hypothese: Muster 37 (Geld vom Staat für Eltern + 5 Punkte + Indien-Haken) rettet das Thema, das als Tabelle an der 'Rechnung im Kopf' scheiterte.",
+      "sources": [
+        "Aktueller Rentenwert €42,52 ab 01.07.2026 (DRV PM 05.03.2026 'Rentenanpassung 2026: +4,24 %'; cash-online.de 'Rentenpunkt 2026')",
+        "§56 SGB VI: 36 Monate Kindererziehungszeit je Kind (Geburt ab 1992), Erziehung im Inland; Ausland nur mit Pflichtversicherung in DE unmittelbar vor Geburt; Zuordnung Mutter, gemeinsame Erklärung möglich (gesetze-im-internet.de)",
+        "§70 Abs. 2 SGB VI: 0,0833 EP/Monat = 3 EP; additiv zu eigenen Beiträgen bis BBG",
+        "Python: 3 × 42,52 = €127,56/Monat; × 12 × 20 = €30.614",
+        "Antrag V0800 (DRV-Formular Kontenklärung/Feststellung Kindererziehungszeiten)"
+      ],
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote 🇮🇳-Zeile, 2 gelbe Stichwort-Blöcke PENSION)",
+          "original_date": "2026-10-08",
+          "original_url": "https://www.instagram.com/reel/DeOz19wtvNf/",
+          "original_views": 65822,
+          "hook_old": "Original 08.10.: Kindererziehungszeiten V0800 'bis €30.000' (Wortlaut nicht gespeichert) · Trial 20.11.: 'Have kids in Germany? Each child can bring you about €128 more pension – every month 👶'",
+          "hook": "Parents in Germany 🇩🇪: each child can bring you €30,000 more pension – FREE MONEY from the state",
+          "hook_score": "#14 Callout + Geschenk → 77 STRONG (LENGTH 65, SPEC 90, STAKES 85, FRONT 90, ADDR 95); verworfen: 'Had a baby in Germany? 🇩🇪 The state adds about €128 a month to your pension – FREE MONEY' (#10) 80 – zu nah am durchgefallenen 20.11.-Hook (€128) und nur frische Eltern; 'Nobody tells parents in Germany: each child = 3 years of pension the state pays for you' (#3) 74 – '3 years of pension' braucht Vorwissen. Ziel ≥ 90 nicht erreicht, Verständlichkeit vor Punkten.",
+          "spec": "t1_kids_pension.json",
+          "clip": "IMG_8769.MOV start 0.8 (Klinker-Mehrfamilienhaus mit Hof, keine Person)",
+          "persons": 0,
+          "metricool_uuid": "385740240701637918",
+          "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
+          "audioType": "music",
+          "status": "läuft",
+          "result": {
+            "views": 2531,
+            "reach": 1394,
+            "view_rate_3s": 41.0,
+            "comments": 0,
+            "saves": 6,
+            "shares": 3,
+            "as_of": "2026-12-08 (Lauf)",
+            "median_normal_reels": 4247,
+            "factor": 0.6
+          },
+          "result_latest": {
+            "views": 3544,
+            "reach": 1818,
+            "view_rate_3s": 46.8,
+            "comments": 0,
+            "saves": 11,
+            "shares": 6,
+            "as_of": "2026-12-10 08:10",
+            "median_normal_reels": 4334,
+            "factor": 0.82
+          }
+        }
+      ]
     },
     {
-     "time": "16:30",
-     "format": "Recycling – ❌/✅-Liste (Hook rot, 3 ❌ weiß, ✅ gelb, rote Expat-Zeile, Stichwort)",
-     "original_url": null,
-     "original_date": "2026-07-07",
-     "original_time_utc": "15:16",
-     "original_views": 24636,
-     "spec": "r2_hype2027.json",
-     "clip": "IMG_7878.MOV ab 2,3 s (Dachboden, keine Person)",
-     "persons": 0,
-     "keyword": "HOME",
-     "hook_old": "3 of these 2027 headlines are hype. 1 is already law. 👇",
-     "hook": "Waiting for 2027 to buy a home in Germany? 3 claims are HYPE. 1 is real 🇩🇪",
-     "hook_score": 76,
-     "metricool_uuid": "-8745122237249994373",
-     "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
-     "audioType": "music",
-     "note": "'already law' → 'real' (Puffer = BaFin-Allgemeinverfügung, kein Gesetz). Zahlen aktualisiert: Zins ~4 % (3,97 %), IW +3 %/Jahr, Puffer 2→1 % seit 01.05.2025 (Original: 'freeing €2–2.5bn' weggelassen, nicht belegt). Stichwort STRATEGY → HOME. v1 mit IMG_6328 verworfen (Text über Gesicht).",
-     "result": {
-      "views": 3128,
-      "reach": 1447,
-      "view_rate_3s": 53.5,
-      "comments": 0,
-      "saves": 0,
-      "shares": 1,
-      "as_of": "2026-11-28 08:10",
-      "median_normal_reels": 4367
-     },
-     "status": "kein_gewinner"
+      "date": "2026-12-17",
+      "topic": "B-Roll als Trial (neuer Ablauf 09.12.): Wohneigentumsquote Länder-Ranking mit Flaggen – Muster 44 (realestate.sandeep_ 09.12. 6,4×)",
+      "keyword": "HOME",
+      "evaluate_after": "2026-12-20T16:30",
+      "status": "läuft",
+      "specs": "specs/2026-12-10_konkurrenz",
+      "sources": [
+        "Eurostat EU-SILC 2024 (Housing in Europe 2025): EU 68 %, Rumänien 94 %, Slowakei 93 %, Österreich 54 % (46 % Mieter), Deutschland 47 % (53 % Mieter)",
+        "Census of India 2011: 86,6 % der Haushalte im eigenen Haus"
+      ],
+      "reels": [
+        {
+          "time": "16:30",
+          "format": "table_hook – roter Hook, 6-Zeilen-Länder-Tabelle (Germany markiert), rote Blue-Card-Zeile, gelbes Stichwort HOME",
+          "hook": "In India 🇮🇳 almost every family owns a home. In Germany 🇩🇪? SHOCKING: not even half",
+          "spec": "k1_home_ownership.json",
+          "clip": "IMG_8769.MOV start 1.2 (Klinker-Mietshaus, keine Person)",
+          "persons": 0,
+          "metricool_uuid": "-5357174294542071944",
+          "tiktok_youtube_uuid": "5725609327635417059",
+          "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "status": "läuft"
+        }
+      ]
     }
-   ],
-   "checks": [
-    {
-     "date": "2026-11-27",
-     "median": 4340
-    }
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "topic": "Recycling: Ein Gehalt leben, eins in Mietwohnungen (Millionaire Couple, STRATEGY) + 7 Dinge für Expats, die glauben, sie können nicht kaufen (HOME)",
-   "keyword": "STRATEGY / HOME",
-   "evaluate_after": "2026-11-29T16:30",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-26_recycling",
-   "sources": [
-    "Dr. Klein Bauzinsen Stand 26.11.2026: 10 J. Topzins 3,88 % Soll / 3,98 % eff.",
-    "Eigene Python-Simulation (scratch model.py, Annahmen in Caption): €33.000/J Sparrate, Wohnung €200k +2 %/J, Miete 4,5 % brutto +2 %/J, NK 10 % aus Ersparnis, 100 % Finanzierung 3,9 % + 2 % Tilgung, €100/Monat nicht umlagefähig, 42 % Steuer, AfA 2 % auf 80 %, Puffer → 20 J.: 11 Wohnungen, Wert €3,27 Mio, Restschuld €1,66 Mio, netto €1,61 Mio (bei 1,5 %/J Wachstum €1,36 Mio). Original-€6,4 Mio/37 Wohnungen nicht belegbar → ersetzt",
-    "rechner-hub.de Grunderwerbsteuer Bundesländer (Stand 16.07.2026): BY 3,5 %, HH 5,5 %, BE 6,0 %; + ~2 % Notar/Grundbuch + 3,57 % Makler → HH €300k ≈ €33.200"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – 2 Personen (IMG_2860), Hook oben weiß, Gehalt 1/Gehalt 2, Ergebnis-Zeile, rote Expat-Zeile, Stichwort",
-     "original_url": "https://www.instagram.com/reel/Deg3pQLt-I4/",
-     "original_date": "2026-10-15",
-     "original_views": 255622,
-     "spec": "r1_onesalary.json",
-     "clip": "IMG_2860.MOV ab 2,2 s (zwei Männer am Audi, stoßen an)",
-     "persons": 2,
-     "keyword": "STRATEGY",
-     "hook_old": "He earns €3,600 net. She earns €2,750 net. Together they built €6.4 million in 20 years.",
-     "hook": "One salary to live on. The SECRET: the other builds €1.6 million in Germany 🇩🇪",
-     "hook_score": 75,
-     "metricool_uuid": "7464743088022569718",
-     "sound": "851305135953613 Dale – Giulio Cercato",
-     "audioType": "music",
-     "note": "Original He/She = 2-Personen-Vergleich → 2-Personen-Clip. Labels über Köpfen getestet (Text zu klein, letzte Zeile fiel weg) → ohne Labels, Gehälter als Zeilen. €6,4 Mio nicht belegbar → eigene Python-Beispielrechnung €1,6 Mio.",
-     "result": {
-      "views": 3234,
-      "reach": 1590,
-      "view_rate_3s": 51.9,
-      "comments": 1,
-      "saves": 3,
-      "shares": 2,
-      "as_of": "2026-11-29 08:15",
-      "median_normal_reels": 4372
-     },
-     "status": "kein_gewinner"
-    },
-    {
-     "time": "16:30",
-     "format": "Recycling – Liste 7 Punkte (Hook rot, 7 weiße Punkte, rote Expat-Zeile, Stichwort)",
-     "original_url": "https://www.instagram.com/reel/DeeUX9KtwdH/",
-     "original_date": "2026-10-14",
-     "original_views": 11663,
-     "spec": "r2_7things.json",
-     "clip": "IMG_1989.MOV ab 0,3 s (Flachdach, Bäume, keine Person)",
-     "persons": 0,
-     "keyword": "HOME",
-     "hook_old": "7 things I tell every expat who thinks they can't afford to buy 👇",
-     "hook": "Think you can't afford a home in Germany? 7 things I tell every expat. #2 is the TRAP 🇩🇪",
-     "hook_score": 73,
-     "metricool_uuid": "-6685152402818906857",
-     "sound": "344621657711735 Dirty – Tony Dark Eyes",
-     "audioType": "music",
-     "note": "Original-Personenzahl unbekannt, kein A/B-Vergleich. Bonus-Zeile (€15k → €135k/€200k) weggelassen. Kaufnebenkosten-Zahlen neu geprüft.",
-     "result": {
-      "views": 2210,
-      "reach": 1095,
-      "view_rate_3s": 48.4,
-      "comments": 0,
-      "saves": 2,
-      "shares": 1,
-      "as_of": "2026-11-29 08:15",
-      "median_normal_reels": 4372
-     },
-     "status": "kein_gewinner"
-    }
-   ],
-   "checks": [
-    {
-     "date": "2026-11-27",
-     "median": 4340
-    }
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "topic": "Recycling: Kredit abbezahlen India vs. Germany – Investoren behalten den Kredit (STRATEGY) + €2.500 netto aufteilen (CALL/Versicherungs-Check)",
-   "keyword": "STRATEGY / CALL",
-   "evaluate_after": "2026-11-30T16:30",
-   "status": "abgeschlossen (16:00 teilen_empfohlen 29.11., 16:30 kein_gewinner 30.11.)",
-   "specs": "specs/2026-11-27_recycling",
-   "sources": [
-    "Dr. Klein Bauzinsen (Stand 26.11.2026): 10 J. ~3,88 % → €100.000 Sondertilgung spart ~€3.880 Zinsen/Jahr",
-    "Destatis PM Okt. 2026: Inflation 2,8 % (Beispiel mit 2,5 %/J.: €300.000 → real ~€234.360 nach 10 J., Python)",
-    "§9 Abs. 1 Nr. 1 EStG: Schuldzinsen bei Vermietung = Werbungskosten; Eigennutzung nicht absetzbar",
-    "Budget-Aufteilung = Beispiel (Summe per Python geprüft: 1.000+200+150+150+350+650 = 2.500)"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – Blöcke (Hook rot, 4 weiße Punkte, rote Expat-Zeile, Stichwort)",
-     "original_url": "None (Original 23.07.2026 09:07 UTC, 11.145 Aufrufe)",
-     "hook": "In India you pay off your loan fast 🇮🇳 In Germany, smart investors keep it – the SECRET 🇩🇪",
-     "clip": "IMG_6518.MOV start 0.3 (Villen-Straße, keine Person)",
-     "metricool_uuid": "-932881005363705288",
-     "sound": "1220205582894644 Sheesh – Sugartapes",
-     "audioType": "music",
-     "result": {
-      "views": 6611,
-      "reach": 2854,
-      "view_rate_3s": 53.3,
-      "comments": 0,
-      "saves": 20,
-      "shares": 19,
-      "as_of": "2026-11-29 08:15",
-      "median_normal_reels": 4372
-     },
-     "status": "teilen_empfohlen",
-     "teilen_empfohlen": "2026-11-29"
-    },
-    {
-     "time": "16:30",
-     "format": "Recycling – Liste 6 Posten (Hook rot, 6 weiße Zeilen, rote Expat-Zeile, Stichwort)",
-     "original_url": "None (Original 21.05.2026 09:56 UTC, 10.228 Aufrufe)",
-     "hook": "Earning €2,500 net in Germany? Split it like this before it's GONE 🇩🇪",
-     "clip": "IMG_7878.MOV start 4.5 (Dachboden, keine Person)",
-     "metricool_uuid": "6946829031622921933",
-     "sound": "503254218286065 Last Summer – Giulio Cercato",
-     "audioType": "music",
-     "result": {
-      "views": 2676,
-      "reach": 1380,
-      "view_rate_3s": 50.6,
-      "comments": 2,
-      "saves": 5,
-      "shares": 3,
-      "as_of": "2026-11-30 08:10",
-      "median_normal_reels": 4210
-     },
-     "status": "kein_gewinner"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "topic": "Recycling: Beste Städte für Inder 2010 vs 2026 – Gehalt vs. Community, Miete Munich vs Berlin (HOME)",
-   "keyword": "HOME",
-   "evaluate_after": "2026-12-01T16:00",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-11-28_recycling",
-   "sources": [
-    "GREIX-Mietpreisindex (IfW Kiel) Q2 2026 via dpa (22.07.2026): 75 m², Angebotsmiete kalt – München €1.778, Frankfurt €1.335, Hamburg €1.238, Berlin €1.148, Leipzig €788; Differenz München–Berlin €630/Monat = €7.560/Jahr (Python)"
-   ],
-   "note": "Nur 1 Trial: kein zweiter recycelbarer Hit ≥ 10k frei (alle übrigen < 6 Wochen inhaltlich gepostet, abgelaufen oder nicht belegbar). 16:30 frei.",
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling – Blöcke split 1 (Hook rot oben, 3 weiße Zeilen + rote Expat-Zeile + Stichwort)",
-     "original_date": "2026-04-02",
-     "original_url": "None (Original 02.04.2026 13:29 UTC, 16.534 Aufrufe)",
-     "original_hook": "Your friend in 2010: “Move to Ingolstadt. Great job, good pay.” You in 2026: “Where’s Ingolstadt?”",
-     "hook": "Great pay in Germany – but LONELY every weekend? 🇩🇪",
-     "hook_score": "#13 Before/After → 70 STRONG (LENGTH 90, SPEC 60, STAKES 80, FRONT 80, ADDR 75)",
-     "clip": "IMG_6328.MOV start 2.0 (1 Person, Mann mit Laptoptasche allein auf Straße)",
-     "metricool_uuid": "2744801347680881215",
-     "sound": "1351750949663964 Showcase – Shanice",
-     "audioType": "music",
-     "status": "kein_gewinner",
-     "result": {
-      "views": 2484,
-      "reach": 1249,
-      "view_rate_3s": 55.3,
-      "comments": 0,
-      "saves": 1,
-      "shares": 1,
-      "as_of": "2026-12-01 08:10",
-      "median_normal_reels": 4312
-     },
-     "teilen_empfohlen": null
-    }
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "topic": "NEUER TEST (kein Recycling, Kashish 29.11.: 'such dir was Neues aus'): Steuer-Deadline 31.12. India vs Germany – Basisrente wie 80C (PENSION)",
-   "status": "kein_gewinner",
-   "note": "Recycling-Pool leer → Kashish: neues Thema testen. Hypothese: Das Muster des Gewinners 27.11. (India-Gewohnheit vs. Germany im roten Hook + 4 nummerierte weiße Punkte + rote Expat-Zeile, personenfreier Clip) trägt auch ein anderes Thema. Gewählt: Basisrente als Jahresend-Deadline (Themenwoche Basisrente, Kurskorrektur: 'Steuer zurück vor dem 31.12.'), Brücke über 80C/31. März, das jeder Inder kennt.",
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "NEU – India-vs-Germany-Gewohnheits-Hook (rot) + 4 nummerierte weiße Punkte + rote Expat-Zeile + Stichwort (Format des Gewinners 27.11., neues Thema)",
-     "spec": "t1_deadline.json",
-     "clip": "IMG_2859.MOV start 0.3 (Baustelle + Windräder, keine Person, avoid_heads false)",
-     "persons": 0,
-     "keyword": "PENSION",
-     "hook": "In India you save tax before 31 March 🇮🇳 In Germany your DEADLINE is 31 December 🇩🇪",
-     "hook_score": "#Kontrast India/Germany → 79 STRONG (LENGTH 80, SPEC 85, STAKES 75, FRONT 85, ADDR 85)",
-     "metricool_uuid": "1879428331648076264",
-     "sound": "5490902791025441 C'est La Vie – Jennah Bell",
-     "audioType": "music",
-     "status": "kein_gewinner",
-     "result": {
-      "views": 2467,
-      "reach": 1301,
-      "view_rate_3s": 49.4,
-      "comments": 0,
-      "saves": 2,
-      "shares": 1,
-      "as_of": "2026-12-02 08:10",
-      "median_normal_reels": 4284
-     }
-    }
-   ],
-   "keyword": "PENSION",
-   "evaluate_after": "2026-12-02T16:00",
-   "specs": "specs/2026-11-29_trial_neu",
-   "sources": [
-    "WORKFLOW.md Basisrente-Fakten 2026 (geprüft 26.11.): 100 % absetzbar bis €30.826/€61.652 abzgl. gesetzl. RV, Zahlung bis 31.12. beim Anbieter; Websuche 29.11. steuerschroeder.de Rürup-Rechner 2025/2026, lohn-info.de Basisrente",
-    "Python: €10.000 × 42 % = €4.200; Angestellter €70.000 × 18,6 % RV = €13.020 → Spielraum €17.806 ≥ €10.000",
-    "80C: ₹1,5 Lakh, Deadline 31. März (altes Steuer-Regime) – businesstoday.in 25./29.03.2026, business-standard.com"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, nur Varianten echter Gewinner): Urlaubstage 2027 (254k/289k) → Expat-Dreh Indien-Reise",
-   "keyword": "Save/Send (allgemein, kein Stichwort)",
-   "evaluate_after": "2026-12-03T16:00",
-   "status": "teilen_empfohlen (01.12.)",
-   "specs": "specs/2026-11-30_trial",
-   "note": "Nur 1 Trial (16:00), 16:30 bleibt frei (Kurskorrektur 27.11. Punkt 5). Hypothese: Der größte eigene Gewinner (Brückentage 2027) zieht als Trial bei Nicht-Followern noch besser mit Indien-Reise-Dreh (3 Wochen Heimat für 13 Urlaubstage) – Lifestyle-Geld-Thema, das fast jeden Expat betrifft, Dezember = Urlaubsplanung.",
-   "sources": [
-    "Feiertage 2027 per Python (dateutil.easter): Neujahr Fr 01.01., Karfreitag 26.03., Ostermontag 29.03., 1. Mai Sa, Himmelfahrt Do 06.05., Pfingstmontag 17.05., Fronleichnam 27.05. (nur einige Länder), 25./26.12. Sa/So, 01.01.2028 Sa; Heilige Drei Könige 06.01. nur BW/BY/ST",
-    "Zählung Werktage ohne Feiertage (Python): 01.–23.05. 13/23, 20.03.–04.04. 8/16, 01.–10.01. 5/10, 25.12.–02.01.2028 5/9",
-    "Original-Hit 01.11.2026 15:29 UTC Repost 254.007 Aufrufe (Original 18.08. DcLiZs_gbPo 288.838): „30 vacation days → up to 62 days off in 2027“ – Hinweis: 62 zählt 22./23.05. doppelt, korrekt 60"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Gewinner-Variante – Blöcke (Hook rot oben, 3 weiße Datums-Zeilen, rote Expat-Zeile, 2 gelbe CTA-Zeilen Save/Send)",
-     "original_url": "https://www.instagram.com/reel/DfNDc8eNan9/",
-     "original_date": "2026-11-01",
-     "original_views": 254007,
-     "hook_old": "30 vacation days → up to 62 days off in 2027 🇩🇪✈️",
-     "hook": "Visiting India in 2027? 🇮🇳 HIDDEN German trick: 23 days off for 13 leave days 🇩🇪",
-     "hook_score": "#10 If This → 78 STRONG (LENGTH 80, SPEC 95, STAKES 70, FRONT 90, ADDR 85); verworfen: #13 Before/After „30 vacation days in Germany = 60 days off in 2027“ 70, #4-artig „Germany gives you 10 FREE days“ 77 (irreführend: Wochenenden sind ohnehin frei)",
-     "spec": "t1_india_trip_2027.json",
-     "clip": "IMG_2355.MOV start 0.0 (Cabrio auf Alpenstraße, 1 Person fährt, Kopf unten frei)",
-     "persons": 1,
-     "keyword": "Save/Send",
-     "metricool_uuid": "4994920771899572472",
-     "sound": "503254218286065 Last Summer – Giulio Cercato",
-     "audioType": "music",
-     "status": "teilen_empfohlen",
-     "result": {
-      "views": 5768,
-      "reach": 2869,
-      "view_rate_3s": 52.1,
-      "comments": 0,
-      "saves": 13,
-      "shares": 8,
-      "as_of": "2026-12-01 08:10",
-      "median_normal_reels": 4312
-     },
-     "teilen_empfohlen": "2026-12-01",
-     "result_update": {
-      "views": 12953,
-      "reach": 6294,
-      "view_rate_3s": 52.6,
-      "comments": 1,
-      "saves": 37,
-      "shares": 36,
-      "as_of": "2026-12-02 08:10",
-      "median_normal_reels": 4284,
-      "note": "bereits teilen_empfohlen 01.12., nicht erneut gemeldet"
-     }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Rente nach Indien (14.11., 84.558) – neues Bild + Hook mit 5-Jahres-Zahl",
-   "keyword": "PENSION",
-   "evaluate_after": "2026-12-04T16:00",
-   "status": "kein_gewinner",
-   "specs": "specs/2026-12-01_trial",
-   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5). Eltern-Steuer §33a bewusst nicht gewählt: normales REEL 04.12. 11:00 ist schon §33a (Familie in Indien). 70-%-Kürzung als Hook verworfen – seit 10/2013 abgeschafft.",
-   "sources": [
-    "DRV Länderseite Indien (Stand 2026): Abkommen gilt unabhängig von Staatsangehörigkeit, Rente wird nach Indien gezahlt, Zeiten beider Länder werden zusammengerechnet",
-    "§50 SGB VI allgemeine Wartezeit 5 Jahre",
-    "ihre-vorsorge.de 15.08.2025: volle Rente im Ausland seit 10/2013"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Recycling/Gewinner-Variante – Blöcke (Hook rot, 2 weiße Checkpunkte, rote Expat-Zeile, 2 gelbe Stichwort-Blöcke)",
-     "original_date": "2026-11-14",
-     "original_url": "None (14.11. 09:05 UTC, 84.558 Aufrufe; 2. Version 16.11. 13:30 Liste)",
-     "original_views": 84558,
-     "hook_old": "Planning to move back to India one day? Your German pension doesn't stay behind.",
-     "hook": "Moving back to India one day? 🇮🇳 HIDDEN rule: 5 years in Germany = pension for life 🇩🇪",
-     "hook_score": "#10 If This → 82 STRONG (LENGTH 80, SPEC 85, STAKES 80, FRONT 85, ADDR 85); verworfen: #20 Permission „Leaving Germany for India? Your pension is NOT lost“ 76, #3 Nobody tells you … 68",
-     "spec": "t1_pension_india.json",
-     "clip": "IMG_6328.MOV start 0.0 (Mann mit Laptoptasche steht vor Villa, Kopf oben frei)",
-     "persons": 1,
-     "metricool_uuid": "-937987937873605212",
-     "sound": "851305135953613 Dale – Giulio Cercato",
-     "audioType": "music",
-     "status": "kein_gewinner",
-     "result": {
-      "views": 2643,
-      "reach": 1298,
-      "view_rate_3s": 55.0,
-      "comments": 0,
-      "saves": 3,
-      "shares": 0,
-      "as_of": "2026-12-02 08:10",
-      "median_normal_reels": 4284
-     },
-     "result_update": {
-      "views": 2915,
-      "reach": 1406,
-      "view_rate_3s": 56.6,
-      "comments": 0,
-      "saves": 3,
-      "shares": 0,
-      "as_of": "2026-12-03 08:10",
-      "median_normal_reels": 4174,
-      "note": "unter Median, 72-h-Grenze 04.12. 16:00"
-     },
-     "result_final": {
-      "views": 2986,
-      "reach": 1433,
-      "view_rate_3s": 56.7,
-      "comments": 2,
-      "saves": 3,
-      "shares": 0,
-      "as_of": "2026-12-04 08:10",
-      "median_normal_reels": 4201,
-      "note": "~64 h, 72-h-Grenze heute 16:00, 0,71× Median"
-     }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen): 'November: 7 Geld-Änderungen' (25.10., 50.005 Aufrufe) → 5 Geld-Änderungen ab 1. Januar 2027, stärkster Punkt AVD-Zulage zuletzt",
-   "keyword": "AVD",
-   "evaluate_after": "2026-12-05T16:00",
-   "status": "teilen_empfohlen (03.12.)",
-   "specs": "specs/2026-12-02_trial",
-   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5). Hypothese: Monats-Änderungen-Format (Juli 117k, Sep 90k, Nov 50k) trägt als Jahreswechsel-Version bei Nicht-Followern; Dezember = alle suchen 'was ändert sich 2027'. Ehegattenschaukel (frühestens 17.12.), §33a (REEL 04.12.), doppelte Haushaltsführung (27.11., zu frisch) bewusst nicht gewählt.",
-   "sources": [
-    "Mindestlohn €13,90 → €14,60 ab 01.01.2027, Minijob €603 → €633 (finanz.de 'Was ändert sich 2027', 29.11.2026; dpa-AFX/ariva 01.12.2026)",
-    "Deutschlandticket €66,80 ab 01/2027 (zdfheute, ADAC)",
-    "Kindergeld €259 → €267 und Grundfreibetrag €12.564 = geplant, noch nicht beschlossen (finanz.de 29.11.2026, dpa-AFX 01.12.2026) → im Bild 'planned'",
-    "Altersvorsorgedepot Start 01.01.2027, Bundesrat-Zustimmung Mai 2026 (otto-schmidt.de 11.05.2026); Grundzulage 50 ct/€ bis €360 + 25 ct/€ bis €1.800 = max. €540 (Python: 180+360), Kinderzulage €300 ab €25/Monat (dpa-AFX 01.12.2026)"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Gewinner-Variante News – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote Expat-Zeile, 2 gelbe Stichwort-Blöcke)",
-     "original_date": "2026-10-25",
-     "original_url": "None (25.10.2026 16:28 UTC, 50.005 Aufrufe, 151 Saves, 107 Kommentare)",
-     "original_views": 50005,
-     "hook_old": "POV: It's November in Germany and 7 money changes just hit your wallet 👇",
-     "hook": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
-     "hook_score": "#19 Deadline → 77 STRONG (LENGTH 70, SPEC 95, STAKES 75, FRONT 85, ADDR 85); verworfen: #14 Callout 'Indians in Germany … #4 = €540 FREE MONEY' 75, POV-Umformulierung des Originals 67",
-     "spec": "t1_january_2027.json",
-     "clip": "IMG_1990.MOV start 0.5 (Hausfassade/Straße, keine Person)",
-     "persons": 0,
-     "metricool_uuid": "4733047825747823245",
-     "sound": "1220205582894644 Sheesh – Sugartapes",
-     "audioType": "music",
-     "status": "teilen_empfohlen",
-     "teilen_empfohlen": "2026-12-03",
-     "result": {
-      "views": 48877,
-      "reach": 19595,
-      "view_rate_3s": 54.2,
-      "comments": 8,
-      "saves": 41,
-      "shares": 55,
-      "as_of": "2026-12-03 08:10",
-      "median_normal_reels": 4174,
-      "url": "https://www.instagram.com/reel/Dgc2QlhmYR5/"
-     },
-     "result_update": {
-      "views": 130604,
-      "reach": 52619,
-      "comments": 53,
-      "saves": 124,
-      "shares": 180,
-      "as_of": "2026-12-04 08:10",
-      "note": "nicht erneut gemeldet"
-     }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen, Muster 37): neues Änderungs-Paket ab 1. Januar 2027 für Inder in Deutschland – Blue-Card-Grenzen, Minijob Ehepartner, PKV-Grenze, AVD-Kinderzulage €300 als #5",
-   "keyword": "AVD",
-   "evaluate_after": "2026-12-06T16:00",
-   "status": "teilen_empfohlen (04.12.)",
-   "specs": "specs/2026-12-03_trial",
-   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5). Hypothese: Das Format des Trial-Hits 02.12. (48.877) trägt mit neuem Inhalt für eine konkrete Gruppe (Indians in Germany, Blue Card) und Familien-Haken (#5 pro Kind, Kids in India = kein Bonus). Achtung: normales REEL 03.12. 11:00 (Dezember-Poster) nennt ebenfalls die Blue-Card-Grenze – Überschneidung 1 Punkt. Kindergeld €267/Grundfreibetrag bewusst weggelassen (nur geplant).",
-   "sources": [
-    "Bundesrat 20.11.2026 SV-Rechengrößen 2027 (Deutsche Rentenversicherung): BBG RV €8.850/Monat, VPG €84.150",
-    "Blue Card §18g AufenthG: 50 % bzw. 45,3 % der BBG RV → €53.100 / €48.108,60 (Python; 2026: €50.700 / €45.934,20)",
-    "Minijob-Grenze = Mindestlohn €14,60 × 130 / 3 → €633 (2026: €603, Python)",
-    "AVD-Kinderzulage bis €300/Kind/Jahr ab Beitragsjahr 2027, voll ab €300 Eigenbeitrag, nur mit Kindergeld-Festsetzung (vr.de, Rechtsstand 08/2026)"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Gewinner-Variante News – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote Expat-Zeile, 2 gelbe Stichwort-Blöcke)",
-     "original_date": "2026-10-25",
-     "original_url": "None (25.10.2026 16:28 UTC, 50.005 Aufrufe) + Trial-Hit 02.12. https://www.instagram.com/reel/Dgc2QlhmYR5/ (48.877)",
-     "original_views": 50005,
-     "hook_old": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
-     "hook": "Indians in Germany 🇮🇳: 5 money changes from 1 January 2027 – #5 is a €300 BONUS per child",
-     "hook_score": "#19 Deadline + #14 Callout → 76 STRONG (LENGTH 65, SPEC 95, STAKES 75, FRONT 85, ADDR 95); verworfen: 'Blue Card holders … you need €53,100 – #5 €300' 74 (zwei Zahlen, Hook-Regel 4), '1 January 2027 … 5 changes for Indians' 73 (fast wortgleich mit 02.12.)",
-     "spec": "t1_indians_2027.json",
-     "clip": "IMG_2855.MOV start 1.3 (Wohnblock/Baustelle, keine Person)",
-     "persons": 0,
-     "metricool_uuid": "-7434026178601006741",
-     "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
-     "audioType": "music",
-     "status": "teilen_empfohlen",
-     "teilen_empfohlen": "2026-12-04",
-     "result": {
-      "views": 21304,
-      "reach": 8836,
-      "view_rate_3s": 57.9,
-      "comments": 0,
-      "saves": 26,
-      "shares": 33,
-      "as_of": "2026-12-04 08:10",
-      "median_normal_reels": 4201,
-      "factor": 5.1
-     }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Urlaubstage-Hit (Urlaubsplanung 2027, 289k/233k; Trial 30.11. Indien-Reise 13.875) + Frist-Liste (Muster 37/38) → Resturlaub verfällt 31.12. – 5 Regeln + Weihnachts-Brückentage",
-   "keyword": "Save/Send (allgemein, kein Stichwort)",
-   "evaluate_after": "2026-12-07T16:00",
-   "status": "kein_gewinner (07.12.)",
-   "specs": "specs/2026-12-04_trial",
-   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). Recycling-Liste: alle Hits ≥10k < 6 Wochen inhaltlich gepostet/gesperrt (Ehegattenschaukel ab 17.12., §33a = REEL heute 11:00, doppelte Haushaltsführung ab 08.01., AVD Rahul = AVD-Familie 18.11.). Hypothese: Lifestyle-Geld-Thema Urlaub (größter Gewinner) + Frist 31.12. + Indien-Reise-Haken trägt bei Nicht-Followern wie 30.11. | 07.12.: ~64 h, 3.777 Aufrufe (+30 in 48 h), Median 4.241 bis zur 72-h-Grenze (16:28) unerreichbar → kein_gewinner.",
-   "sources": [
-    "§7 Abs. 3 BUrlG (Urlaub im Kalenderjahr, Übertragung nur aus dringenden Gründen bis 31.03.), §7 Abs. 4 BUrlG (Urlaubsabgeltung)",
-    "IHK Karlsruhe 'Resturlaub zum Jahreswechsel' (15.01.2026): Verfall nur nach individuellem, rechtzeitigem Hinweis des Arbeitgebers, sonst kein Verfall; Tarif/Vertrag können abweichen",
-    "Kalender (Python): 24.12.2026 Do, 25.12. Fr, 1.1.2027 Fr, 3.1. So → 24./28./29./30./31.12. = 5 Urlaubstage → 11 freie Tage"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote 🇮🇳-Zeile, 2 gelbe Save/Send-Blöcke)",
-     "original_date": "2026-11-01 (Urlaubsplanung 2027 Repost) / Trial 2026-11-30",
-     "original_url": "None (Urlaubsplanung 2027, 288.838 / 233.424 Aufrufe) + Trial 30.11. (13.875)",
-     "original_views": 288838,
-     "hook_old": "Visiting India in 2027? 🇮🇳 HIDDEN German trick: 23 days off for 13 leave days 🇩🇪",
-     "hook": "Leave days left in Germany? 🇩🇪 DEADLINE 31 December – or they can be GONE",
-     "hook_score": "#19 Deadline → 78 STRONG (LENGTH 70, SPEC 85, STAKES 85, FRONT 90, ADDR 85); verworfen: 'Unused leave in Germany can VANISH on 31 December – unless HR forgot this' 74, 'POV: You saved leave days for India – DEADLINE 31 December' 72",
-     "spec": "t1_leave_days.json",
-     "clip": "IMG_0621.MOV start 2.0 (Alpenwiese mit Kühen, keine Person)",
-     "persons": 0,
-     "metricool_uuid": "-5593161330825802572",
-     "sound": "5490902791025441 C'est La Vie – Jennah Bell",
-     "audioType": "music",
-     "status": "kein_gewinner",
-     "result": {
-      "views": 3777,
-      "reach": 1873,
-      "view_rate_3s": 52.4,
-      "comments": 0,
-      "saves": 6,
-      "shares": 1,
-      "as_of": "2026-12-07 08:10",
-      "median_normal_reels": 4241,
-      "factor": 0.89
-     }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag, News/Fristen, Muster 37): Trial-Hits 02.12. (139.882) / 03.12. (33.665) – Geld vom Staat ab 1. Januar 2027 für eine Gruppe; hier EINE neue Änderung im Detail: Frühstart-Rente €10/Monat für Kinder (Parents in Germany)",
-   "keyword": "Save/Send (allgemein, kein Stichwort – Frühstart-Depot = Wertpapier, kein eigenes Produkt)",
-   "evaluate_after": "2026-12-08T16:00",
-   "status": "teilen_empfohlen (06.12.)",
-   "specs": "specs/2026-12-05_trial",
-   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: alle Hits ≥10k weiter < 6 Wochen inhaltlich gepostet/gesperrt (Kaufnebenkosten bis 03.01., Schulden-India 27.11., AVD Rahul ≈ AVD-Bonus-Trials 02./03.12.). Hypothese: Geld-vom-Staat-ab-Datum + breite Gruppe (Eltern) + Indien-Haken (Kind in Indien = €0) trägt wie Muster 37. Überschneidung: Frühstart war 1 Zeile im Dezember-Poster 03.12. 11:00.",
-   "sources": [
-    "brutto-zu-netto.de 28.11.2026: Bundestag 16.10., Bundesrat 20.11.2026; Start 01.01.2027; Jahrgänge 2020/2021 zuerst, 2020 rückwirkend ab 01.01.2026; €10/Monat vom 6. bis 18. Lebensjahr = max. €1.440; erster Wohnsitz in Deutschland; Standarddepot ≤1 % Kosten; kein Antrag, Anbieter beantragt, Steuer-ID nötig; ohne Vertrag legt der Bund das Geld an (Bundesbank); Auszahlung frühestens ab 65; Eltern dürfen zuzahlen",
-    "Verbraucherzentrale NRW PM 23.11.2026 (Frühstartrente beschlossen, Jahrgänge 2020/2021)"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote 🇮🇳-Zeile, 2 gelbe Save/Send-Blöcke)",
-     "original_date": "2026-12-02 / 2026-12-03 (Trials Geld-Änderungen 2027)",
-     "original_url": "None (Trial 02.12. 16:12, 139.882 Aufrufe; Trial 03.12. 16:10, 33.665)",
-     "original_views": 139882,
-     "hook_old": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
-     "hook": "Parents in Germany 🇩🇪: from 1 January the state pays your child €10 a month – FREE MONEY",
-     "hook_score": "#Callout + Geschenk → 81 STRONG (LENGTH 75, SPEC 85, STAKES 85, FRONT 85, ADDR 95); verworfen: 'Kids born 2020 or later in Germany? From January the state pays them €10 a month – FREE MONEY' 78, 'Nobody tells Indian parents in Germany: your child gets €1,440 FREE from the state' 75",
-     "spec": "t1_kids_10_euro.json",
-     "clip": "IMG_0570.MOV start 0.6 (Wohnblock/Garten von oben, keine Person)",
-     "persons": 0,
-     "metricool_uuid": "7561718729078228445",
-     "sound": "344621657711735 Dirty – Tony Dark Eyes",
-     "audioType": "music",
-     "status": "teilen_empfohlen",
-     "teilen_empfohlen": "2026-12-06",
-     "result": {
-      "views": 7790,
-      "reach": 3455,
-      "view_rate_3s": 54.5,
-      "comments": 0,
-      "saves": 19,
-      "shares": 20,
-      "as_of": "2026-12-06 08:10",
-      "median_normal_reels": 4298,
-      "factor": 1.8
-     },
-     "result_latest": {
-      "views": 22417,
-      "reach": 9557,
-      "view_rate_3s": 57.6,
-      "comments": 0,
-      "saves": 58,
-      "shares": 87,
-      "as_of": "2026-12-07 08:10"
-     }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): #5 des Trial-Hits 02.12. (145.902, AVD €540) als EIN Punkt im Detail – Format des Trial-Hits 05.12. Frühstart (Gruppe + Geld vom Staat + 5 Punkte) – Altersvorsorgedepot-Zulage für Angestellte, 'Find your amount'",
-   "keyword": "AVD",
-   "evaluate_after": "2026-12-09T16:00",
-   "status": "läuft",
-   "specs": "specs/2026-12-06_trial",
-   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: kein Hit ≥10k frei (Punkte-Check ab 15.12., Ehegattenschaukel ab 17.12., Kaufnebenkosten bis 03.01. – heute 13:30 als REEL). Säule Rente/Vorsorge gewählt, weil heute schon Versicherung (11:00 Haftpflicht) und Baufi (13:30 Kaufnebenkosten) laufen (Themen-Regel 05.12.: nie 2× dieselbe Säule am Tag). Kein '1. Januar'-Hook (Winkel 02./03./05.12. schon genutzt), Powerwort GIFT statt BONUS/FREE MONEY. Hypothese: Geld-vom-Staat für eine breite Gruppe (Angestellte) + Zeile zum Selbstfinden (eigene Sparrate) trägt auch mit Produkt-CTA AVD.",
-   "sources": [
-    "Grundzulage 50 ct/€ bis €360 + 25 ct/€ bis €1.800 = max. €540, Kinderzulage bis €300 (allianz.de Förderung Altersvorsorgedepot, Stand 28.07.2026; stuttgarter-zeitung.de; gegen-hartz.de) – Beträge per Python: €300→150, €600→240, €1.200→390, €1.800→540",
-    "Rückforderung Zulagen bei Wegzug außerhalb EU/EWR möglich (aktienrenterechner.de Ratgeber Auswanderung, bundesfinanzministerium.de FAQ Reform private Altersvorsorge) → in Caption vorsichtig 'can mean'"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße 'Find your amount'-Zeilen, rote 🇮🇳-Zeile, 2 gelbe Stichwort-Blöcke AVD)",
-     "original_date": "2026-12-02 / 2026-12-05 (Trials)",
-     "original_url": "None (Trial 02.12. 16:12, 145.902; Trial 05.12. 16:03, 7.790)",
-     "original_views": 145902,
-     "hook_old": "1 January 2027 in Germany 🇩🇪: 5 money changes hit your wallet – #5 is a €540 BONUS",
-     "hook": "Employees in Germany 🇩🇪: the state will GIFT you up to €540 a year for your pension",
-     "hook_score": "#14 Callout + Geschenk → 81 STRONG (LENGTH 75, SPEC 85, STAKES 80, FRONT 90, ADDR 95); verworfen: 'Nobody tells Indians in Germany: the state adds up to €540 a year to your savings' (#3) 75, 'New in Germany from 2027: up to €540 a year FREE for your pension' (#19) 74 – Datum-Winkel diese Woche schon 3×",
-     "spec": "t1_avd_540.json",
-     "clip": "IMG_1989.MOV start 2.3 (Flachdach/Bäume/Himmel, keine Person)",
-     "persons": 0,
-     "metricool_uuid": "6842564055918330433",
-     "sound": "851305135953613 Dale – Giulio Cercato",
-     "audioType": "music",
-     "status": "läuft",
-     "result": {
-      "views": 2511,
-      "reach": 1466,
-      "view_rate_3s": 48.5,
-      "comments": 0,
-      "saves": 3,
-      "shares": 2,
-      "as_of": "2026-12-07 08:10",
-      "median_normal_reels": 4241,
-      "factor": 0.59
-     },
-     "result_latest": {
-      "views": 2901,
-      "reach": 1651,
-      "view_rate_3s": 49.9,
-      "comments": 0,
-      "saves": 3,
-      "shares": 3,
-      "as_of": "2026-12-09 08:15",
-      "median_normal_reels": 4311,
-      "factor": 0.67
-     }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-07",
-   "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Kindererziehungszeiten-Hit (08.10., 65.822 Aufrufe, 698 Shares/687 Saves, 'bis €30.000') im Format der Trial-Hits Muster 37 (Gruppe + Geld vom Staat + 5 Punkte + 🇮🇳-Zeile, Frühstart 05.12. 22.417)",
-   "keyword": "PENSION",
-   "evaluate_after": "2026-12-10T16:00",
-   "status": "läuft",
-   "specs": "specs/2026-12-07_trial",
-   "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: kein Hit ≥10k frei (Punkte-Check ab 15.12., Ehegattenschaukel ab 17.12., Kaufnebenkosten = REEL 06.12., Fallbeispiele ab 22.12., Miete=Rate ab 01.01., AVD Rahul ≈ AVD-Trial 06.12.). Säule Rente/Vorsorge, weil heute 11:00 BU (Versicherung) + 13:30 EMI-Indien (Baufi). Basisrente (REEL 03.12. + 11.12.), AVD (Trial 06.12.), bAV + Rente mit 30 (Wochenpaket 10.–13.12.) bewusst nicht gewählt. Abwägung: Farbtabelle 'Kinder-Rente' (Trial 20.11., 2.370, durchgefallen) ist 17 Tage her (< 3 Wochen) – dieses Mal anderes Format (Liste statt Rechen-Tabelle) und Original-Zahl €30.000 statt €128. Hypothese: Muster 37 (Geld vom Staat für Eltern + 5 Punkte + Indien-Haken) rettet das Thema, das als Tabelle an der 'Rechnung im Kopf' scheiterte.",
-   "sources": [
-    "Aktueller Rentenwert €42,52 ab 01.07.2026 (DRV PM 05.03.2026 'Rentenanpassung 2026: +4,24 %'; cash-online.de 'Rentenpunkt 2026')",
-    "§56 SGB VI: 36 Monate Kindererziehungszeit je Kind (Geburt ab 1992), Erziehung im Inland; Ausland nur mit Pflichtversicherung in DE unmittelbar vor Geburt; Zuordnung Mutter, gemeinsame Erklärung möglich (gesetze-im-internet.de)",
-    "§70 Abs. 2 SGB VI: 0,0833 EP/Monat = 3 EP; additiv zu eigenen Beiträgen bis BBG",
-    "Python: 3 × 42,52 = €127,56/Monat; × 12 × 20 = €30.614",
-    "Antrag V0800 (DRV-Formular Kontenklärung/Feststellung Kindererziehungszeiten)"
-   ],
-   "reels": [
-    {
-     "time": "16:00",
-     "format": "Gewinner-Variante Liste – Blöcke (Hook rot oben, 5 nummerierte weiße Punkte, rote 🇮🇳-Zeile, 2 gelbe Stichwort-Blöcke PENSION)",
-     "original_date": "2026-10-08",
-     "original_url": "https://www.instagram.com/reel/DeOz19wtvNf/",
-     "original_views": 65822,
-     "hook_old": "Original 08.10.: Kindererziehungszeiten V0800 'bis €30.000' (Wortlaut nicht gespeichert) · Trial 20.11.: 'Have kids in Germany? Each child can bring you about €128 more pension – every month 👶'",
-     "hook": "Parents in Germany 🇩🇪: each child can bring you €30,000 more pension – FREE MONEY from the state",
-     "hook_score": "#14 Callout + Geschenk → 77 STRONG (LENGTH 65, SPEC 90, STAKES 85, FRONT 90, ADDR 95); verworfen: 'Had a baby in Germany? 🇩🇪 The state adds about €128 a month to your pension – FREE MONEY' (#10) 80 – zu nah am durchgefallenen 20.11.-Hook (€128) und nur frische Eltern; 'Nobody tells parents in Germany: each child = 3 years of pension the state pays for you' (#3) 74 – '3 years of pension' braucht Vorwissen. Ziel ≥ 90 nicht erreicht, Verständlichkeit vor Punkten.",
-     "spec": "t1_kids_pension.json",
-     "clip": "IMG_8769.MOV start 0.8 (Klinker-Mehrfamilienhaus mit Hof, keine Person)",
-     "persons": 0,
-     "metricool_uuid": "385740240701637918",
-     "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
-     "audioType": "music",
-     "status": "läuft",
-     "result": {
-      "views": 2531,
-      "reach": 1394,
-      "view_rate_3s": 41.0,
-      "comments": 0,
-      "saves": 6,
-      "shares": 3,
-      "as_of": "2026-12-08 (Lauf)",
-      "median_normal_reels": 4247,
-      "factor": 0.6
-     },
-     "result_latest": {
-      "views": 3315,
-      "reach": 1756,
-      "view_rate_3s": 45.7,
-      "comments": 0,
-      "saves": 9,
-      "shares": 5,
-      "as_of": "2026-12-09 08:15",
-      "median_normal_reels": 4311,
-      "factor": 0.77
-     }
-    }
-   ]
-  },
-  {
-   "date": "2026-12-17",
-   "topic": "B-Roll als Trial (neuer Ablauf 09.12.): Wohneigentumsquote Länder-Ranking mit Flaggen – Muster 44 (realestate.sandeep_ 09.12. 6,4×)",
-   "keyword": "HOME",
-   "evaluate_after": "2026-12-20T16:30",
-   "status": "läuft",
-   "specs": "specs/2026-12-10_konkurrenz",
-   "sources": [
-    "Eurostat EU-SILC 2024 (Housing in Europe 2025): EU 68 %, Rumänien 94 %, Slowakei 93 %, Österreich 54 % (46 % Mieter), Deutschland 47 % (53 % Mieter)",
-    "Census of India 2011: 86,6 % der Haushalte im eigenen Haus"
-   ],
-   "reels": [
-    {
-     "time": "16:30",
-     "format": "table_hook – roter Hook, 6-Zeilen-Länder-Tabelle (Germany markiert), rote Blue-Card-Zeile, gelbes Stichwort HOME",
-     "hook": "In India 🇮🇳 almost every family owns a home. In Germany 🇩🇪? SHOCKING: not even half",
-     "spec": "k1_home_ownership.json",
-     "clip": "IMG_8769.MOV start 1.2 (Klinker-Mietshaus, keine Person)",
-     "persons": 0,
-     "metricool_uuid": "-5357174294542071944",
-     "tiktok_youtube_uuid": "5725609327635417059",
-     "sound": "851305135953613 Dale – Giulio Cercato",
-     "audioType": "music",
-     "status": "läuft"
-    }
-   ]
-  }
- ]
+  ]
 }
