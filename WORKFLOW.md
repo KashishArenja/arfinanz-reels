@@ -3,7 +3,8 @@
 Jeden Montag bis 08:00 (Europe/Berlin) vorbereiten, Kashish gibt frei, dann über Metricool einplanen.
 
 ## NEUER ABLAUF AB 09.12.2026 (Kashish – gilt vor allen älteren Slot-/Format-Regeln)
-- **B-Rolls (Text + Clip + Musik) laufen nur noch als Test-Reels (`instagramData.type: TRIAL_REEL`)**, um 16:00 und 16:30, automatisch. Neue B-Rolls direkt als TRIAL_REEL einplanen.
+- **B-Rolls (Text + Clip + Musik) laufen nur noch als Test-Reels (`instagramData.type: TRIAL_REEL`)**, automatisch. Neue B-Rolls direkt als TRIAL_REEL einplanen.
+- **Zeiten-Test ab 11.12.2026 (Kashish 10.12.): Test-Reels auf 08:00 / 12:30 / 19:30 verteilt (freitags 07:30 statt 08:00, weil Talking-Head 09:30), Uhrzeiten rotieren über die Themen.** Ab Woche 14.12. Ziel 3 Test-Reels pro Tag. Nach 48 h je Reel und nach 7 Tagen pro Uhrzeit auswerten (Aufrufe, 3-s-Rate, Shares, Saves) und Kashish berichten; danach Test-Reels auf die beste Uhrzeit konzentrieren. Gewinner (> 2× Median) mit Followern teilen oder als normales Reel neu posten.
 - **Pro Tag genau EIN normales Reel = ein längeres Talking-Head-Video** (Mayur/Kashish spricht), `autoPublish: false` (Push, wegen KI-Übersetzung), plus eigener TikTok+YouTube-Short-Post zur selben Zeit.
 - **Uhrzeit = Metricool getBestTimeToPostByNetwork (Instagram), 30 Min vor dem Tages-Peak** (Stand 10.12.: Peak 16 Uhr an Sa–Do → 15:30; Freitag Peak 10 Uhr → 09:30). Jede Woche neu abfragen.
 - Talking-Heads: Claude schneidet (beste Takes, Pausen raus, +15 % Tempo, Untertitel, durchgehende Hook-Leiste oben, Zahlen-Pops auf Brusthöhe, nie aufs Gesicht), lädt hoch und schreibt die Caption.
