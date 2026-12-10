@@ -1794,6 +1794,33 @@
      }
     }
    ]
+  },
+  {
+   "date": "2026-12-17",
+   "topic": "B-Roll als Trial (neuer Ablauf 09.12.): Wohneigentumsquote Länder-Ranking mit Flaggen – Muster 44 (realestate.sandeep_ 09.12. 6,4×)",
+   "keyword": "HOME",
+   "evaluate_after": "2026-12-20T16:30",
+   "status": "läuft",
+   "specs": "specs/2026-12-10_konkurrenz",
+   "sources": [
+    "Eurostat EU-SILC 2024 (Housing in Europe 2025): EU 68 %, Rumänien 94 %, Slowakei 93 %, Österreich 54 % (46 % Mieter), Deutschland 47 % (53 % Mieter)",
+    "Census of India 2011: 86,6 % der Haushalte im eigenen Haus"
+   ],
+   "reels": [
+    {
+     "time": "16:30",
+     "format": "table_hook – roter Hook, 6-Zeilen-Länder-Tabelle (Germany markiert), rote Blue-Card-Zeile, gelbes Stichwort HOME",
+     "hook": "In India 🇮🇳 almost every family owns a home. In Germany 🇩🇪? SHOCKING: not even half",
+     "spec": "k1_home_ownership.json",
+     "clip": "IMG_8769.MOV start 1.2 (Klinker-Mietshaus, keine Person)",
+     "persons": 0,
+     "metricool_uuid": "-5357174294542071944",
+     "tiktok_youtube_uuid": "5725609327635417059",
+     "sound": "851305135953613 Dale – Giulio Cercato",
+     "audioType": "music",
+     "status": "läuft"
+    }
+   ]
   }
  ]
 }

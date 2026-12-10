@@ -1,0 +1,27 @@
+{
+ "start": 1.2,
+ "dur": 5.1,
+ "table_hook": true,
+ "avoid_heads": false,
+ "table": {
+  "title": "Who owns their home? Find your country 👇",
+  "headers": ["Country", "Own their home"],
+  "rows": [
+   ["🇷🇴 Romania", "94%"],
+   ["🇸🇰 Slovakia", "93%"],
+   ["🇮🇳 India", "87%"],
+   ["🇪🇺 EU average", "68%"],
+   ["🇦🇹 Austria", "54%"],
+   ["🇩🇪 Germany", "47%"]
+  ],
+  "highlight": 5,
+  "row_h": 62,
+  "note": "Share of people living in their own home. Eurostat 2024 · India: Census 2011."
+ },
+ "blocks": [
+  ["In India 🇮🇳 almost every family owns a home. In Germany 🇩🇪? SHOCKING: not even half", 58, "red"],
+  ["Blue Card? German banks still lend to you", 46, "red"],
+  ["Comment HOME 👇", 64, "yellow"],
+  ["Free home-buying guide", 50, "yellow"]
+ ]
+}
