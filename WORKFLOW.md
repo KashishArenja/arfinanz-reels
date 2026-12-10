@@ -8,6 +8,7 @@ Jeden Montag bis 08:00 (Europe/Berlin) vorbereiten, Kashish gibt frei, dann übe
 - **Pro Tag genau EIN normales Reel = ein längeres Talking-Head-Video** (Mayur/Kashish spricht), `autoPublish: false` (Push, wegen KI-Übersetzung), plus eigener TikTok+YouTube-Short-Post zur selben Zeit.
 - **Uhrzeit = Metricool getBestTimeToPostByNetwork (Instagram), 30 Min vor dem Tages-Peak** (Stand 10.12.: Peak 16 Uhr an Sa–Do → 15:30; Freitag Peak 10 Uhr → 09:30). Jede Woche neu abfragen.
 - Talking-Heads: Claude schneidet (beste Takes, Pausen raus, +15 % Tempo, Untertitel, durchgehende Hook-Leiste oben, Zahlen-Pops auf Brusthöhe, nie aufs Gesicht), lädt hoch und schreibt die Caption.
+- **Kashish postet die Talking-Heads selbst (Push, KI-Übersetzung muss VOR dem Posten an). Für jedes Talking-Head 5 Min vor der Uhrzeit eine geplante Erinnerung (send_later) anlegen: Claude schickt dann MP4 + Caption (Code-Block) in den Chat.**
 - **Captions zuerst als Entwurf (`draft: true`) einplanen, Kashish bestätigt die Caption, erst dann `draft: false`.**
 - Umgestellt 09.12.: alle IG-B-Rolls 10.–19.12. → TRIAL_REEL 16:00/16:30. Talking-Heads 10.–15.12. 11:00 als Entwurf: Steuer 2022, Heiraten/Splitting, Risikoleben, AVD 150k, Budget-Rechner, Zins-Rechner.
 
