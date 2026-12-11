@@ -190,7 +190,8 @@
   .fld input.bad{border-color:var(--red)}
   .tick{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#3B4A5C;margin:16px 0 0;line-height:1.45}
   .tick input{width:19px;height:19px;margin-top:1px;flex:none;accent-color:var(--navy)}
-  .tick.news{border:1.5px solid #D6E2F0;background:var(--tint);border-radius:12px;padding:14px 16px;margin-top:14px;cursor:pointer}
+  .tick.meta{font-size:12.5px;color:var(--slate);margin-top:12px}
+.tick.news{border:1.5px solid #D6E2F0;background:var(--tint);border-radius:12px;padding:14px 16px;margin-top:14px;cursor:pointer}
   .tick.news b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
   .tick.news small{display:block;margin-top:8px;font-size:12px;color:var(--slate);line-height:1.45}
   .unlock .btn{margin-top:20px;width:100%;font-size:17px;padding:18px}
@@ -421,7 +422,7 @@ try{var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;if(
 <!-- Static copies of the forms for Netlify's form detection. Keep names in sync with the script. -->
 <form name="avd-check" data-netlify="true" netlify-honeypot="bot-field" hidden>
   <input name="bot-field"><input name="source"><input name="track"><input name="name"><input name="email"><input name="phone">
-  <input name="consent"><input name="marketing"><input name="consent_time"><input name="consent_version"><input name="page"><textarea name="consent_text"></textarea><textarea name="marketing_text"></textarea><textarea name="summary"></textarea><textarea name="answers"></textarea>
+  <input name="consent"><input name="marketing"><input name="meta"><input name="fbc"><input name="consent_time"><input name="consent_version"><input name="page"><textarea name="consent_text"></textarea><textarea name="marketing_text"></textarea><textarea name="summary"></textarea><textarea name="answers"></textarea>
 </form>
 <form name="avd-check-choice" data-netlify="true" netlify-honeypot="bot-field" hidden>
   <input name="bot-field"><input name="source"><input name="name"><input name="email"><input name="phone"><input name="chosen_plan"><input name="chosen_monthly"><input name="page"><textarea name="summary"></textarea><textarea name="answers"></textarea>
@@ -717,6 +718,7 @@ function result(){
       </div>
       <label class="tick"><input type="checkbox" name="consent" required><span>${CONFIG.consentText} Details in our <a href="/privacy/" target="_blank">privacy policy</a>.</span></label>
       <label class="tick news"><input type="checkbox" name="marketing"><span><b>Get money tips for expats by email</b>New offers, tax tips and the weekly Interest Rate Update. Free, unsubscribe anytime.<small>${CONFIG.marketingText}</small></span></label>
+      <label class="tick meta"><input type="checkbox" name="meta"><span>Optional: I agree that Arenja &amp; Raj Finanz GmbH tells Meta (Facebook/Instagram) that I sent this request, so we can see which of our ads work. Meta receives my email and phone number only in encrypted (hashed) form. I can withdraw this at any time by writing to info@arfinanz.de. <a href="/privacy/#meta" target="_blank">More</a></span></label>
       <input name="bot-field" style="display:none" tabindex="-1" autocomplete="off">
       <div class="err" id="ue" role="alert"></div>
       <button class="btn gold" type="submit">Show my plan</button>
@@ -815,7 +817,7 @@ function send(e){
   err.textContent="";
   const btn=f.querySelector("button"); btn.disabled=true; btn.textContent="One moment…";
   const data={"form-name":CONFIG.formName,source:(window.ARSRC?ARSRC():""),"bot-field":f["bot-field"].value,track:"avd",name,email,phone,
-    consent:"yes",marketing:f.marketing.checked?"yes":"no",
+    consent:"yes",marketing:f.marketing.checked?"yes":"no",meta:f.meta.checked?"yes":"no",fbc:(function(){var c=new URLSearchParams(location.search).get("fbclid");return c?"fb.1."+Date.now()+"."+c:""})(),
     consent_time:new Date().toISOString(), consent_version:CONFIG.consentVersion, page:location.href.split("?")[0],
     consent_text:CONFIG.consentText, marketing_text:f.marketing.checked?CONFIG.marketingText:"",
     summary:summary(),answers:JSON.stringify(A)};
