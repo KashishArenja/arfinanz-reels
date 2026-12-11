@@ -1754,9 +1754,9 @@
       "topic": "Gewinner-Variante (Kurskorrektur 27.11.: 1 Trial/Tag): Kindererziehungszeiten-Hit (08.10., 65.822 Aufrufe, 698 Shares/687 Saves, 'bis €30.000') im Format der Trial-Hits Muster 37 (Gruppe + Geld vom Staat + 5 Punkte + 🇮🇳-Zeile, Frühstart 05.12. 22.417)",
       "keyword": "PENSION",
       "evaluate_after": "2026-12-10T16:00",
-      "status": "läuft",
+      "status": "kein_gewinner (11.12.)",
       "specs": "specs/2026-12-07_trial",
-      "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: kein Hit ≥10k frei (Punkte-Check ab 15.12., Ehegattenschaukel ab 17.12., Kaufnebenkosten = REEL 06.12., Fallbeispiele ab 22.12., Miete=Rate ab 01.01., AVD Rahul ≈ AVD-Trial 06.12.). Säule Rente/Vorsorge, weil heute 11:00 BU (Versicherung) + 13:30 EMI-Indien (Baufi). Basisrente (REEL 03.12. + 11.12.), AVD (Trial 06.12.), bAV + Rente mit 30 (Wochenpaket 10.–13.12.) bewusst nicht gewählt. Abwägung: Farbtabelle 'Kinder-Rente' (Trial 20.11., 2.370, durchgefallen) ist 17 Tage her (< 3 Wochen) – dieses Mal anderes Format (Liste statt Rechen-Tabelle) und Original-Zahl €30.000 statt €128. Hypothese: Muster 37 (Geld vom Staat für Eltern + 5 Punkte + Indien-Haken) rettet das Thema, das als Tabelle an der 'Rechnung im Kopf' scheiterte.",
+      "note": "Nur 1 Trial (16:00), 16:30 frei (Kurskorrektur Punkt 5 geht dem Aufgaben-Prompt mit 2 Recycling-Trials vor). recycle.json: kein Hit ≥10k frei (Punkte-Check ab 15.12., Ehegattenschaukel ab 17.12., Kaufnebenkosten = REEL 06.12., Fallbeispiele ab 22.12., Miete=Rate ab 01.01., AVD Rahul ≈ AVD-Trial 06.12.). Säule Rente/Vorsorge, weil heute 11:00 BU (Versicherung) + 13:30 EMI-Indien (Baufi). Basisrente (REEL 03.12. + 11.12.), AVD (Trial 06.12.), bAV + Rente mit 30 (Wochenpaket 10.–13.12.) bewusst nicht gewählt. Abwägung: Farbtabelle 'Kinder-Rente' (Trial 20.11., 2.370, durchgefallen) ist 17 Tage her (< 3 Wochen) – dieses Mal anderes Format (Liste statt Rechen-Tabelle) und Original-Zahl €30.000 statt €128. Hypothese: Muster 37 (Geld vom Staat für Eltern + 5 Punkte + Indien-Haken) rettet das Thema, das als Tabelle an der 'Rechnung im Kopf' scheiterte. | 11.12.: nach 72 h (Grenze 10.12. 16:47) 3.635 Aufrufe, Reichweite 1.847, 0 Kommentare/11 Saves/6 Shares, 3-s 46,9 % – unter Median 4.472 (0,81×) → kein_gewinner.",
       "sources": [
         "Aktueller Rentenwert €42,52 ab 01.07.2026 (DRV PM 05.03.2026 'Rentenanpassung 2026: +4,24 %'; cash-online.de 'Rentenpunkt 2026')",
         "§56 SGB VI: 36 Monate Kindererziehungszeit je Kind (Geburt ab 1992), Erziehung im Inland; Ausland nur mit Pflichtversicherung in DE unmittelbar vor Geburt; Zuordnung Mutter, gemeinsame Erklärung möglich (gesetze-im-internet.de)",
@@ -1780,7 +1780,7 @@
           "metricool_uuid": "385740240701637918",
           "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
           "audioType": "music",
-          "status": "läuft",
+          "status": "kein_gewinner",
           "result": {
             "views": 2531,
             "reach": 1394,
@@ -1858,6 +1858,65 @@
             "time": "13:30",
             "uuid": "2731243469945520198"
           }
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "B-Roll als Trial (neuer Ablauf 09.12.): 16:00 Hausrat – Laptop gestohlen, Vermieter zahlt nichts (CALL) + 16:30 bAV – No EPF in Germany, Chef zahlt bis €608/Jahr (PENSION)",
+      "keyword": "CALL / PENSION",
+      "evaluate_after": "2026-12-13T16:30",
+      "status": "läuft",
+      "note": "Nachgetragen 11.12. (B-Rolls vom Wochenplan, als TRIAL_REEL umgestellt 09.12.). 11.12. (~16 h): 16:00 1.528 Aufrufe, 0/2/0, 3-s 40,9 %; 16:30 1.673, 0/2/3, 3-s 33,3 % – beide 0,34–0,37× Median 4.472.",
+      "reels": [
+        {
+          "time": "16:00",
+          "format": "B-Roll (Hausrat)",
+          "url": "https://www.instagram.com/reel/DgxcNRRIrDo/",
+          "hook": "Expats renting in Germany 🇩🇪: laptop STOLEN from your flat? Your landlord pays nothing",
+          "metricool_uuid": "-4650390644656290927",
+          "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
+          "audioType": "music",
+          "status": "läuft"
+        },
+        {
+          "time": "16:30",
+          "format": "B-Roll Tabelle (bAV)",
+          "url": "https://www.instagram.com/reel/Dgxe6xVgQXF/",
+          "hook": "No EPF in Germany? 🇩🇪 Your boss must add up to €608 a year to your pension",
+          "metricool_uuid": "9217476413655106176",
+          "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "status": "läuft"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "B-Roll als Trial (Zeiten-Test 11.12.): 07:30 Basisrente für die Ehefrau – €1.420 zurück bis 31.12. (PENSION) + 12:30 Gekündigt – 3 Wochen Frist, eigener Anwalt (CALL/Rechtsschutz)",
+      "keyword": "PENSION / CALL",
+      "evaluate_after": "2026-12-14T12:30",
+      "status": "läuft",
+      "note": "Nachgetragen 11.12. Zeiten-Test (07:30/12:30). Max-2-Trials-Regel → heute kein Recycling-Trial.",
+      "reels": [
+        {
+          "time": "07:30",
+          "format": "B-Roll (Basisrente Ehefrau)",
+          "url": "https://www.instagram.com/reel/DgzFvKNJ4RN/",
+          "hook": "Wife not working in Germany yet? She can get her own pension – about €1,420 back",
+          "metricool_uuid": "4208505342816701236",
+          "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
+          "audioType": "music",
+          "status": "läuft"
+        },
+        {
+          "time": "12:30",
+          "format": "B-Roll (Kündigung/Rechtsschutz)",
+          "hook": "Fired in Germany? 🇩🇪 You have only 3 weeks to fight it",
+          "metricool_uuid": "4148123890543448030",
+          "sound": "503254218286065 Last Summer – Giulio Cercato",
+          "audioType": "music",
+          "status": "läuft"
         }
       ]
     }
