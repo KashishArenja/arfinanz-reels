@@ -5,7 +5,7 @@ usage:
   python3 tools/story_kit.py win CATEGORY OUTFILE [spec.json]   # ohne spec = leere Vorlage mit Platzhaltern
   python3 tools/story_kit.py slides INDIR OUTDIR                # 1080x1350-Slides -> Stories
 spec.json: {"who": "...", "goal": "...", "did": "...", "result_big": "...", "result_small": "..."}
-CATEGORY: home | invest | health | pension
+CATEGORY: home | invest | health | pension | loan
 """
 import json, math, os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
@@ -71,9 +71,16 @@ def ic_video(d, cx, cy, s, w):
     d.polygon([(cx + r * .5, cy), (cx + r, cy - r * .42), (cx + r, cy + r * .42)], outline=YEL, width=w)
     d.polygon([(cx - r * .42, cy - r * .25), (cx - r * .42, cy + r * .25), (cx, cy)], fill=WHITE)
 
-COVERS = [("how", ic_video), ("home", ic_home), ("invest", ic_invest), ("health", ic_health), ("pension", ic_pension), ("qa", ic_qa)]
+def ic_loan(d, cx, cy, s, w):
+    r = s / 2
+    d.rounded_rectangle((cx - r, cy - r * .55, cx + r * .7, cy + r * .55), int(r * .14), outline=YEL, width=w)
+    d.line([(cx - r, cy - r * .2), (cx + r * .7, cy - r * .2)], fill=YEL, width=w)
+    d.ellipse((cx + r * .25, cy + r * .05, cx + r * 1.05, cy + r * .85), fill=BG1, outline=WHITE, width=w)
+    f = F("Black", int(s * .3)); t = "€"; d.text((cx + r * .65 - d.textlength(t, font=f) / 2, cy + r * .08), t, font=f, fill=WHITE)
+
+COVERS = [("how", ic_video), ("home", ic_home), ("invest", ic_invest), ("health", ic_health), ("pension", ic_pension), ("qa", ic_qa), ("loan", ic_loan)]
 CAT = {"home": ("HOME LOAN", ic_home), "invest": ("INVESTMENT PROPERTY", ic_invest),
-       "health": ("PRIVATE HEALTH INSURANCE", ic_health), "pension": ("PENSION", ic_pension)}
+       "health": ("PRIVATE HEALTH INSURANCE", ic_health), "pension": ("PENSION", ic_pension), "loan": ("PERSONAL LOAN", ic_loan)}
 
 def covers(out):
     os.makedirs(out, exist_ok=True)
