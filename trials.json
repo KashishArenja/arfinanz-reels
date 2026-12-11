@@ -1832,6 +1832,34 @@
           "status": "läuft"
         }
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "B-Roll als Trial (Zeiten-Test 19:30): GKV-Beitragsgrenze 2027 – bis €49/Monat mehr, „Find your salary“ – Muster 45 (eigener Hit GKV-Ehepartner 09.12. 3,35×)",
+      "keyword": "PKV",
+      "evaluate_after": "2026-12-19T19:30",
+      "status": "läuft",
+      "specs": "specs/2026-12-11_konkurrenz",
+      "sources": [
+        "SV-Rechengrößenverordnung 2027 (Bundesrat 20.11.2026, DRV): BBG KV/PV 6.375 €/Monat (2026: 5.812,50), Versicherungspflichtgrenze 84.150 €",
+        "BMG: durchschnittlicher Zusatzbeitrag 2027 = 2,9 %"
+      ],
+      "reels": [
+        {
+          "time": "19:30",
+          "format": "table_hook – roter Hook, 6-Zeilen-Gehaltstabelle (€7,000+ markiert), rote Zeile 84.150 → privat prüfen, gelbes Stichwort PKV",
+          "hook": "IT salary in Germany? 🇩🇪 SHOCK in January: your health insurance takes up to €49 more a month",
+          "spec": "k1_health_bbg.json",
+          "clip": "IMG_2855.MOV start 0.8 (Hochhaus, keine Person)",
+          "persons": 0,
+          "metricool_uuid": "-5698710308131224588",
+          "sound": "Super Soca (Instrumental) – Makana 5442350415868235 (music)",
+          "tiktok_youtube": {
+            "time": "13:30",
+            "uuid": "2731243469945520198"
+          }
+        }
+      ]
     }
   ]
 }
