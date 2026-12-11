@@ -1,0 +1,71 @@
+{
+ "start": 0.8,
+ "dur": 5.1,
+ "table_hook": true,
+ "table": {
+  "title": "Find your salary 👇",
+  "headers": [
+   "Salary a month",
+   "Extra a month",
+   "Extra a year"
+  ],
+  "rows": [
+   [
+    "€5,500",
+    "€0",
+    "€0"
+   ],
+   [
+    "€5,900",
+    "€8",
+    "€92"
+   ],
+   [
+    "€6,000",
+    "€16",
+    "€197"
+   ],
+   [
+    "€6,200",
+    "€34",
+    "€407"
+   ],
+   [
+    "€6,375",
+    "€49",
+    "€591"
+   ],
+   [
+    "€7,000+",
+    "€49",
+    "€591"
+   ]
+  ],
+  "highlight": 5,
+  "row_h": 58,
+  "note": "Before tax · public insurance · your share · avg. rate 2027"
+ },
+ "blocks": [
+  [
+   "IT salary in Germany? 🇩🇪 SHOCK in January: your health insurance takes up to €49 more a month",
+   58,
+   "red"
+  ],
+  [
+   "🇮🇳 €84,150+ a year? Check private",
+   48,
+   "red"
+  ],
+  [
+   "Comment PKV 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free public vs private check",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}
