@@ -1,0 +1,26 @@
+{
+ "start": 2.4,
+ "dur": 5.1,
+ "table_hook": true,
+ "table": {
+  "title": "Find your in-hand pay 👇",
+  "headers": ["In-hand a month", "They need at least"],
+  "rows": [
+   ["€2,500", "€120,000"],
+   ["€3,000", "€144,000"],
+   ["€3,500", "€168,000"],
+   ["€4,000", "€192,000"],
+   ["€4,500", "€216,000"],
+   ["€5,000", "€240,000"]
+  ],
+  "highlight": 2,
+  "row_h": 60,
+  "note": "Rule of thumb: 4× yearly in-hand pay, family with small kids."
+ },
+ "blocks": [
+  ["Wife and kids live on YOUR salary in Germany? 🇩🇪 BRUTAL truth: if something happens to you, they need 4 years of it", 56, "red"],
+  ["🇮🇳 Same idea as a term plan back home", 46, "red"],
+  ["Comment PROTECT 👇", 64, "yellow"],
+  ["Free term life guide for expats", 50, "yellow"]
+ ]
+}
