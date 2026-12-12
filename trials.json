@@ -1867,7 +1867,7 @@
       "keyword": "CALL / PENSION",
       "evaluate_after": "2026-12-13T16:30",
       "status": "läuft",
-      "note": "Nachgetragen 11.12. (B-Rolls vom Wochenplan, als TRIAL_REEL umgestellt 09.12.). 11.12. (~16 h): 16:00 1.528 Aufrufe, 0/2/0, 3-s 40,9 %; 16:30 1.673, 0/2/3, 3-s 33,3 % – beide 0,34–0,37× Median 4.472.",
+      "note": "Nachgetragen 11.12. (B-Rolls vom Wochenplan, als TRIAL_REEL umgestellt 09.12.). 11.12. (~16 h): 16:00 1.528 Aufrufe, 0/2/0, 3-s 40,9 %; 16:30 1.673, 0/2/3, 3-s 33,3 % – beide 0,34–0,37× Median 4.472. 12.12. (~40 h): 16:00 1.021 (0/2/0), 16:30 1.117 (0/2/3) – weiter < 0,3× Median.",
       "reels": [
         {
           "time": "16:00",
@@ -1896,8 +1896,8 @@
       "topic": "B-Roll als Trial (Zeiten-Test 11.12.): 07:30 Basisrente für die Ehefrau – €1.420 zurück bis 31.12. (PENSION) + 12:30 Gekündigt – 3 Wochen Frist, eigener Anwalt (CALL/Rechtsschutz)",
       "keyword": "PENSION / CALL",
       "evaluate_after": "2026-12-14T12:30",
-      "status": "läuft",
-      "note": "Nachgetragen 11.12. Zeiten-Test (07:30/12:30). Max-2-Trials-Regel → heute kein Recycling-Trial.",
+      "status": "07:30 teilen_empfohlen (12.12.), 12:30 läuft",
+      "note": "Nachgetragen 11.12. Zeiten-Test (07:30/12:30). Max-2-Trials-Regel → heute kein Recycling-Trial. 12.12. (~24 h): 07:30 Basisrente Ehefrau 7.773 Aufrufe, 48 Kommentare / 68 Saves / 99 Shares, 3-s 61,9 %, Ø 10,6 s → ABGEGANGEN (> Median normale Reels ~4.472) → Kashish 12.12. 'mit Followern teilen' gemeldet. 12:30 Kündigung 1.078, 0/3/0, 3-s 47,4 % (0,5×).",
       "reels": [
         {
           "time": "07:30",
@@ -1907,7 +1907,7 @@
           "metricool_uuid": "4208505342816701236",
           "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
           "audioType": "music",
-          "status": "läuft"
+          "status": "teilen_empfohlen (12.12.)"
         },
         {
           "time": "12:30",
@@ -1915,6 +1915,28 @@
           "hook": "Fired in Germany? 🇩🇪 You have only 3 weeks to fight it",
           "metricool_uuid": "4148123890543448030",
           "sound": "503254218286065 Last Summer – Giulio Cercato",
+          "audioType": "music",
+          "status": "läuft"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "topic": "B-Roll als Trial (Zeiten-Test Mo 08:00): Ein-Gehalt-Familie (Frau auf Spouse-Visum + Kinder) → Risikoleben mind. 4× Jahresnetto, 'Find your in-hand pay' – Muster 46 (eigener Trial-Hit 11.12. 07:30 Basisrente Ehefrau)",
+      "keyword": "PROTECT",
+      "evaluate_after": "2026-12-24T08:00",
+      "status": "läuft",
+      "specs": "specs/2026-12-12_konkurrenz",
+      "sources": [
+        "Verbraucherzentrale 'Risiko-Lebensversicherung: Schutz im Todesfall' (Stand 16.02.2026): Alleinverdiener – Familie mit kleinen Kindern mind. 4-faches, ältere Kinder 3-faches, kinderlose Paare 1-faches Jahresnettoeinkommen"
+      ],
+      "reels": [
+        {
+          "time": "08:00",
+          "format": "B-Roll Tabelle (table_hook)",
+          "hook": "Wife and kids live on YOUR salary in Germany? 🇩🇪 BRUTAL truth: if something happens to you, they need 4 years of it",
+          "metricool_uuid": "419805601437860019",
+          "sound": "1220205582894644 Sheesh – Sugartapes",
           "audioType": "music",
           "status": "läuft"
         }
