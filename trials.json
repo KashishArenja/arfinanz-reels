@@ -1867,7 +1867,7 @@
       "keyword": "CALL / PENSION",
       "evaluate_after": "2026-12-13T16:30",
       "status": "läuft",
-      "note": "Nachgetragen 11.12. (B-Rolls vom Wochenplan, als TRIAL_REEL umgestellt 09.12.). 11.12. (~16 h): 16:00 1.528 Aufrufe, 0/2/0, 3-s 40,9 %; 16:30 1.673, 0/2/3, 3-s 33,3 % – beide 0,34–0,37× Median 4.472. 12.12. (~40 h): 16:00 1.021 (0/2/0), 16:30 1.117 (0/2/3) – weiter < 0,3× Median.",
+      "note": "Nachgetragen 11.12. (B-Rolls vom Wochenplan, als TRIAL_REEL umgestellt 09.12.). 11.12. (~16 h): 16:00 1.528 Aufrufe, 0/2/0, 3-s 40,9 %; 16:30 1.673, 0/2/3, 3-s 33,3 % – beide 0,34–0,37× Median 4.472. 12.12. (~40 h): 16:00 1.021 (0/2/0), 16:30 1.117 (0/2/3) – weiter < 0,3× Median. | 12.12. 08:10 Trial-Prüfung (Median normale Reels 14.11.–11.12. = 4.360, 48 Reels): 16:00 Hausrat 1.764 Aufrufe (Reichweite 1.021), 0/2/0, 3-s 42,0 % (0,40×); 16:30 bAV 1.807 (Reichweite 1.117), 0/2/3, 3-s 35,2 % (0,41×) → läuft, 72-h-Grenze 13.12.",
       "reels": [
         {
           "time": "16:00",
@@ -1897,7 +1897,7 @@
       "keyword": "PENSION / CALL",
       "evaluate_after": "2026-12-14T12:30",
       "status": "07:30 teilen_empfohlen (12.12.), 12:30 läuft",
-      "note": "Nachgetragen 11.12. Zeiten-Test (07:30/12:30). Max-2-Trials-Regel → heute kein Recycling-Trial. 12.12. (~24 h): 07:30 Basisrente Ehefrau 7.773 Aufrufe, 48 Kommentare / 68 Saves / 99 Shares, 3-s 61,9 %, Ø 10,6 s → ABGEGANGEN (> Median normale Reels ~4.472) → Kashish 12.12. 'mit Followern teilen' gemeldet. 12:30 Kündigung 1.078, 0/3/0, 3-s 47,4 % (0,5×).",
+      "note": "Nachgetragen 11.12. Zeiten-Test (07:30/12:30). Max-2-Trials-Regel → heute kein Recycling-Trial. 12.12. (~24 h): 07:30 Basisrente Ehefrau 7.773 Aufrufe, 48 Kommentare / 68 Saves / 99 Shares, 3-s 61,9 %, Ø 10,6 s → ABGEGANGEN (> Median normale Reels ~4.472) → Kashish 12.12. 'mit Followern teilen' gemeldet. 12:30 Kündigung 1.078, 0/3/0, 3-s 47,4 % (0,5×). | 12.12. 08:10: 07:30 jetzt 18.024 Aufrufe (4,1×) – schon gemeldet, nicht erneut. 12:30 Kündigung 2.047 Aufrufe (Reichweite 1.078), 0/3/0, 3-s 47,4 % (0,47×) → läuft, 72-h-Grenze 14.12. 12:30.",
       "reels": [
         {
           "time": "07:30",
@@ -1916,7 +1916,8 @@
           "metricool_uuid": "4148123890543448030",
           "sound": "503254218286065 Last Summer – Giulio Cercato",
           "audioType": "music",
-          "status": "läuft"
+          "status": "läuft",
+          "url": "https://www.instagram.com/reel/DgzoLdDquRa/"
         }
       ]
     },
@@ -1936,6 +1937,35 @@
           "format": "B-Roll Tabelle (table_hook)",
           "hook": "Wife and kids live on YOUR salary in Germany? 🇩🇪 BRUTAL truth: if something happens to you, they need 4 years of it",
           "metricool_uuid": "419805601437860019",
+          "sound": "1220205582894644 Sheesh – Sugartapes",
+          "audioType": "music",
+          "status": "läuft"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "B-Roll als Trial (Zeiten-Test Sa 12.12.): 08:00 4 Baufi-Mythen für Inder (HOME) + 19:30 Nurse vs Software Dev (HOME, Berufsvergleich)",
+      "keyword": "HOME / HOME",
+      "evaluate_after": "2026-12-15T19:30",
+      "status": "läuft",
+      "note": "Nachgetragen 12.12. (Trial-Prüfung). Beide Slots von Zeiten-Test-Trials belegt → Max-2-Trials-Regel: heute KEIN Recycling-Trial. Beide audioType music geprüft.",
+      "reels": [
+        {
+          "time": "08:00",
+          "format": "B-Roll (Mythen ❌/✅, HOME)",
+          "url": "https://www.instagram.com/reel/Dg1uMeuhSfu/",
+          "hook": "Indians in Germany 🇩🇪: these 4 home loan myths keep you renting for years",
+          "metricool_uuid": "5012943712473729828",
+          "sound": "1351750949663964 Showcase – Shanice",
+          "audioType": "music",
+          "status": "läuft"
+        },
+        {
+          "time": "19:30",
+          "format": "B-Roll Berufsvergleich (vs_reel)",
+          "hook": "Nurse vs software developer in Germany 🇩🇪 – €1,280 difference every month",
+          "metricool_uuid": "428187914402089440",
           "sound": "1220205582894644 Sheesh – Sugartapes",
           "audioType": "music",
           "status": "läuft"
