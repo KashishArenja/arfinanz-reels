@@ -480,3 +480,7 @@ Kashish schickt Screenshots von Reels, die ihm gefallen – entweder direkt im C
 - Kein Thema/Winkel 2× in derselben Woche; viraler Winkel frühestens nach 3 Wochen wieder (Fehler Nov/Dez: 12× Indien-Familie, 5× Basisrente, 4× „1. Januar“ in 2 Wochen).
 - Nie 2 Reels derselben Säule am selben Tag. Power-Wort max. 2× pro Woche (HIDDEN war überall).
 - CTA: Baufi/Immobilie → HOME/STRATEGY · Rente → PENSION · Leben → PROTECT · PKV → PKV · andere Versicherungen → CALL.
+
+
+### Sound-Regel (ab 12.12.2026)
+- Whoosh NUR bei echten Schnitten (Clipwechsel) + Intro. KEIN Sound bei Inserts/Slides, Karten, Kinetic-Wort.
