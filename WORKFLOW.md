@@ -487,3 +487,6 @@ Kashish schickt Screenshots von Reels, die ihm gefallen – entweder direkt im C
 
 ### Sound-Regel (ab 12.12.2026)
 - Whoosh NUR bei echten Schnitten (Clipwechsel) + Intro. KEIN Sound bei Inserts/Slides, Karten, Kinetic-Wort.
+
+### Look-Regel (ab 13.12.2026)
+- Heller, natürlicher Grade statt dunklem Moody-Look: eq=contrast=1.12:brightness=0.02:saturation=1.12:gamma=1.04 + sanfte Kurve, leichte Vignette (PI/5), unsharp.
