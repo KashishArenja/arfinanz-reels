@@ -1971,6 +1971,25 @@
           "status": "läuft"
         }
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "topic": "B-Roll als Trial (Konkurrenz-Check 13.12., Muster 47): Ein-Gehalt-Familie → Baufi 'bank can still say YES' (HOME)",
+      "keyword": "HOME",
+      "evaluate_after": "2026-12-26T12:30",
+      "status": "geplant",
+      "note": "Eingeplant 13.12. Zeiten-Test 12:30, TikTok+YouTube 13:30 (uuid -8754072715932119183).",
+      "reels": [
+        {
+          "time": "12:30",
+          "format": "B-Roll Tabelle 'Find your in-hand pay' (HOME)",
+          "hook": "Only YOUR salary in Germany? 🇩🇪 Wife on spouse visa, 2 kids. SHOCK for many: the bank can still say YES",
+          "metricool_uuid": "-1150967765851421687",
+          "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
+          "audioType": "music",
+          "status": "geplant"
+        }
+      ]
     }
   ]
 }

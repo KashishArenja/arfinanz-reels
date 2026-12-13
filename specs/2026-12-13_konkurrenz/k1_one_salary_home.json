@@ -1,0 +1,64 @@
+{
+ "start": 7.45,
+ "dur": 5.1,
+ "table_hook": true,
+ "table": {
+  "title": "Find your in-hand pay 👇",
+  "headers": [
+   "In-hand a month",
+   "Home loan up to"
+  ],
+  "rows": [
+   [
+    "€3,000",
+    "€195,000"
+   ],
+   [
+    "€3,500",
+    "€228,000"
+   ],
+   [
+    "€4,000",
+    "€260,000"
+   ],
+   [
+    "€4,500",
+    "€293,000"
+   ],
+   [
+    "€5,000",
+    "€325,000"
+   ],
+   [
+    "€5,500",
+    "€358,000"
+   ]
+  ],
+  "highlight": 2,
+  "row_h": 60,
+  "note": "Example: EMI = 35% of in-hand, 4.46% interest + 2% repayment."
+ },
+ "blocks": [
+  [
+   "Only YOUR salary in Germany? 🇩🇪 Wife on spouse~visa, 2~kids. SHOCK for many: the bank can still say~YES",
+   56,
+   "red"
+  ],
+  [
+   "🏦 Banks check job + savings – not 2 salaries",
+   46,
+   "red"
+  ],
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}
