@@ -1866,7 +1866,7 @@
       "topic": "B-Roll als Trial (neuer Ablauf 09.12.): 16:00 Hausrat – Laptop gestohlen, Vermieter zahlt nichts (CALL) + 16:30 bAV – No EPF in Germany, Chef zahlt bis €608/Jahr (PENSION)",
       "keyword": "CALL / PENSION",
       "evaluate_after": "2026-12-13T16:30",
-      "status": "läuft",
+      "status": "kein_gewinner (13.12.)",
       "note": "Nachgetragen 11.12. (B-Rolls vom Wochenplan, als TRIAL_REEL umgestellt 09.12.). 11.12. (~16 h): 16:00 1.528 Aufrufe, 0/2/0, 3-s 40,9 %; 16:30 1.673, 0/2/3, 3-s 33,3 % – beide 0,34–0,37× Median 4.472. 12.12. (~40 h): 16:00 1.021 (0/2/0), 16:30 1.117 (0/2/3) – weiter < 0,3× Median. | 12.12. 08:10 Trial-Prüfung (Median normale Reels 14.11.–11.12. = 4.360, 48 Reels): 16:00 Hausrat 1.764 Aufrufe (Reichweite 1.021), 0/2/0, 3-s 42,0 % (0,40×); 16:30 bAV 1.807 (Reichweite 1.117), 0/2/3, 3-s 35,2 % (0,41×) → läuft, 72-h-Grenze 13.12.",
       "reels": [
         {
@@ -1877,7 +1877,16 @@
           "metricool_uuid": "-4650390644656290927",
           "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
           "audioType": "music",
-          "status": "läuft"
+          "status": "kein_gewinner",
+          "results_13_12": {
+            "views": 1770,
+            "reach": 1023,
+            "comments": 0,
+            "saves": 2,
+            "shares": 0,
+            "rate3s": 42.0,
+            "x_median": 0.42
+          }
         },
         {
           "time": "16:30",
@@ -1887,7 +1896,16 @@
           "metricool_uuid": "9217476413655106176",
           "sound": "851305135953613 Dale – Giulio Cercato",
           "audioType": "music",
-          "status": "läuft"
+          "status": "kein_gewinner",
+          "results_13_12": {
+            "views": 1811,
+            "reach": 1119,
+            "comments": 0,
+            "saves": 2,
+            "shares": 3,
+            "rate3s": 35.2,
+            "x_median": 0.43
+          }
         }
       ]
     },
@@ -1917,7 +1935,16 @@
           "sound": "503254218286065 Last Summer – Giulio Cercato",
           "audioType": "music",
           "status": "läuft",
-          "url": "https://www.instagram.com/reel/DgzoLdDquRa/"
+          "url": "https://www.instagram.com/reel/DgzoLdDquRa/",
+          "results_13_12": {
+            "views": 2308,
+            "reach": 1184,
+            "comments": 0,
+            "saves": 3,
+            "shares": 0,
+            "rate3s": 48.1,
+            "x_median": 0.54
+          }
         }
       ]
     },
@@ -1948,7 +1975,7 @@
       "topic": "B-Roll als Trial (Zeiten-Test Sa 12.12.): 08:00 4 Baufi-Mythen für Inder (HOME) + 19:30 Nurse vs Software Dev (HOME, Berufsvergleich)",
       "keyword": "HOME / HOME",
       "evaluate_after": "2026-12-15T19:30",
-      "status": "läuft",
+      "status": "08:00 läuft, 19:30 teilen_empfohlen (13.12.)",
       "note": "Nachgetragen 12.12. (Trial-Prüfung). Beide Slots von Zeiten-Test-Trials belegt → Max-2-Trials-Regel: heute KEIN Recycling-Trial. Beide audioType music geprüft.",
       "reels": [
         {
@@ -1959,7 +1986,16 @@
           "metricool_uuid": "5012943712473729828",
           "sound": "1351750949663964 Showcase – Shanice",
           "audioType": "music",
-          "status": "läuft"
+          "status": "läuft",
+          "results_13_12": {
+            "views": 3134,
+            "reach": 1502,
+            "comments": 1,
+            "saves": 3,
+            "shares": 0,
+            "rate3s": 57.1,
+            "x_median": 0.74
+          }
         },
         {
           "time": "19:30",
@@ -1968,7 +2004,16 @@
           "metricool_uuid": "428187914402089440",
           "sound": "1220205582894644 Sheesh – Sugartapes",
           "audioType": "music",
-          "status": "läuft"
+          "status": "teilen_empfohlen (13.12.)",
+          "results_13_12": {
+            "views": 9131,
+            "reach": 4146,
+            "comments": 0,
+            "saves": 8,
+            "shares": 7,
+            "rate3s": 55.5,
+            "x_median": 2.15
+          }
         }
       ]
     },
@@ -1988,6 +2033,33 @@
           "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
           "audioType": "music",
           "status": "geplant"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "B-Roll als Trial (Zeiten-Test So 13.12.): 12:30 Kfz-Regionalklasse 2027 (CALL) + 19:30 Rente ab 30 'Find your salary' (PENSION) – nachgetragen 13.12.",
+      "evaluate_after": "2026-12-16T19:30",
+      "status": "läuft",
+      "note": "Am 10.12. eingeplant, in trials.json am 13.12. nachgetragen. Slots belegt → kein Recycling am 13.12. (Max-2-Trials-Regel).",
+      "reels": [
+        {
+          "time": "12:30",
+          "format": "B-Roll News (CALL)",
+          "hook": "Car in Germany? 🇩🇪 4.8 million drivers pay more for car insurance in 2027",
+          "metricool_uuid": "-5569706316293846410",
+          "sound": "344621657711735 Dirty – Tony Dark Eyes",
+          "audioType": "music",
+          "status": "läuft"
+        },
+        {
+          "time": "19:30",
+          "format": "B-Roll Tabelle 'Find your salary' (PENSION)",
+          "hook": "Came to Germany at 30? 🇩🇪 BRUTAL truth: €5,000 pay a month = about €1,800 state pension",
+          "metricool_uuid": "-4794082299391556856",
+          "sound": "5490902791025441 C'est La Vie – Jennah Bell",
+          "audioType": "music",
+          "status": "läuft"
         }
       ]
     }
