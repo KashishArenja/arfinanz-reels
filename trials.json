@@ -2062,6 +2062,25 @@
           "status": "läuft"
         }
       ]
+    },
+    {
+      "date": "2027-01-02",
+      "topic": "B-Roll als Trial (Konkurrenz-Check 14.12., Muster 48): Berufsvergleich als Familien-Haushalt – 2 Nurses vs 1 IT-Gehalt mit Frau auf Spouse-Visum (HOME)",
+      "keyword": "HOME",
+      "evaluate_after": "2027-01-05T19:30",
+      "status": "geplant",
+      "note": "Eingeplant 14.12. Abend-Trial 19:30 (Zeiten-Test: 19:30 bisher stärkster Slot), TikTok+YouTube 11:00 (uuid 6523977372812657636).",
+      "reels": [
+        {
+          "time": "19:30",
+          "format": "B-Roll Berufsvergleich (vs_reel) Haushalt",
+          "hook": "2 NURSES vs 1 IT SALARY – Which family gets MORE? 🇩🇪",
+          "metricool_uuid": "7567951606424751128",
+          "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "status": "geplant"
+        }
+      ]
     }
   ]
 }
