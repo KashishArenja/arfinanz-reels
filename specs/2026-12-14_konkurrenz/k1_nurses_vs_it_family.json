@@ -1,0 +1,21 @@
+{
+ "row_y": 900,
+ "row_h": 70,
+ "row_gap": 10,
+ "dur": 5.1,
+ "left_style": "orange",
+ "right_style": "white",
+ "mid_y": 700,
+ "start": 0.3,
+ "left": "2 NURSES 👩‍⚕️👨‍⚕️",
+ "right": "1 IT SALARY 💻",
+ "mid": "Which family gets MORE? 🇩🇪",
+ "rows": [
+  ["€92,700/year", "Family Gross", "€75,610/year"],
+  ["€5,060/month", "In-hand / Month", "€4,290/month"],
+  ["€329,000", "Max Home Loan", "€279,000"],
+  ["+€76/month", "Pension / Work Year", "+€62/month"]
+ ],
+ "cta": "Comment HOME 👇",
+ "cta2": "Free home-buying guide for expats"
+}
