@@ -1,0 +1,51 @@
+{
+ "hook": "How an Indian expat buys a flat in Nuremberg, Germany 🇩🇪 that pays +€106 EVERY month after tax",
+ "headers": [
+  "EVERY MONTH",
+  "EURO"
+ ],
+ "widths": [
+  0.62,
+  0.38
+ ],
+ "rows": [
+  [
+   "Rent from 3 rooms",
+   "+€1,660"
+  ],
+  [
+   "Bank EMI",
+   "–€1,410"
+  ],
+  [
+   "Building costs",
+   "–€101"
+  ],
+  [
+   "Left before tax",
+   "+€149"
+  ],
+  [
+   "Tax",
+   "–€43"
+  ],
+  [
+   "In your pocket",
+   "+€106"
+  ]
+ ],
+ "colors": [
+  "white",
+  "yel"
+ ],
+ "highlight": 5,
+ "footer": [
+  "Real flat in Nuremberg · 56 m² · €310,000",
+  "🇮🇳 Blue Card? Banks finance rental flats too"
+ ],
+ "cta": "Comment STRATEGY for the free guide 👇",
+ "clip": "IMG_0570.MOV",
+ "start": 0.3,
+ "dur": 5.1,
+ "speed": 1.0
+}
