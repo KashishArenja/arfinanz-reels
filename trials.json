@@ -2164,6 +2164,81 @@
           "status": "geplant"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Wochenpaket 14.12. (B-Roll als Trial): 07:30 Berufsunfähigkeit (CALL) + 12:30 Privathaftpflicht (CALL)",
+      "keyword": "CALL",
+      "evaluate_after": "2026-12-21T12:30",
+      "status": "läuft",
+      "note": "Von Kashish am 14.12. freigegeben. TT+YT je 11:00/13:30 mit Musik-Version. 19:30 noch frei.",
+      "reels": [
+        {
+          "time": "07:30",
+          "format": "Liste (BU)",
+          "hook": "Can't work because of illness in Germany? 🇩🇪 WAKE-UP call: your rent keeps coming – the state pays on average €1,041 a month",
+          "metricool_uuid": "1092431056952642147",
+          "sound": "1220205582894644 Sheesh – Sugartapes",
+          "audioType": "music",
+          "status": "geplant"
+        },
+        {
+          "time": "12:30",
+          "format": "Liste (Haftpflicht)",
+          "hook": "Broke your neighbour's window in Germany? 🇩🇪 DANGEROUS mistake: no €48 liability insurance – you pay it all yourself",
+          "metricool_uuid": "-4323171647287308660",
+          "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "status": "geplant"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "Wochenpaket 14.12. (B-Roll als Trial): 19:30 bAV beim Jobwechsel (PENSION)",
+      "keyword": "PENSION",
+      "evaluate_after": "2026-12-22T19:30",
+      "status": "läuft",
+      "note": "Von Kashish am 14.12. freigegeben. TT+YT 13:30. 12:30 noch frei.",
+      "reels": [
+        {
+          "time": "19:30",
+          "format": "Liste (bAV)",
+          "hook": "Changing jobs in Germany? 🇩🇪 Your boss's extra pension money can be GONE if you leave before 3 years",
+          "metricool_uuid": "-5334670048870117881",
+          "sound": "503254218286065 Last Summer – Giulio Cercato",
+          "audioType": "music",
+          "status": "geplant"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "topic": "Wochenpaket 14.12. (B-Roll als Trial): 08:00 AVD Familien-Tabelle (AVD) + 12:30 Miete = EMI (HOME)",
+      "keyword": "AVD / HOME",
+      "evaluate_after": "2026-12-23T12:30",
+      "status": "läuft",
+      "note": "Von Kashish am 14.12. freigegeben. TT+YT 11:00/13:30. 19:30 noch frei.",
+      "reels": [
+        {
+          "time": "08:00",
+          "format": "Farbtabelle 'Find your family'",
+          "hook": "Parents in Germany? 🇩🇪 From 1 January the state adds a BONUS of up to €1,140 a year to your pension",
+          "metricool_uuid": "2418166330088835826",
+          "sound": "1351750949663964 Showcase – Shanice",
+          "audioType": "music",
+          "status": "geplant"
+        },
+        {
+          "time": "12:30",
+          "format": "Farbtabelle 'Find your rent'",
+          "hook": "Paying €1,200 rent in Germany? 🇩🇪 SHOCK: that's the EMI of a €223,000 home loan",
+          "metricool_uuid": "3866627113577171960",
+          "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
+          "audioType": "music",
+          "status": "geplant"
+        }
+      ]
     }
   ]
 }
