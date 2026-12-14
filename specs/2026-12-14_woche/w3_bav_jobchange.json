@@ -1,0 +1,29 @@
+{
+ "start": 0.3,
+ "dur": 5.1,
+ "list": {
+  "title": "Changing jobs in Germany? 🇩🇪 Your boss's extra pension money can be GONE if you leave before 3 years",
+  "items": [
+   "✅ From YOUR salary: yours from day 1",
+   "✅ Boss's 15% top-up on it: yours from day 1",
+   "📅 Boss's own extra: yours after 3 years",
+   "📦 Take it to the new job: ask within 1 year",
+   "📌 Get your pension papers before you leave",
+   "🇮🇳 Blue Card job switch? Check this first"
+  ],
+  "align": "top",
+  "side": "left"
+ },
+ "blocks": [
+  [
+   "Comment PENSION 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free pension guide for expats",
+   50,
+   "yellow"
+  ]
+ ]
+}

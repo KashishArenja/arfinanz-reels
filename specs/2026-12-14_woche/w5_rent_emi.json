@@ -1,0 +1,55 @@
+{
+ "hook": "Paying €1,200 rent in Germany? 🇩🇪 SHOCK: that's the EMI of a €223,000 home loan. Find your rent 👇",
+ "headers": [
+  "RENT / MONTH",
+  "10 YEARS OF RENT",
+  "SAME EMI = LOAN OF"
+ ],
+ "rows": [
+  [
+   "€800",
+   "€96,000",
+   "€149,000"
+  ],
+  [
+   "€1,000",
+   "€120,000",
+   "€186,000"
+  ],
+  [
+   "€1,200",
+   "€144,000",
+   "€223,000"
+  ],
+  [
+   "€1,500",
+   "€180,000",
+   "€279,000"
+  ],
+  [
+   "€1,800",
+   "€216,000",
+   "€334,000"
+  ],
+  [
+   "€2,200",
+   "€264,000",
+   "€409,000"
+  ]
+ ],
+ "colors": [
+  "yel",
+  "red",
+  "green"
+ ],
+ "highlight": 2,
+ "footer": [
+  "🇮🇳 Blue Card? Many German banks lend to you too",
+  "4.46% fixed 10 yrs + 2% paid off a year · rounded · plus buying costs"
+ ],
+ "cta": "Comment HOME for the free guide 👇",
+ "start": 2.3,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}

@@ -1,0 +1,55 @@
+{
+ "hook": "Parents in Germany? 🇩🇪 From 1 January the state adds a BONUS of up to €1,140 a year to your pension. Find your family 👇",
+ "headers": [
+  "YOUR FAMILY",
+  "YOU SAVE / YEAR",
+  "STATE ADDS / YEAR"
+ ],
+ "rows": [
+  [
+   "Just you",
+   "€1,800",
+   "€540"
+  ],
+  [
+   "You + 1 kid",
+   "€1,800",
+   "€840"
+  ],
+  [
+   "You + 2 kids",
+   "€1,800",
+   "€1,140"
+  ],
+  [
+   "You + 3 kids",
+   "€1,800",
+   "€1,440"
+  ],
+  [
+   "Couple, 2 jobs",
+   "€3,600",
+   "€1,080"
+  ],
+  [
+   "Couple + 2 kids",
+   "€3,600",
+   "€1,680"
+  ]
+ ],
+ "colors": [
+  "yel",
+  "white",
+  "green"
+ ],
+ "highlight": 2,
+ "footer": [
+  "🇮🇳 Kids live in India? No Kindergeld here = no child bonus",
+  "New pension depot (AVD) from 01.01.2027: €150 a month each, Kindergeld for every kid"
+ ],
+ "cta": "Comment AVD for the free AVD guide 👇",
+ "start": 0.3,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}

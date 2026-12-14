@@ -1,0 +1,29 @@
+{
+ "start": 0.6,
+ "dur": 5.1,
+ "list": {
+  "title": "Can't work because of illness in Germany? 🇩🇪 WAKE-UP call: your rent keeps coming – the state pays on average €1,041 a month",
+  "items": [
+   "💼 Only if you can't do ANY job 3 hours a day",
+   "🤏 Can work 3–6 hours? Only half of it",
+   "📅 Usually only after 5 years paid in",
+   "🇮🇳 Came late = fewer years = less money",
+   "🛡️ Disability insurance pays for YOUR job",
+   "✅ Sign while healthy – health questions decide"
+  ],
+  "align": "top"
+ },
+ "blocks": [
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free disability insurance check",
+   50,
+   "yellow"
+  ]
+ ],
+ "avoid_heads": false
+}
