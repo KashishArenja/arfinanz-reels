@@ -7,29 +7,29 @@
  "right_style": "white",
  "mid_y": 700,
  "start": 0.3,
- "left": "1 IT SALARY 💻",
- "right": "2 NURSES 👩‍⚕️👨‍⚕️",
+ "left": "2 NURSES 👩‍⚕️👨‍⚕️",
+ "right": "1 IT SALARY 💻",
  "mid": "Which family gets MORE? 🇩🇪",
  "rows": [
   [
-   "€75,610/year",
+   "€92,700/year",
    "Family Gross",
-   "€92,700/year"
+   "€75,610/year"
   ],
   [
-   "€4,290/month",
+   "€5,060/month",
    "In-hand / Month",
-   "€5,060/month"
+   "€4,290/month"
   ],
   [
-   "€279,000",
+   "€329,000",
    "Max Home Loan",
-   "€329,000"
+   "€279,000"
   ],
   [
-   "+€62/month",
+   "+€76/month",
    "Pension / Work Year",
-   "+€76/month"
+   "+€62/month"
   ]
  ],
  "cta": "Comment HOME 👇",
