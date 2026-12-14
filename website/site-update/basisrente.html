@@ -514,7 +514,7 @@ const STEPS = {
              {label:"Yes, I want to stay flexible", value:"yes"},
              {label:"A bit of both", value:"mix"}],
     next:"monthly" },
-  monthly:{ type:"number", key:"monthly", ch:1, unit:"€ / month", min:25, max:3000, ph:"300",
+  monthly:{ type:"number", key:"monthly", ch:1, unit:"€ / month", min:25, max:3000, ph:"500",
     q:"How much could you put in each month?", lead:"You can change it any time, and pause if you need to.", next:"onetime" },
   onetime:{ type:"number", key:"onetime", ch:1, unit:"€", min:0, max:70000, ph:"0", allowZero:true,
     q:()=>`Could you add a one-time amount before 31 December?`,
