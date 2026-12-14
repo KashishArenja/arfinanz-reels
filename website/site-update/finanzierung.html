@@ -383,7 +383,7 @@ const CONFIG = {
   mortgageSpread: [-0.17, 0, 0.26],          // Sparda / Volksbank (= weekly value) / Sparkasse
   personalSpread: [0, 0.39, 0.84, 1.49],     // ING / Postbank / Deutsche Bank / TARGOBANK
   fallbackRates: {
-    mortgage: {rates:[4.2,4.37,4.63], asOf:null},   // only used if rates.json is older than 10 days
+    mortgage: {rates:[4.17,4.34,4.60], asOf:null},   // only used if /api/rates cannot be reached at all
     personal: {rates:[5.9,6.29,6.74,7.39], asOf:"2026-12"}   // effective p.a.; ING 5.9 % (set by AR Finanz), uneven steps
   },
   repayment: 0.015,          // 1.5 % initial repayment
@@ -619,9 +619,10 @@ function toRates(d){
   if(d&&d.mortgage&&d.mortgage.rates&&d.personal) return d;
   if(d&&typeof d.mortgage10y==="number"){
     const age=d.updated?(Date.now()-Date.parse(d.updated))/864e5:0;
-    if(age>10) throw 0;                       // older than 10 days: use the fallback
+    // Never hide or replace the weekly rate: always show the latest value from rates.json.
+    // If it is older than 10 days, only the label changes from "this week's rates (CWxx)" to "rates for <month>".
     const off=(x,o)=>o.map(k=>+(x+k).toFixed(2));   // exact weekly value in the middle, uneven spreads like real bank offers
-    return {mortgage:{rates:off(d.mortgage10y,CONFIG.mortgageSpread),asOf:d.updated||null,week:d.week||null},
+    return {mortgage:{rates:off(d.mortgage10y,CONFIG.mortgageSpread),asOf:d.updated||null,week:age>10?null:(d.week||null)},
             personal:typeof d.personal==="number"?{rates:off(d.personal,CONFIG.personalSpread),asOf:d.updated||null}:CONFIG.fallbackRates.personal};
   }
   throw 0;
