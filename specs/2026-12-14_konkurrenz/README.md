@@ -14,3 +14,4 @@
 
 ## Korrektur 14.12. (Kashish)
 - „IT-Salary auf die andere Seite, alles mittiger, der Linke freut sich“ → v2: „1 IT SALARY 💻“ links (orange), „2 NURSES“ rechts, Werte getauscht, vs_reel.py symmetrisch um x = 540. Beide Metricool-Posts per updateScheduledPost auf das neue Video umgestellt (IG uuid 7567951606424751128, audioType music ✅; TT/YT uuid 6523977372812657636). Caption: IT-Zeile zuerst.
+- Danach Kashish: „sorry davor war richtig“ → v3: wieder „2 NURSES“ links, „1 IT SALARY“ rechts, Mittigkeit bleibt. Beide Posts erneut per updateScheduledPost umgestellt (audioType music ✅). Caption wieder Pflege-Zeile zuerst.
