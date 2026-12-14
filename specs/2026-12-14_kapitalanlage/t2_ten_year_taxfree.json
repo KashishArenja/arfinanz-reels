@@ -1,0 +1,55 @@
+{
+ "hook": "Rental flat in Germany? 🇩🇪 Keep it 10 years and €65,700 profit is TAX-FREE. Find your flat 👇",
+ "headers": [
+  "BOUGHT FOR",
+  "WORTH IN 10 YEARS",
+  "TAX-FREE PROFIT"
+ ],
+ "rows": [
+  [
+   "€200,000",
+   "€243,800",
+   "€43,800"
+  ],
+  [
+   "€250,000",
+   "€304,700",
+   "€54,700"
+  ],
+  [
+   "€300,000",
+   "€365,700",
+   "€65,700"
+  ],
+  [
+   "€350,000",
+   "€426,600",
+   "€76,600"
+  ],
+  [
+   "€400,000",
+   "€487,600",
+   "€87,600"
+  ],
+  [
+   "€500,000",
+   "€609,500",
+   "€109,500"
+  ]
+ ],
+ "colors": [
+  "yel",
+  "white",
+  "green"
+ ],
+ "highlight": 2,
+ "footer": [
+  "🇮🇳 Sell earlier = profit taxed like salary",
+  "Example: value +2% a year · private owner · § 23 EStG · no tax advice"
+ ],
+ "cta": "Comment STRATEGY for the free guide 👇",
+ "start": 0.5,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}

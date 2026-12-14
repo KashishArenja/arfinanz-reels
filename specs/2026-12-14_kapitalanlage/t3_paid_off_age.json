@@ -1,0 +1,55 @@
+{
+ "hook": "Rental flat in Germany at 30? 🇩🇪 Pay off 2% a year and the loan is GONE at 56. Find your speed 👇",
+ "headers": [
+  "YOU PAY OFF",
+  "EMI ON €300,000",
+  "LOAN GONE AT"
+ ],
+ "rows": [
+  [
+   "1% a year",
+   "€1,360",
+   "age 68"
+  ],
+  [
+   "2% a year",
+   "€1,620",
+   "age 56"
+  ],
+  [
+   "3% a year",
+   "€1,860",
+   "age 50"
+  ],
+  [
+   "4% a year",
+   "€2,120",
+   "age 46"
+  ],
+  [
+   "5% a year",
+   "€2,360",
+   "age 44"
+  ],
+  [
+   "6% a year",
+   "€2,620",
+   "age 42"
+  ]
+ ],
+ "colors": [
+  "yel",
+  "white",
+  "green"
+ ],
+ "highlight": 1,
+ "footer": [
+  "🇮🇳 Your tenant's rent helps pay every EMI",
+  "Example: start at 30, 4.46% fixed for the whole loan, rounded"
+ ],
+ "cta": "Comment STRATEGY for the free guide 👇",
+ "start": 4.0,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}
