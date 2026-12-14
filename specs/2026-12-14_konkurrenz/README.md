@@ -11,3 +11,6 @@
 - Zahlen (Python, §32a EStG 2026, SV 2026: RV 9,3 %, AV 1,3 %, KV 7,3 % + 1,45 %, PV 2,4 % kinderlos, BBG 101.400 / 69.750): Pflege TVöD P8 Stufe 3 €46.350 → €2.531 netto je Person → Paar €5.061; Software Dev Median €75.610, verheiratet, Splitting, Frau ohne Einkommen (Familienversicherung) → €4.288 → Differenz €773. Kredit = 35 % Netto × 12 ÷ (4,46 % + 2 %) → €329.000 vs €279.000. Rente je Arbeitsjahr: €46.350/€51.944 × €42,52 = €37,94 × 2 = €76; €75.610 → €62. Kontrolle: Rechner trifft die alten Werte (€3.810 / €2.530 Single).
 - Quellen: TVöD P8 und Entgeltatlas-Median wie Berufsvergleich 02.12. (specs/2026-12-02_berufe); Baufi24 Ø 10-J.-Zins November 2026 4,46 % (wie 13.12.); Rentenwert €42,52, Durchschnittsentgelt 2026 €51.944.
 - Danach prüfen (72 h → 05.01. 19:30): trägt der Haushalts-Vergleich wie der Personen-Vergleich (Shares „send to a friend whose family lives on one salary“, Kommentare „Which family are you?“)?
+
+## Korrektur 14.12. (Kashish)
+- „IT-Salary auf die andere Seite, alles mittiger, der Linke freut sich“ → v2: „1 IT SALARY 💻“ links (orange), „2 NURSES“ rechts, Werte getauscht, vs_reel.py symmetrisch um x = 540. Beide Metricool-Posts per updateScheduledPost auf das neue Video umgestellt (IG uuid 7567951606424751128, audioType music ✅; TT/YT uuid 6523977372812657636). Caption: IT-Zeile zuerst.
