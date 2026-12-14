@@ -2239,6 +2239,63 @@
           "status": "geplant"
         }
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Kapitalanlage-Trial (3. Slot, Kashish 14.12.)",
+      "keyword": "STRATEGY",
+      "evaluate_after": "2026-12-17T19:30",
+      "status": "läuft",
+      "note": "3-Trials-pro-Tag-Regel ab 14.12.",
+      "reels": [
+        {
+          "time": "19:30",
+          "format": "Farbtabelle",
+          "hook": "Rental flat in Germany at 30? 🇩🇪 Pay off 2% a year and the loan is GONE at 56",
+          "metricool_uuid": "2549381174507753149",
+          "sound": "344621657711735 Dirty – Tony Dark Eyes",
+          "audioType": "music",
+          "status": "geplant"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Kapitalanlage-Trial (3. Slot, Kashish 14.12.)",
+      "keyword": "STRATEGY",
+      "evaluate_after": "2026-12-18T12:30",
+      "status": "läuft",
+      "note": "3-Trials-pro-Tag-Regel ab 14.12.",
+      "reels": [
+        {
+          "time": "12:30",
+          "format": "Farbtabelle",
+          "hook": "€300,000 rental flat in Germany? 🇩🇪 Your tenant pays €1,000 of the EMI – you add only €620 a month",
+          "metricool_uuid": "-4205934416034837701",
+          "sound": "1351750949663964 Showcase – Shanice",
+          "audioType": "music",
+          "status": "geplant"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Kapitalanlage-Trial (3. Slot, Kashish 14.12.)",
+      "keyword": "STRATEGY",
+      "evaluate_after": "2026-12-19T08:00",
+      "status": "läuft",
+      "note": "3-Trials-pro-Tag-Regel ab 14.12.",
+      "reels": [
+        {
+          "time": "08:00",
+          "format": "Farbtabelle",
+          "hook": "Rental flat in Germany? 🇩🇪 Keep it 10 years and €65,700 profit is TAX-FREE",
+          "metricool_uuid": "95735779657272682",
+          "sound": "1220205582894644 Sheesh – Sugartapes",
+          "audioType": "music",
+          "status": "geplant"
+        }
+      ]
     }
   ]
 }
