@@ -1914,8 +1914,8 @@
       "topic": "B-Roll als Trial (Zeiten-Test 11.12.): 07:30 Basisrente für die Ehefrau – €1.420 zurück bis 31.12. (PENSION) + 12:30 Gekündigt – 3 Wochen Frist, eigener Anwalt (CALL/Rechtsschutz)",
       "keyword": "PENSION / CALL",
       "evaluate_after": "2026-12-14T12:30",
-      "status": "07:30 teilen_empfohlen (12.12.), 12:30 läuft",
-      "note": "Nachgetragen 11.12. Zeiten-Test (07:30/12:30). Max-2-Trials-Regel → heute kein Recycling-Trial. 12.12. (~24 h): 07:30 Basisrente Ehefrau 7.773 Aufrufe, 48 Kommentare / 68 Saves / 99 Shares, 3-s 61,9 %, Ø 10,6 s → ABGEGANGEN (> Median normale Reels ~4.472) → Kashish 12.12. 'mit Followern teilen' gemeldet. 12:30 Kündigung 1.078, 0/3/0, 3-s 47,4 % (0,5×). | 12.12. 08:10: 07:30 jetzt 18.024 Aufrufe (4,1×) – schon gemeldet, nicht erneut. 12:30 Kündigung 2.047 Aufrufe (Reichweite 1.078), 0/3/0, 3-s 47,4 % (0,47×) → läuft, 72-h-Grenze 14.12. 12:30.",
+      "status": "07:30 teilen_empfohlen (12.12.), 12:30 kein_gewinner (14.12.)",
+      "note": "Nachgetragen 11.12. Zeiten-Test (07:30/12:30). Max-2-Trials-Regel → heute kein Recycling-Trial. 12.12. (~24 h): 07:30 Basisrente Ehefrau 7.773 Aufrufe, 48 Kommentare / 68 Saves / 99 Shares, 3-s 61,9 %, Ø 10,6 s → ABGEGANGEN (> Median normale Reels ~4.472) → Kashish 12.12. 'mit Followern teilen' gemeldet. 12:30 Kündigung 1.078, 0/3/0, 3-s 47,4 % (0,5×). | 12.12. 08:10: 07:30 jetzt 18.024 Aufrufe (4,1×) – schon gemeldet, nicht erneut. 12:30 Kündigung 2.047 Aufrufe (Reichweite 1.078), 0/3/0, 3-s 47,4 % (0,47×) → läuft, 72-h-Grenze 14.12. 12:30. | 14.12. 08:10 (Median normale Reels 16.11.–13.12. = 4.228, 48 Reels): 07:30 jetzt 28.073 Aufrufe, 93/129/167 (6,6×) – schon gemeldet. 12:30 Kündigung ~68 h: 2.372 (0,56×), 0/4/0, 3-s 48,6 %, +64 Aufrufe in 24 h → Median bis 72 h unerreichbar → kein_gewinner.",
       "reels": [
         {
           "time": "07:30",
@@ -1925,7 +1925,16 @@
           "metricool_uuid": "4208505342816701236",
           "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
           "audioType": "music",
-          "status": "teilen_empfohlen (12.12.)"
+          "status": "teilen_empfohlen (12.12.)",
+          "results_14_12": {
+            "views": 28073,
+            "reach": 12067,
+            "comments": 93,
+            "saves": 129,
+            "shares": 167,
+            "rate3s": 62.2,
+            "x_median": 6.64
+          }
         },
         {
           "time": "12:30",
@@ -1934,7 +1943,7 @@
           "metricool_uuid": "4148123890543448030",
           "sound": "503254218286065 Last Summer – Giulio Cercato",
           "audioType": "music",
-          "status": "läuft",
+          "status": "kein_gewinner (14.12.)",
           "url": "https://www.instagram.com/reel/DgzoLdDquRa/",
           "results_13_12": {
             "views": 2308,
@@ -1944,6 +1953,15 @@
             "shares": 0,
             "rate3s": 48.1,
             "x_median": 0.54
+          },
+          "results_14_12": {
+            "views": 2372,
+            "reach": 1205,
+            "comments": 0,
+            "saves": 4,
+            "shares": 0,
+            "rate3s": 48.6,
+            "x_median": 0.56
           }
         }
       ]
@@ -1995,6 +2013,15 @@
             "shares": 0,
             "rate3s": 57.1,
             "x_median": 0.74
+          },
+          "results_14_12": {
+            "views": 3416,
+            "reach": 1619,
+            "comments": 1,
+            "saves": 3,
+            "shares": 0,
+            "rate3s": 58.1,
+            "x_median": 0.81
           }
         },
         {
@@ -2013,6 +2040,15 @@
             "shares": 7,
             "rate3s": 55.5,
             "x_median": 2.15
+          },
+          "results_14_12": {
+            "views": 26034,
+            "reach": 11270,
+            "comments": 6,
+            "saves": 30,
+            "shares": 16,
+            "rate3s": 58.3,
+            "x_median": 6.16
           }
         }
       ]
@@ -2040,8 +2076,8 @@
       "date": "2026-12-13",
       "topic": "B-Roll als Trial (Zeiten-Test So 13.12.): 12:30 Kfz-Regionalklasse 2027 (CALL) + 19:30 Rente ab 30 'Find your salary' (PENSION) – nachgetragen 13.12.",
       "evaluate_after": "2026-12-16T19:30",
-      "status": "läuft",
-      "note": "Am 10.12. eingeplant, in trials.json am 13.12. nachgetragen. Slots belegt → kein Recycling am 13.12. (Max-2-Trials-Regel).",
+      "status": "12:30 läuft, 19:30 teilen_empfohlen (14.12.)",
+      "note": "Am 10.12. eingeplant, in trials.json am 13.12. nachgetragen. Slots belegt → kein Recycling am 13.12. (Max-2-Trials-Regel). | 14.12. 08:10: 19:30 Rente ab 30 nach ~13 h 9.677 Aufrufe (2,29× Median 4.228), 4 Kommentare/6 Saves/1 Share, 3-s 52,5 % → ABGEGANGEN → Kashish 14.12. „mit Followern teilen“ gemeldet. 12:30 Kfz 839 (0,20×), 0/0/0, 3-s 36,8 % → läuft.",
       "reels": [
         {
           "time": "12:30",
@@ -2050,7 +2086,16 @@
           "metricool_uuid": "-5569706316293846410",
           "sound": "344621657711735 Dirty – Tony Dark Eyes",
           "audioType": "music",
-          "status": "läuft"
+          "status": "läuft",
+          "results_14_12": {
+            "views": 839,
+            "reach": 522,
+            "comments": 0,
+            "saves": 0,
+            "shares": 0,
+            "rate3s": 36.8,
+            "x_median": 0.2
+          }
         },
         {
           "time": "19:30",
@@ -2059,7 +2104,16 @@
           "metricool_uuid": "-4794082299391556856",
           "sound": "5490902791025441 C'est La Vie – Jennah Bell",
           "audioType": "music",
-          "status": "läuft"
+          "status": "teilen_empfohlen (14.12.)",
+          "results_14_12": {
+            "views": 9677,
+            "reach": 4324,
+            "comments": 4,
+            "saves": 6,
+            "shares": 1,
+            "rate3s": 52.5,
+            "x_median": 2.29
+          }
         }
       ]
     },
@@ -2077,6 +2131,35 @@
           "hook": "2 NURSES vs 1 IT SALARY – Which family gets MORE? 🇩🇪",
           "metricool_uuid": "7567951606424751128",
           "sound": "851305135953613 Dale – Giulio Cercato",
+          "audioType": "music",
+          "status": "geplant"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "B-Roll als Trial (Zeiten-Test Mo 14.12.): 08:00 Single Indian woman – Gehalt allein reicht für €179.000 Kredit (HOME) + 12:30 Zahnimplantat €5.000, GKV zahlt Festzuschuss (CALL) – nachgetragen 14.12.",
+      "keyword": "HOME / CALL",
+      "evaluate_after": "2026-12-17T12:30",
+      "status": "läuft",
+      "note": "Am 10.12. eingeplant, in trials.json am 14.12. nachgetragen. Beide Trial-Slots belegt (beide audioType music geprüft) → kein Recycling am 14.12. (Max-2-Trials-Regel).",
+      "reels": [
+        {
+          "time": "08:00",
+          "format": "B-Roll Tabelle 'Find your in-hand salary' (HOME)",
+          "url": "https://www.instagram.com/reel/Dg630bJCKWm/",
+          "hook": "Single Indian woman in Germany? 🇩🇪 Your salary ALONE can be enough for a €179,000 home loan",
+          "metricool_uuid": "-3343841681089214504",
+          "sound": "503254218286065 Last Summer – Giulio Cercato",
+          "audioType": "music",
+          "status": "läuft"
+        },
+        {
+          "time": "12:30",
+          "format": "B-Roll (Zahnzusatz, CALL)",
+          "hook": "Saving your dental work for the next India trip? 🇮🇳 One implant in Germany can cost about €5,000",
+          "metricool_uuid": "2560822277926111675",
+          "sound": "1220205582894644 Sheesh – Sugartapes",
           "audioType": "music",
           "status": "geplant"
         }
