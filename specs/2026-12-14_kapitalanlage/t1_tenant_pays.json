@@ -1,51 +1,51 @@
 {
- "hook": "€300,000 rental flat in Germany? 🇩🇪 Your tenant pays €1,000 of the EMI – you add only €620 a month. Find your flat 👇",
+ "hook": "€250,000 rental flat in Germany? 🇩🇪 At €1,250 rent you get +€89 EVERY month – after tax. Find your rent 👇",
  "headers": [
-  "FLAT PRICE",
-  "TENANT PAYS",
-  "YOU ADD"
+  "RENT / MONTH",
+  "BEFORE TAX",
+  "AFTER TAX"
  ],
  "rows": [
   [
-   "€200,000",
-   "€670",
-   "€410"
+   "€1,150",
+   "–€42",
+   "+€28"
   ],
   [
-   "€250,000",
-   "€830",
-   "€520"
+   "€1,250",
+   "+€62",
+   "+€89"
   ],
   [
-   "€300,000",
-   "€1,000",
-   "€620"
+   "€1,350",
+   "+€167",
+   "+€149"
   ],
   [
-   "€350,000",
-   "€1,170",
-   "€710"
+   "€1,460",
+   "+€271",
+   "+€210"
   ],
   [
-   "€400,000",
-   "€1,330",
-   "€820"
+   "€1,560",
+   "+€375",
+   "+€270"
   ],
   [
-   "€450,000",
-   "€1,500",
-   "€920"
+   "€1,670",
+   "+€479",
+   "+€330"
   ]
  ],
  "colors": [
   "yel",
-  "green",
-  "red"
+  "white",
+  "green"
  ],
- "highlight": 2,
+ "highlight": 1,
  "footer": [
   "🇮🇳 Blue Card? German banks finance rental flats too",
-  "Example: cold rent 4% of price a year, 100% loan, 4.46% + 2% paid off, costs extra"
+  "Example: 100% loan, 4.46% + 1% paid off, 42% tax, 2% depreciation"
  ],
  "cta": "Comment STRATEGY for the free guide 👇",
  "start": 4.5,
