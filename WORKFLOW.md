@@ -497,3 +497,6 @@ Kashish schickt Screenshots von Reels, die ihm gefallen – entweder direkt im C
 
 ### Look-Regel (ab 13.12.2026)
 - Heller, natürlicher Grade statt dunklem Moody-Look: eq=contrast=1.12:brightness=0.02:saturation=1.12:gamma=1.04 + sanfte Kurve, leichte Vignette (PI/5), unsharp.
+
+### Übergänge (ab 14.12.2026)
+- Whoosh + weißer Blitz maximal 4x pro Video (Intro + 3 gleichmäßig verteilte Schnitte). Übrige Schnitte = harte Schnitte ohne Effekt. Kein Blitz bei Bild-Inserts.
