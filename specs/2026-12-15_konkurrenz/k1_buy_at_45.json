@@ -1,0 +1,23 @@
+{
+ "hook": "Buying your first home in Germany at 45? 🇩🇪 WAKE-UP call: with a normal EMI you still pay at 71",
+ "headers": ["YOU BUY AT", "LOAN GONE AT", "EMI TO END BY 67"],
+ "rows": [
+  ["35", "61", "€1,615 ✅"],
+  ["38", "64", "€1,615 ✅"],
+  ["40", "66", "€1,615 ✅"],
+  ["42", "68", "€1,661"],
+  ["45", "71", "€1,786"],
+  ["48", "74", "€1,953"]
+ ],
+ "colors": ["yel", "white", "red"],
+ "highlight": 4,
+ "footer": [
+  "Pension starts at 67 – after that the EMI runs on your pension",
+  "Example: €300,000 loan, 4.46% interest, normal EMI €1,615"
+ ],
+ "cta": "Comment HOME for the free home-buying guide 👇",
+ "start": 2.1,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}
