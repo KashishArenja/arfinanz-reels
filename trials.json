@@ -1993,8 +1993,8 @@
    "topic": "B-Roll als Trial (Zeiten-Test Sa 12.12.): 08:00 4 Baufi-Mythen für Inder (HOME) + 19:30 Nurse vs Software Dev (HOME, Berufsvergleich)",
    "keyword": "HOME / HOME",
    "evaluate_after": "2026-12-15T19:30",
-   "status": "08:00 läuft, 19:30 teilen_empfohlen (13.12.)",
-   "note": "Nachgetragen 12.12. (Trial-Prüfung). Beide Slots von Zeiten-Test-Trials belegt → Max-2-Trials-Regel: heute KEIN Recycling-Trial. Beide audioType music geprüft.",
+   "status": "08:00 kein_gewinner (15.12.), 19:30 teilen_empfohlen (13.12.)",
+   "note": "Nachgetragen 12.12. (Trial-Prüfung). Beide Slots von Zeiten-Test-Trials belegt → Max-2-Trials-Regel: heute KEIN Recycling-Trial. Beide audioType music geprüft. | 15.12. 08:10: 08:00 Baufi-Mythen nach 72 h 3.538 Aufrufe (0,84× Median 4.212), 1/3/0, 3-s 58,6 % → kein_gewinner.",
    "reels": [
     {
      "time": "08:00",
@@ -2004,7 +2004,7 @@
      "metricool_uuid": "5012943712473729828",
      "sound": "1351750949663964 Showcase – Shanice",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (15.12.)",
      "results_13_12": {
       "views": 3134,
       "reach": 1502,
@@ -2022,6 +2022,15 @@
       "shares": 0,
       "rate3s": 58.1,
       "x_median": 0.81
+     },
+     "results_15_12": {
+      "views": 3538,
+      "reach": 1681,
+      "comments": 1,
+      "saves": 3,
+      "shares": 0,
+      "rate3s": 58.6,
+      "x_median": 0.84
      }
     },
     {
@@ -2095,6 +2104,15 @@
       "shares": 0,
       "rate3s": 36.8,
       "x_median": 0.2
+     },
+     "results_15_12": {
+      "views": 1635,
+      "reach": 985,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "rate3s": 39.8,
+      "x_median": 0.39
      }
     },
     {
@@ -2152,7 +2170,16 @@
      "metricool_uuid": "-3343841681089214504",
      "sound": "503254218286065 Last Summer – Giulio Cercato",
      "audioType": "music",
-     "status": "läuft"
+     "status": "läuft",
+     "results_15_12": {
+      "views": 862,
+      "reach": 460,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "rate3s": 42.0,
+      "x_median": 0.2
+     }
     },
     {
      "time": "12:30",
@@ -2161,7 +2188,16 @@
      "metricool_uuid": "2560822277926111675",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "geplant"
+     "status": "läuft",
+     "results_15_12": {
+      "views": 1356,
+      "reach": 740,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "rate3s": 47.8,
+      "x_median": 0.32
+     }
     }
    ]
   },
@@ -2255,7 +2291,16 @@
      "metricool_uuid": "2549381174507753149",
      "sound": "344621657711735 Dirty – Tony Dark Eyes",
      "audioType": "music",
-     "status": "geplant"
+     "status": "läuft",
+     "results_15_12": {
+      "views": 2105,
+      "reach": 1157,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1,
+      "rate3s": 39.9,
+      "x_median": 0.5
+     }
     }
    ]
   },
@@ -2366,6 +2411,35 @@
      "keyword": "STRATEGY",
      "metricool_uuid": "-1987576528830643170",
      "sound": "5490902791025441"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "topic": "B-Roll als Trial (Zeiten-Test Di 15.12.): 08:00 Familien-Gold/Hausrat (CALL) + 19:30 Nurse vs Doctor (HOME, Berufsvergleich) – nachgetragen 15.12.",
+   "keyword": "CALL / HOME",
+   "evaluate_after": "2026-12-18T19:30",
+   "status": "läuft",
+   "note": "Am 10.12. eingeplant, in trials.json am 15.12. nachgetragen. Alle 3 Slots 15.12. belegt (08:00 Gold, 12:30 Kapitalanlage, 19:30 Nurse vs Doctor), alle audioType music → kein Recycling-Trial am 15.12.",
+   "reels": [
+    {
+     "time": "08:00",
+     "format": "B-Roll Tabelle 'Find your gold' (Hausrat, CALL)",
+     "url": "https://www.instagram.com/reel/Dg9cgqVPFvW/",
+     "hook": "Family gold at home in Germany? 🇮🇳 The trap: your home insurance may pay only about €9,100",
+     "metricool_uuid": "4055624200919140800",
+     "sound": "5490902791025441 C'est La Vie – Jennah Bell",
+     "audioType": "music",
+     "status": "läuft"
+    },
+    {
+     "time": "19:30",
+     "format": "B-Roll Berufsvergleich (vs_reel) Nurse vs Doctor",
+     "hook": "Nurse vs doctor in the same German hospital 🏥 About €960 difference every month",
+     "metricool_uuid": "3436695885302548452",
+     "sound": "851305135953613 Dale – Giulio Cercato",
+     "audioType": "music",
+     "status": "geplant"
     }
    ]
   }
