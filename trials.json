@@ -2085,8 +2085,8 @@
    "date": "2026-12-13",
    "topic": "B-Roll als Trial (Zeiten-Test So 13.12.): 12:30 Kfz-Regionalklasse 2027 (CALL) + 19:30 Rente ab 30 'Find your salary' (PENSION) – nachgetragen 13.12.",
    "evaluate_after": "2026-12-16T19:30",
-   "status": "12:30 läuft, 19:30 teilen_empfohlen (14.12.)",
-   "note": "Am 10.12. eingeplant, in trials.json am 13.12. nachgetragen. Slots belegt → kein Recycling am 13.12. (Max-2-Trials-Regel). | 14.12. 08:10: 19:30 Rente ab 30 nach ~13 h 9.677 Aufrufe (2,29× Median 4.228), 4 Kommentare/6 Saves/1 Share, 3-s 52,5 % → ABGEGANGEN → Kashish 14.12. „mit Followern teilen“ gemeldet. 12:30 Kfz 839 (0,20×), 0/0/0, 3-s 36,8 % → läuft.",
+   "status": "12:30 kein_gewinner (16.12.), 19:30 teilen_empfohlen (14.12.)",
+   "note": "Am 10.12. eingeplant, in trials.json am 13.12. nachgetragen. Slots belegt → kein Recycling am 13.12. (Max-2-Trials-Regel). | 14.12. 08:10: 19:30 Rente ab 30 nach ~13 h 9.677 Aufrufe (2,29× Median 4.228), 4 Kommentare/6 Saves/1 Share, 3-s 52,5 % → ABGEGANGEN → Kashish 14.12. „mit Followern teilen“ gemeldet. 12:30 Kfz 839 (0,20×), 0/0/0, 3-s 36,8 % → läuft. | 16.12. 08:10 (Median normale Reels 18.11.–15.12. = 4.214, 47 Reels): 12:30 Kfz nach ~68 h 1.635 Aufrufe (0,39×), 0/0/0, 3-s 39,8 %, +0 Aufrufe in 24 h → Median bis 72 h unerreichbar → kein_gewinner. 19:30 Came at 30 jetzt 34.665 – schon gemeldet.",
    "reels": [
     {
      "time": "12:30",
@@ -2095,7 +2095,7 @@
      "metricool_uuid": "-5569706316293846410",
      "sound": "344621657711735 Dirty – Tony Dark Eyes",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (16.12.)",
      "results_14_12": {
       "views": 839,
       "reach": 522,
@@ -2106,6 +2106,15 @@
       "x_median": 0.2
      },
      "results_15_12": {
+      "views": 1635,
+      "reach": 985,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "rate3s": 39.8,
+      "x_median": 0.39
+     },
+     "results_16_12": {
       "views": 1635,
       "reach": 985,
       "comments": 0,
@@ -2160,7 +2169,7 @@
    "keyword": "HOME / CALL",
    "evaluate_after": "2026-12-17T12:30",
    "status": "läuft",
-   "note": "Am 10.12. eingeplant, in trials.json am 14.12. nachgetragen. Beide Trial-Slots belegt (beide audioType music geprüft) → kein Recycling am 14.12. (Max-2-Trials-Regel).",
+   "note": "Am 10.12. eingeplant, in trials.json am 14.12. nachgetragen. Beide Trial-Slots belegt (beide audioType music geprüft) → kein Recycling am 14.12. (Max-2-Trials-Regel). | 16.12. 08:10 (Median normale Reels 18.11.–15.12. = 4.214, 47 Reels): 08:00 Single woman 907 (0,22×), 12:30 Zahn 1.947 (0,46×) → läuft (Grenze 17.12.).",
    "reels": [
     {
      "time": "08:00",
@@ -2179,6 +2188,15 @@
       "shares": 1,
       "rate3s": 42.0,
       "x_median": 0.2
+     },
+     "results_16_12": {
+      "views": 907,
+      "reach": 492,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "rate3s": 41.5,
+      "x_median": 0.22
      }
     },
     {
@@ -2197,6 +2215,15 @@
       "shares": 0,
       "rate3s": 47.8,
       "x_median": 0.32
+     },
+     "results_16_12": {
+      "views": 1947,
+      "reach": 1018,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "rate3s": 50.2,
+      "x_median": 0.46
      }
     }
    ]
@@ -2282,7 +2309,7 @@
    "keyword": "STRATEGY",
    "evaluate_after": "2026-12-17T19:30",
    "status": "läuft",
-   "note": "3-Trials-pro-Tag-Regel ab 14.12.",
+   "note": "3-Trials-pro-Tag-Regel ab 14.12. | 16.12.: 2.556 (0,61×) → läuft (Grenze 17.12. 19:30).",
    "reels": [
     {
      "time": "19:30",
@@ -2300,6 +2327,15 @@
       "shares": 1,
       "rate3s": 39.9,
       "x_median": 0.5
+     },
+     "results_16_12": {
+      "views": 2556,
+      "reach": 1343,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1,
+      "rate3s": 42.1,
+      "x_median": 0.61
      }
     }
    ]
@@ -2310,7 +2346,7 @@
    "keyword": "STRATEGY",
    "evaluate_after": "2026-12-18T12:30",
    "status": "läuft",
-   "note": "3-Trials-pro-Tag-Regel ab 14.12.",
+   "note": "3-Trials-pro-Tag-Regel ab 14.12. | 16.12.: ~20 h 1.904 (0,45×), 0/3/2, 3-s 42,1 % → läuft.",
    "reels": [
     {
      "time": "12:30",
@@ -2319,7 +2355,16 @@
      "metricool_uuid": "-4205934416034837701",
      "sound": "1351750949663964 Showcase – Shanice",
      "audioType": "music",
-     "status": "geplant"
+     "status": "läuft",
+     "results_16_12": {
+      "views": 1904,
+      "reach": 1071,
+      "comments": 0,
+      "saves": 3,
+      "shares": 2,
+      "rate3s": 42.1,
+      "x_median": 0.45
+     }
     }
    ]
   },
@@ -2338,7 +2383,8 @@
      "metricool_uuid": "95735779657272682",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "geplant"
+     "status": "läuft",
+     "url": "https://www.instagram.com/reel/DhABa2hpmi2/"
     }
    ]
   },
@@ -2420,7 +2466,7 @@
    "keyword": "CALL / HOME",
    "evaluate_after": "2026-12-18T19:30",
    "status": "läuft",
-   "note": "Am 10.12. eingeplant, in trials.json am 15.12. nachgetragen. Alle 3 Slots 15.12. belegt (08:00 Gold, 12:30 Kapitalanlage, 19:30 Nurse vs Doctor), alle audioType music → kein Recycling-Trial am 15.12.",
+   "note": "Am 10.12. eingeplant, in trials.json am 15.12. nachgetragen. Alle 3 Slots 15.12. belegt (08:00 Gold, 12:30 Kapitalanlage, 19:30 Nurse vs Doctor), alle audioType music → kein Recycling-Trial am 15.12. | 16.12. 08:10: 08:00 Gold 2.785 (0,66×, 0/2/3, 51,0 %), 19:30 Nurse vs Doctor ~13 h 2.040 (0,48×, 0/0/0, 44,9 %) → beide läuft.",
    "reels": [
     {
      "time": "08:00",
@@ -2430,7 +2476,16 @@
      "metricool_uuid": "4055624200919140800",
      "sound": "5490902791025441 C'est La Vie – Jennah Bell",
      "audioType": "music",
-     "status": "läuft"
+     "status": "läuft",
+     "results_16_12": {
+      "views": 2785,
+      "reach": 1376,
+      "comments": 0,
+      "saves": 2,
+      "shares": 3,
+      "rate3s": 51.0,
+      "x_median": 0.66
+     }
     },
     {
      "time": "19:30",
@@ -2438,6 +2493,34 @@
      "hook": "Nurse vs doctor in the same German hospital 🏥 About €960 difference every month",
      "metricool_uuid": "3436695885302548452",
      "sound": "851305135953613 Dale – Giulio Cercato",
+     "audioType": "music",
+     "status": "läuft",
+     "results_16_12": {
+      "views": 2040,
+      "reach": 1083,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "rate3s": 44.9,
+      "x_median": 0.48
+     }
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "topic": "B-Roll als Trial (Zeiten-Test Mi 12:30): Gleiche Wohnung, andere Stadt – München-EMI fast doppelt so hoch, 'Find your city' (HOME) – nachgetragen 16.12.",
+   "keyword": "HOME",
+   "evaluate_after": "2026-12-19T12:30",
+   "status": "läuft",
+   "note": "Am 10.12. eingeplant, in trials.json am 16.12. nachgetragen. Alle 3 Slots 16.12. belegt (08:00 Kapitalanlage 10 J. steuerfrei, 12:30 Stadt-EMI, 19:30 GKV-Grenze), alle audioType music → kein Recycling-Trial am 16.12. 17.12. (08:00/16:30/19:30) ebenfalls music geprüft.",
+   "reels": [
+    {
+     "time": "12:30",
+     "format": "B-Roll Tabelle 'Find your city' (HOME)",
+     "hook": "Same flat in Germany 🇩🇪 – but in Munich your EMI is almost DOUBLE",
+     "metricool_uuid": "-6421099982770713193",
+     "sound": "1351750949663964 Showcase – Shanice",
      "audioType": "music",
      "status": "geplant"
     }
