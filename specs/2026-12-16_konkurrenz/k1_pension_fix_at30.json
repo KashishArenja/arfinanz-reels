@@ -1,0 +1,23 @@
+{
+ "hook": "Came to Germany at 30? 🇩🇪 HIDDEN fix: about €73 a month closes your pension gap. Find your pay 👇",
+ "headers": ["PAY / MONTH", "LESS PENSION", "FIX: SAVE"],
+ "rows": [
+  ["€3,333", "–€164", "€49 / mo"],
+  ["€4,167", "–€205", "€61 / mo"],
+  ["€5,000", "–€246", "€73 / mo"],
+  ["€5,833", "–€287", "€85 / mo"],
+  ["€6,667", "–€327", "€98 / mo"],
+  ["€8,333", "–€409", "€122 / mo"]
+ ],
+ "colors": ["yel", "red", "green"],
+ "highlight": 2,
+ "footer": [
+  "Wait until 40? At €5,000 pay it's €119 a month",
+  "vs German colleague who started at 25 · today's money"
+ ],
+ "cta": "Comment PENSION for the free pension guide 👇",
+ "start": 0.0,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}
