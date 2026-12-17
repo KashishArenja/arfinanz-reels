@@ -1,0 +1,23 @@
+{
+ "hook": "From January, Germany adds a BONUS to your pension 🇩🇪 But the wrong provider's fees can eat €42,000. Find your saving 👇",
+ "headers": ["YOU SAVE", "STATE ADDS", "EXTRA FEES EAT"],
+ "rows": [
+  ["€10 / mo", "+€2,100", "–€3,300"],
+  ["€25 / mo", "+€5,250", "–€8,200"],
+  ["€30 / mo", "+€6,300", "–€9,800"],
+  ["€50 / mo", "+€8,400", "–€15,300"],
+  ["€100 / mo", "+€13,650", "–€29,000"],
+  ["€150 / mo", "+€18,900", "–€42,700"]
+ ],
+ "colors": ["yel", "green", "red"],
+ "highlight": 5,
+ "footer": [
+  "No EPF here 🇮🇳 – YOU pick the provider. Check fees first",
+  "Example age 30 to 65 · 6% return · fees 1% vs 2% a year"
+ ],
+ "cta": "Comment AVD for the free pension depot guide 👇",
+ "start": 2.0,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false
+}
