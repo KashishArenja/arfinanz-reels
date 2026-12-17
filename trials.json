@@ -1857,9 +1857,20 @@
      "tiktok_youtube": {
       "time": "13:30",
       "uuid": "2731243469945520198"
-     }
+     },
+     "results_17_12": {
+      "views": 2934,
+      "reach": 1505,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0,
+      "rate3s": 48.4,
+      "x_median": 0.77
+     },
+     "status": "läuft"
     }
-   ]
+   ],
+   "note": " | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft."
   },
   {
    "date": "2026-12-10",
@@ -2168,8 +2179,8 @@
    "topic": "B-Roll als Trial (Zeiten-Test Mo 14.12.): 08:00 Single Indian woman – Gehalt allein reicht für €179.000 Kredit (HOME) + 12:30 Zahnimplantat €5.000, GKV zahlt Festzuschuss (CALL) – nachgetragen 14.12.",
    "keyword": "HOME / CALL",
    "evaluate_after": "2026-12-17T12:30",
-   "status": "läuft",
-   "note": "Am 10.12. eingeplant, in trials.json am 14.12. nachgetragen. Beide Trial-Slots belegt (beide audioType music geprüft) → kein Recycling am 14.12. (Max-2-Trials-Regel). | 16.12. 08:10 (Median normale Reels 18.11.–15.12. = 4.214, 47 Reels): 08:00 Single woman 907 (0,22×), 12:30 Zahn 1.947 (0,46×) → läuft (Grenze 17.12.).",
+   "status": "kein_gewinner (17.12.)",
+   "note": "Am 10.12. eingeplant, in trials.json am 14.12. nachgetragen. Beide Trial-Slots belegt (beide audioType music geprüft) → kein Recycling am 14.12. (Max-2-Trials-Regel). | 16.12. 08:10 (Median normale Reels 18.11.–15.12. = 4.214, 47 Reels): 08:00 Single woman 907 (0,22×), 12:30 Zahn 1.947 (0,46×) → läuft (Grenze 17.12.). | 17.12. 08:10 (Median normale Reels 19.11.–16.12. = 3.804, 45 Reels): 08:00 Single woman 907 (0,24×, 72 h) und 12:30 Zahnimplantat 1.948 (0,51×, ~68 h, +1 in 24 h) → kein_gewinner.",
    "reels": [
     {
      "time": "08:00",
@@ -2179,7 +2190,7 @@
      "metricool_uuid": "-3343841681089214504",
      "sound": "503254218286065 Last Summer – Giulio Cercato",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (17.12.)",
      "results_15_12": {
       "views": 862,
       "reach": 460,
@@ -2197,6 +2208,15 @@
       "shares": 1,
       "rate3s": 41.5,
       "x_median": 0.22
+     },
+     "results_17_12": {
+      "views": 907,
+      "reach": 492,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "rate3s": 41.5,
+      "x_median": 0.24
      }
     },
     {
@@ -2206,7 +2226,7 @@
      "metricool_uuid": "2560822277926111675",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (17.12.)",
      "results_15_12": {
       "views": 1356,
       "reach": 740,
@@ -2224,6 +2244,15 @@
       "shares": 0,
       "rate3s": 50.2,
       "x_median": 0.46
+     },
+     "results_17_12": {
+      "views": 1948,
+      "reach": 1019,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "rate3s": 50.3,
+      "x_median": 0.51
      }
     }
    ]
@@ -2308,8 +2337,8 @@
    "topic": "Kapitalanlage-Trial (3. Slot, Kashish 14.12.)",
    "keyword": "STRATEGY",
    "evaluate_after": "2026-12-17T19:30",
-   "status": "läuft",
-   "note": "3-Trials-pro-Tag-Regel ab 14.12. | 16.12.: 2.556 (0,61×) → läuft (Grenze 17.12. 19:30).",
+   "status": "kein_gewinner (17.12.)",
+   "note": "3-Trials-pro-Tag-Regel ab 14.12. | 16.12.: 2.556 (0,61×) → läuft (Grenze 17.12. 19:30). | 17.12.: 2.578 (0,68×, +22 in 24 h, Median 3.804 bis 19:30 unerreichbar) → kein_gewinner.",
    "reels": [
     {
      "time": "19:30",
@@ -2318,7 +2347,7 @@
      "metricool_uuid": "2549381174507753149",
      "sound": "344621657711735 Dirty – Tony Dark Eyes",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (17.12.)",
      "results_15_12": {
       "views": 2105,
       "reach": 1157,
@@ -2336,6 +2365,15 @@
       "shares": 1,
       "rate3s": 42.1,
       "x_median": 0.61
+     },
+     "results_17_12": {
+      "views": 2578,
+      "reach": 1360,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1,
+      "rate3s": 41.9,
+      "x_median": 0.68
      }
     }
    ]
@@ -2346,7 +2384,7 @@
    "keyword": "STRATEGY",
    "evaluate_after": "2026-12-18T12:30",
    "status": "läuft",
-   "note": "3-Trials-pro-Tag-Regel ab 14.12. | 16.12.: ~20 h 1.904 (0,45×), 0/3/2, 3-s 42,1 % → läuft.",
+   "note": "3-Trials-pro-Tag-Regel ab 14.12. | 16.12.: ~20 h 1.904 (0,45×), 0/3/2, 3-s 42,1 % → läuft. | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft.",
    "reels": [
     {
      "time": "12:30",
@@ -2364,6 +2402,15 @@
       "shares": 2,
       "rate3s": 42.1,
       "x_median": 0.45
+     },
+     "results_17_12": {
+      "views": 2091,
+      "reach": 1169,
+      "comments": 0,
+      "saves": 3,
+      "shares": 2,
+      "rate3s": 42.8,
+      "x_median": 0.55
      }
     }
    ]
@@ -2374,7 +2421,7 @@
    "keyword": "STRATEGY",
    "evaluate_after": "2026-12-19T08:00",
    "status": "läuft",
-   "note": "3-Trials-pro-Tag-Regel ab 14.12.",
+   "note": "3-Trials-pro-Tag-Regel ab 14.12. | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft.",
    "reels": [
     {
      "time": "08:00",
@@ -2384,7 +2431,16 @@
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
      "status": "läuft",
-     "url": "https://www.instagram.com/reel/DhABa2hpmi2/"
+     "url": "https://www.instagram.com/reel/DhABa2hpmi2/",
+     "results_17_12": {
+      "views": 1797,
+      "reach": 1016,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "rate3s": 42.8,
+      "x_median": 0.47
+     }
     }
    ]
   },
@@ -2466,7 +2522,7 @@
    "keyword": "CALL / HOME",
    "evaluate_after": "2026-12-18T19:30",
    "status": "läuft",
-   "note": "Am 10.12. eingeplant, in trials.json am 15.12. nachgetragen. Alle 3 Slots 15.12. belegt (08:00 Gold, 12:30 Kapitalanlage, 19:30 Nurse vs Doctor), alle audioType music → kein Recycling-Trial am 15.12. | 16.12. 08:10: 08:00 Gold 2.785 (0,66×, 0/2/3, 51,0 %), 19:30 Nurse vs Doctor ~13 h 2.040 (0,48×, 0/0/0, 44,9 %) → beide läuft.",
+   "note": "Am 10.12. eingeplant, in trials.json am 15.12. nachgetragen. Alle 3 Slots 15.12. belegt (08:00 Gold, 12:30 Kapitalanlage, 19:30 Nurse vs Doctor), alle audioType music → kein Recycling-Trial am 15.12. | 16.12. 08:10: 08:00 Gold 2.785 (0,66×, 0/2/3, 51,0 %), 19:30 Nurse vs Doctor ~13 h 2.040 (0,48×, 0/0/0, 44,9 %) → beide läuft. | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft.",
    "reels": [
     {
      "time": "08:00",
@@ -2485,6 +2541,15 @@
       "shares": 3,
       "rate3s": 51.0,
       "x_median": 0.66
+     },
+     "results_17_12": {
+      "views": 2929,
+      "reach": 1422,
+      "comments": 0,
+      "saves": 2,
+      "shares": 4,
+      "rate3s": 51.6,
+      "x_median": 0.77
      }
     },
     {
@@ -2503,6 +2568,15 @@
       "shares": 0,
       "rate3s": 44.9,
       "x_median": 0.48
+     },
+     "results_17_12": {
+      "views": 2382,
+      "reach": 1236,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "rate3s": 45.5,
+      "x_median": 0.63
      }
     }
    ]
@@ -2513,7 +2587,7 @@
    "keyword": "HOME",
    "evaluate_after": "2026-12-19T12:30",
    "status": "läuft",
-   "note": "Am 10.12. eingeplant, in trials.json am 16.12. nachgetragen. Alle 3 Slots 16.12. belegt (08:00 Kapitalanlage 10 J. steuerfrei, 12:30 Stadt-EMI, 19:30 GKV-Grenze), alle audioType music → kein Recycling-Trial am 16.12. 17.12. (08:00/16:30/19:30) ebenfalls music geprüft.",
+   "note": "Am 10.12. eingeplant, in trials.json am 16.12. nachgetragen. Alle 3 Slots 16.12. belegt (08:00 Kapitalanlage 10 J. steuerfrei, 12:30 Stadt-EMI, 19:30 GKV-Grenze), alle audioType music → kein Recycling-Trial am 16.12. 17.12. (08:00/16:30/19:30) ebenfalls music geprüft. | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft.",
    "reels": [
     {
      "time": "12:30",
@@ -2522,7 +2596,16 @@
      "metricool_uuid": "-6421099982770713193",
      "sound": "1351750949663964 Showcase – Shanice",
      "audioType": "music",
-     "status": "geplant"
+     "status": "läuft",
+     "results_17_12": {
+      "views": 2246,
+      "reach": 1216,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1,
+      "rate3s": 49.6,
+      "x_median": 0.59
+     }
     }
    ]
   }
