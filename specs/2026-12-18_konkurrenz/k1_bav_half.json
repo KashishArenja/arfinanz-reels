@@ -1,19 +1,51 @@
 {
- "hook": "€200 for your pension in Germany 🇩🇪 – your in-hand pay drops only about HALF of it. Find your salary 👇",
- "headers": ["YOUR GROSS PAY", "IN-HAND DROPS", "INTO PENSION"],
- "rows": [
-  ["€3,000 / mo", "–€113", "€230"],
-  ["€3,500 / mo", "–€111", "€230"],
-  ["€4,000 / mo", "–€108", "€230"],
-  ["€4,500 / mo", "–€105", "€230"],
-  ["€5,000 / mo", "–€103", "€230"],
-  ["€5,500 / mo", "–€100", "€230"]
+ "hook": "You save €200 a month for your pension in Germany 🇩🇪 But only about €100 LESS comes to your bank account. Find your salary 👇",
+ "headers": [
+  "YOUR SALARY",
+  "YOU GET LESS",
+  "PENSION GETS"
  ],
- "colors": ["yel", "red", "green"],
+ "rows": [
+  [
+   "€3,000 / mo",
+   "–€113",
+   "€230"
+  ],
+  [
+   "€3,500 / mo",
+   "–€111",
+   "€230"
+  ],
+  [
+   "€4,000 / mo",
+   "–€108",
+   "€230"
+  ],
+  [
+   "€4,500 / mo",
+   "–€105",
+   "€230"
+  ],
+  [
+   "€5,000 / mo",
+   "–€103",
+   "€230"
+  ],
+  [
+   "€5,500 / mo",
+   "–€100",
+   "€230"
+  ]
+ ],
+ "colors": [
+  "yel",
+  "red",
+  "green"
+ ],
  "highlight": 4,
  "footer": [
-  "No EPF here 🇮🇳 – ask HR for a company pension (bAV)",
-  "Example 2026: €200 of salary + 15% from your boss · tax class 1"
+  "No EPF here 🇮🇳 – ask your HR for a company pension",
+  "Example 2026 · single · your boss adds €30 on top"
  ],
  "cta": "Comment PENSION for the free pension guide 👇",
  "start": 1.3,

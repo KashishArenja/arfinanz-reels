@@ -41,6 +41,14 @@ Jeden Montag bis 08:00 (Europe/Berlin) vorbereiten, Kashish gibt frei, dann übe
 - Thema passend zum Clip wählen (z. B. Dachboden → Ausbau/Wertsteigerung, Auto → Kfz-Versicherung, Telefonat → Finanzierungszusage)
 - Keine erfundenen Kundenfälle: Beispielrechnungen als Beispiel kennzeichnen („can be enough“, nicht „this couple did it“), außer Kashish bestätigt einen echten Fall
 
+## EINFACHE WÖRTER (Kashish 18.12.2026: „Was ist ein In-Hand-Drops? Wer versteht sowas?“) – gilt für Hook, Tabellenköpfe, Fußzeilen UND Caption
+- Nur Wörter, die jeder Mensch ohne Finanz- oder Englischkenntnisse sofort versteht. Keine selbst gebauten Kunst-Wörter oder Kürzel-Englisch („in-hand drops“, „buying power“, „repayment“, „net effect“, „conversion“).
+- Lieber ein ganzer, kurzer Alltagssatz als ein knappes Fachwort: „your bank account gets €100 less“ statt „in-hand drops €100“, „before tax“ statt „gross“, „your boss adds €30“ statt „15% employer subsidy“.
+- Tabellenköpfe = 2–3 Alltagswörter („YOUR SALARY“, „YOU GET LESS“, „PENSION GETS“), nie Fachbegriffe.
+- Fachbegriffe nur im Kleingedruckten der Caption (Disclaimer/Quellen) oder in Klammern hinter der einfachen Erklärung („company pension (in German: bAV)“).
+- Test vor dem Rendern: Jede Zeile laut lesen – würde Kashishs Mutter / ein Inder, der seit 3 Monaten hier ist, das sofort verstehen? Wenn nein → umschreiben.
+- Beispiel-Fehler 18.12.: bAV-Reel mit „IN-HAND DROPS“ / „your in-hand pay drops only about HALF“ → korrigiert auf „You save €200 a month for your pension in Germany 🇩🇪 But only about €100 LESS comes to your bank account“.
+
 ## HOOK-REGELN (Kashish 13.11.2026 – „genau deswegen geht kein Video viral“) – gelten VOR allem anderen
 1. **1-Sekunden-Test:** Versteht ein Inder in Deutschland beim Wischen in 1 Sekunde, worum es geht und warum es IHN betrifft? Wenn nein → nicht bauen.
 2. **Heute, nicht mit 81:** Fernes Thema (Rente, BU) immer über etwas erzählen, das JETZT passiert – Eltern in Indien, der deutsche Kollege, Rückkehr nach Indien, EPF, EMI/Familie.
