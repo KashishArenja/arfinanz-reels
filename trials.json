@@ -2713,6 +2713,23 @@
      }
     }
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "topic": "Konkurrenz-Check 19.12. (Muster 53): Kinder in Indien → Kinderlosenzuschlag Pflegeversicherung, 'Find your salary' (CALL, Säule Versicherung)",
+   "keyword": "CALL",
+   "evaluate_after": "2026-12-26T19:30",
+   "status": "geplant",
+   "note": "IG TRIAL_REEL 23.12. 19:30, Sound Dirty (music geprüft), uuid 5422313653760314155; TT/YT 11:00 uuid -6901838846328354527. Hypothese: Familie in Indien + Geld, das dir zusteht + Frist ('later = only from next month') trägt auch bei Versicherung (vgl. GKV-Ehepartner 6,6×, LIC vs Term 4,7×; Schadens-Rahmen BU/Haftpflicht 18.12. 0,77×/0,12×).",
+   "reels": [
+    {
+     "time": "19:30",
+     "format": "Farbtabelle Find your salary",
+     "hook": "Your kids live in India? 🇮🇳 Your German payslip may still take a NO-KIDS fee – up to €419 a year. Find your salary 👇",
+     "clip": "IMG_0621.MOV start 2.0",
+     "status": "geplant"
+    }
+   ]
   }
  ]
 }
