@@ -1848,7 +1848,7 @@
    "topic": "B-Roll als Trial (Zeiten-Test 19:30): GKV-Beitragsgrenze 2027 – bis €49/Monat mehr, „Find your salary“ – Muster 45 (eigener Hit GKV-Ehepartner 09.12. 3,35×)",
    "keyword": "PKV",
    "evaluate_after": "2026-12-19T19:30",
-   "status": "läuft",
+   "status": "teilen_empfohlen (19.12.)",
    "specs": "specs/2026-12-11_konkurrenz",
    "sources": [
     "SV-Rechengrößenverordnung 2027 (Bundesrat 20.11.2026, DRV): BBG KV/PV 6.375 €/Monat (2026: 5.812,50), Versicherungspflichtgrenze 84.150 €",
@@ -1877,7 +1877,7 @@
       "rate3s": 48.4,
       "x_median": 0.77
      },
-     "status": "läuft",
+     "status": "teilen_empfohlen (19.12.)",
      "results_18_12": {
       "views": 3738,
       "reach": 1885,
@@ -1886,10 +1886,19 @@
       "shares": 0,
       "rate3s": 50.8,
       "x_median": 0.98
+     },
+     "results_19_12": {
+      "views": 3803,
+      "reach": 1912,
+      "comments": 0,
+      "saves": 1,
+      "shares": 0,
+      "rate3s": 51.3,
+      "x_median": 1.06
      }
     }
    ],
-   "note": " | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft. | 18.12. 08:10: Median normale Reels 20.11.–17.12. = 3.805 (43). Noch unter Median → läuft."
+   "note": " | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft. | 18.12. 08:10: Median normale Reels 20.11.–17.12. = 3.805 (43). Noch unter Median → läuft. | 19.12. 08:10: Median normale Reels 21.11.–18.12. = 3.589 (41). 3.803 (1,06×), 0/1/0 → abgegangen → teilen_empfohlen, Kashish gemeldet."
   },
   {
    "date": "2026-12-10",
@@ -2282,7 +2291,7 @@
    "keyword": "CALL",
    "evaluate_after": "2026-12-21T12:30",
    "status": "läuft",
-   "note": "Von Kashish am 14.12. freigegeben. TT+YT je 11:00/13:30 mit Musik-Version. 19:30 noch frei.",
+   "note": "Von Kashish am 14.12. freigegeben. TT+YT je 11:00/13:30 mit Musik-Version. 19:30 noch frei. | 19.12. 08:10: Median normale Reels 21.11.–18.12. = 3.589 (41). ~25 h: 07:30 BU 1.993 (0,56×, 0/1/3, 3-s 43,0 %), 12:30 Haftpflicht 321 (0,09×, 0/0/0, 3-s 26,9 %) → läuft.",
    "reels": [
     {
      "time": "07:30",
@@ -2291,7 +2300,16 @@
      "metricool_uuid": "1092431056952642147",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "geplant"
+     "status": "geplant",
+     "results_19_12": {
+      "views": 1993,
+      "reach": 1055,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3,
+      "rate3s": 43.0,
+      "x_median": 0.56
+     }
     },
     {
      "time": "12:30",
@@ -2300,7 +2318,16 @@
      "metricool_uuid": "-4323171647287308660",
      "sound": "851305135953613 Dale – Giulio Cercato",
      "audioType": "music",
-     "status": "geplant"
+     "status": "geplant",
+     "results_19_12": {
+      "views": 321,
+      "reach": 240,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "rate3s": 26.9,
+      "x_median": 0.09
+     }
     }
    ]
   },
@@ -2448,8 +2475,8 @@
    "topic": "Kapitalanlage-Trial (3. Slot, Kashish 14.12.)",
    "keyword": "STRATEGY",
    "evaluate_after": "2026-12-19T08:00",
-   "status": "läuft",
-   "note": "3-Trials-pro-Tag-Regel ab 14.12. | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft. | 18.12. 08:10: Median normale Reels 20.11.–17.12. = 3.805 (43). Noch unter Median → läuft.",
+   "status": "kein_gewinner (19.12.)",
+   "note": "3-Trials-pro-Tag-Regel ab 14.12. | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft. | 18.12. 08:10: Median normale Reels 20.11.–17.12. = 3.805 (43). Noch unter Median → läuft. | 19.12. 08:10: Median normale Reels 21.11.–18.12. = 3.589 (41). 72 h: 1.838 (0,51×), 0/0/1 → kein_gewinner.",
    "reels": [
     {
      "time": "08:00",
@@ -2458,7 +2485,7 @@
      "metricool_uuid": "95735779657272682",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (19.12.)",
      "url": "https://www.instagram.com/reel/DhABa2hpmi2/",
      "results_17_12": {
       "views": 1797,
@@ -2477,6 +2504,15 @@
       "shares": 1,
       "rate3s": 42.9,
       "x_median": 0.48
+     },
+     "results_19_12": {
+      "views": 1838,
+      "reach": 1041,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "rate3s": 42.9,
+      "x_median": 0.51
      }
     }
    ]
@@ -2518,7 +2554,7 @@
    "date": "2026-12-18",
    "topic": "Kapitalanlage LDP-Objekt Nürnberg (echtes Angebot, Cashflow n. St.)",
    "keyword": "STRATEGY",
-   "status": "läuft",
+   "status": "teilen_empfohlen (19.12.)",
    "specs": "specs/2026-12-14_ldp_buys",
    "reels": [
     {
@@ -2528,9 +2564,20 @@
      "clip": "IMG_1990.MOV",
      "keyword": "STRATEGY",
      "metricool_uuid": "9069440563026936457",
-     "sound": "503254218286065"
+     "sound": "503254218286065",
+     "status": "teilen_empfohlen (19.12.)",
+     "results_19_12": {
+      "views": 4240,
+      "reach": 2146,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1,
+      "rate3s": 46.8,
+      "x_median": 1.18
+     }
     }
-   ]
+   ],
+   "note": "19.12. 08:10: Median normale Reels 21.11.–18.12. = 3.589 (41). ~13 h: 4.240 (1,18×), 0/2/1 → abgegangen → teilen_empfohlen, Kashish gemeldet."
   },
   {
    "date": "2026-12-19",
@@ -2656,8 +2703,8 @@
    "topic": "B-Roll als Trial (Zeiten-Test Mi 12:30): Gleiche Wohnung, andere Stadt – München-EMI fast doppelt so hoch, 'Find your city' (HOME) – nachgetragen 16.12.",
    "keyword": "HOME",
    "evaluate_after": "2026-12-19T12:30",
-   "status": "läuft",
-   "note": "Am 10.12. eingeplant, in trials.json am 16.12. nachgetragen. Alle 3 Slots 16.12. belegt (08:00 Kapitalanlage 10 J. steuerfrei, 12:30 Stadt-EMI, 19:30 GKV-Grenze), alle audioType music → kein Recycling-Trial am 16.12. 17.12. (08:00/16:30/19:30) ebenfalls music geprüft. | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft. | 18.12. 08:10: Median normale Reels 20.11.–17.12. = 3.805 (43). Noch unter Median → läuft.",
+   "status": "kein_gewinner (19.12.)",
+   "note": "Am 10.12. eingeplant, in trials.json am 16.12. nachgetragen. Alle 3 Slots 16.12. belegt (08:00 Kapitalanlage 10 J. steuerfrei, 12:30 Stadt-EMI, 19:30 GKV-Grenze), alle audioType music → kein Recycling-Trial am 16.12. 17.12. (08:00/16:30/19:30) ebenfalls music geprüft. | 17.12. 08:10: alle unter Median 3.804 (0,47–0,77×) → läuft. | 18.12. 08:10: Median normale Reels 20.11.–17.12. = 3.805 (43). Noch unter Median → läuft. | 19.12. 08:10: Median normale Reels 21.11.–18.12. = 3.589 (41). ~68 h: 2.483 (0,69×), +13 in 24 h → Median bis 12:30 unerreichbar → kein_gewinner.",
    "reels": [
     {
      "time": "12:30",
@@ -2666,7 +2713,7 @@
      "metricool_uuid": "-6421099982770713193",
      "sound": "1351750949663964 Showcase – Shanice",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (19.12.)",
      "results_17_12": {
       "views": 2246,
       "reach": 1216,
@@ -2684,6 +2731,15 @@
       "shares": 1,
       "rate3s": 51.1,
       "x_median": 0.65
+     },
+     "results_19_12": {
+      "views": 2483,
+      "reach": 1331,
+      "comments": 0,
+      "saves": 2,
+      "shares": 1,
+      "rate3s": 50.9,
+      "x_median": 0.69
      }
     }
    ]
@@ -2693,15 +2749,15 @@
    "topic": "B-Roll als Trial (19:30): Eltern in Indien leben von deinem Geld – gesetzliche Rente zahlt ihnen €0 → Risikoleben, 'Find what you send home' (PROTECT) – nachgetragen 18.12.",
    "keyword": "PROTECT",
    "evaluate_after": "2026-12-20T19:30",
-   "status": "läuft",
-   "note": "Am 17.12. 19:32 gepostet, war nicht in trials.json; nachgetragen 18.12. | 18.12. 08:10: Median normale Reels 20.11.–17.12. = 3.805 (43). ~13 h 3.296 (0,87×) → läuft.",
+   "status": "teilen_empfohlen (19.12.)",
+   "note": "Am 17.12. 19:32 gepostet, war nicht in trials.json; nachgetragen 18.12. | 18.12. 08:10: Median normale Reels 20.11.–17.12. = 3.805 (43). ~13 h 3.296 (0,87×) → läuft. | 19.12. 08:10: Median normale Reels 21.11.–18.12. = 3.589 (41). ~37 h: 4.395 (1,22×), 2/5/3 → abgegangen → teilen_empfohlen, Kashish gemeldet.",
    "reels": [
     {
      "time": "19:30",
      "format": "Liste 'Find what you send home'",
      "hook": "Your parents in India live on the money you send? 🇮🇳 Brutal truth: if something happens to you, the German state pension pays them €0. 🇩🇪",
      "url": "https://www.instagram.com/reel/DhD1EwIIli-/",
-     "status": "läuft",
+     "status": "teilen_empfohlen (19.12.)",
      "results_18_12": {
       "views": 3296,
       "reach": 1588,
@@ -2710,6 +2766,15 @@
       "shares": 2,
       "rate3s": 49.3,
       "x_median": 0.87
+     },
+     "results_19_12": {
+      "views": 4395,
+      "reach": 2077,
+      "comments": 2,
+      "saves": 5,
+      "shares": 3,
+      "rate3s": 52.3,
+      "x_median": 1.22
      }
     }
    ]
@@ -2728,6 +2793,27 @@
      "hook": "Your kids live in India? 🇮🇳 Your German payslip may still take a NO-KIDS fee – up to €419 a year. Find your salary 👇",
      "clip": "IMG_0621.MOV start 2.0",
      "status": "geplant"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "topic": "Berufsvergleich als Trial (Sa 08:00): Doctor vs Engineer in Germany – nachgetragen 19.12.",
+   "keyword": "HOME",
+   "evaluate_after": "2026-12-22T08:00",
+   "status": "läuft",
+   "specs": "specs/2026-12-02_berufe",
+   "note": "Am 02.12. eingeplant (TT+YT 11:00), als TRIAL_REEL 19.12. 08:00 veröffentlicht; in trials.json am 19.12. nachgetragen. Alle 3 Slots 19.12. belegt (08:00 Doctor vs Engineer, 12:30 Nürnberg 5 Zimmer, 19:30 bAV Jobwechsel), alle audioType music → kein Recycling-Trial. 20.12. (08:00/12:30/19:30) ebenfalls music geprüft.",
+   "reels": [
+    {
+     "time": "08:00",
+     "format": "Berufsvergleich (vs_reel)",
+     "hook": "Doctor vs engineer in Germany 🇩🇪",
+     "spec": "v2_doctor_vs_engineer.json",
+     "metricool_uuid": "2892451606596765999",
+     "sound": "Dirty – Tony Dark Eyes",
+     "audioType": "music",
+     "status": "läuft"
     }
    ]
   }
