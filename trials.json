@@ -2300,7 +2300,7 @@
      "metricool_uuid": "1092431056952642147",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "geplant",
+     "status": "läuft",
      "results_19_12": {
       "views": 1993,
       "reach": 1055,
@@ -2309,6 +2309,16 @@
       "shares": 3,
       "rate3s": 43.0,
       "x_median": 0.56
+     },
+     "url": "https://www.instagram.com/reel/DhFHW1gh-V5/",
+     "metrics_20_12": {
+      "views": 2003,
+      "reach": 1063,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3,
+      "rate_3s": 43.0,
+      "x_median": 0.59
      }
     },
     {
@@ -2318,7 +2328,7 @@
      "metricool_uuid": "-4323171647287308660",
      "sound": "851305135953613 Dale – Giulio Cercato",
      "audioType": "music",
-     "status": "geplant",
+     "status": "läuft",
      "results_19_12": {
       "views": 321,
       "reach": 240,
@@ -2327,6 +2337,16 @@
       "shares": 0,
       "rate3s": 26.9,
       "x_median": 0.09
+     },
+     "url": "https://www.instagram.com/reel/DhFpu4GBN9s/",
+     "metrics_20_12": {
+      "views": 344,
+      "reach": 260,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "rate_3s": 27.3,
+      "x_median": 0.1
      }
     }
    ]
@@ -2346,7 +2366,17 @@
      "metricool_uuid": "-5334670048870117881",
      "sound": "503254218286065 Last Summer – Giulio Cercato",
      "audioType": "music",
-     "status": "geplant"
+     "status": "läuft",
+     "url": "https://www.instagram.com/reel/DhI-mGizwjz/",
+     "metrics_20_12": {
+      "views": 1595,
+      "reach": 1058,
+      "comments": 0,
+      "saves": 3,
+      "shares": 1,
+      "rate_3s": 25.6,
+      "x_median": 0.47
+     }
     }
    ]
   },
@@ -2365,7 +2395,7 @@
      "metricool_uuid": "2418166330088835826",
      "sound": "1351750949663964 Showcase – Shanice",
      "audioType": "music",
-     "status": "geplant"
+     "status": "läuft"
     },
     {
      "time": "12:30",
@@ -2593,7 +2623,18 @@
      "clip": "IMG_7878.MOV",
      "keyword": "STRATEGY",
      "metricool_uuid": "7647423783609385900",
-     "sound": "1351750949663964"
+     "sound": "1351750949663964",
+     "status": "läuft",
+     "url": "https://www.instagram.com/reel/DhIOb2Qh_Gm/",
+     "metrics_20_12": {
+      "views": 2275,
+      "reach": 1221,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "rate_3s": 44.9,
+      "x_median": 0.67
+     }
     }
    ]
   },
@@ -2801,9 +2842,9 @@
    "topic": "Berufsvergleich als Trial (Sa 08:00): Doctor vs Engineer in Germany – nachgetragen 19.12.",
    "keyword": "HOME",
    "evaluate_after": "2026-12-22T08:00",
-   "status": "läuft",
+   "status": "teilen_empfohlen (20.12.)",
    "specs": "specs/2026-12-02_berufe",
-   "note": "Am 02.12. eingeplant (TT+YT 11:00), als TRIAL_REEL 19.12. 08:00 veröffentlicht; in trials.json am 19.12. nachgetragen. Alle 3 Slots 19.12. belegt (08:00 Doctor vs Engineer, 12:30 Nürnberg 5 Zimmer, 19:30 bAV Jobwechsel), alle audioType music → kein Recycling-Trial. 20.12. (08:00/12:30/19:30) ebenfalls music geprüft.",
+   "note": "Am 02.12. eingeplant (TT+YT 11:00), als TRIAL_REEL 19.12. 08:00 veröffentlicht; in trials.json am 19.12. nachgetragen. Alle 3 Slots 19.12. belegt (08:00 Doctor vs Engineer, 12:30 Nürnberg 5 Zimmer, 19:30 bAV Jobwechsel), alle audioType music → kein Recycling-Trial. 20.12. (08:00/12:30/19:30) ebenfalls music geprüft. 20.12.: nach ~24 h 12.843 Aufrufe (3,77× Median 3.411), 2/19/11, 3-s 58,3 % → teilen_empfohlen, Kashish per Push + Chat gemeldet.",
    "reels": [
     {
      "time": "08:00",
@@ -2813,7 +2854,17 @@
      "metricool_uuid": "2892451606596765999",
      "sound": "Dirty – Tony Dark Eyes",
      "audioType": "music",
-     "status": "läuft"
+     "status": "teilen_empfohlen (20.12.)",
+     "url": "https://www.instagram.com/reel/DhHvwz9i_wJ/",
+     "metrics_20_12": {
+      "views": 12843,
+      "reach": 5340,
+      "comments": 2,
+      "saves": 19,
+      "shares": 11,
+      "rate_3s": 58.3,
+      "x_median": 3.77
+     }
     }
    ]
   }
