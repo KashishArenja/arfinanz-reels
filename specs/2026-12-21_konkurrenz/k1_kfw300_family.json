@@ -1,0 +1,56 @@
+{
+ "hook": "Kids + a NEW home in Germany? 🇩🇪 The state's BEST-KEPT secret: a family loan that saves you about €59,000 in interest",
+ "headers": [
+  "YOUR KIDS",
+  "INCOME UP TO*",
+  "SAVED IN 10 YEARS"
+ ],
+ "rows": [
+  [
+   "1 kid",
+   "€90,000",
+   "€58,900"
+  ],
+  [
+   "2 kids",
+   "€100,000",
+   "€58,900"
+  ],
+  [
+   "3 kids",
+   "€110,000",
+   "€69,300"
+  ],
+  [
+   "4 kids",
+   "€120,000",
+   "€69,300"
+  ],
+  [
+   "5 kids",
+   "€130,000",
+   "€76,200"
+  ]
+ ],
+ "colors": [
+  "yel",
+  "white",
+  "green"
+ ],
+ "highlight": 1,
+ "footer": [
+  "State loan (KfW 300) at 0.42% vs bank about 4.34% – NEW homes only",
+  "🇮🇳 Flat in India? Doesn't block you – only a home in Germany does",
+  "*taxable family income a year – your gross can be higher"
+ ],
+ "cta": "Comment HOME for the free home-buying guide 👇",
+ "start": 1.1,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false,
+ "widths": [
+  0.27,
+  0.33,
+  0.4
+ ]
+}

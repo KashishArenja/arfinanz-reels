@@ -2867,6 +2867,26 @@
      }
     }
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "topic": "Konkurrenz-Check 21.12. (Muster 55): Familie + Staatsgeld + 'Find your family'-Tabelle → KfW 300 Familien-Förderkredit (HOME, Säule Baufi)",
+   "keyword": "HOME",
+   "evaluate_after": "2027-01-02T19:30",
+   "status": "geplant",
+   "specs": "specs/2026-12-21_konkurrenz",
+   "note": "IG TRIAL_REEL 30.12. 19:30, Sound Sheesh (music geprüft), uuid 5268936500715015143; TT/YT 11:00 uuid 3990693045147486992. Hypothese: AVD-Familientabelle 20.12. 08:00 5,3× (vs. AVD Einzelperson 06.12. 0,68×) – trägt der Familien-Tabellen-Haken auch bei Baufi?",
+   "reels": [
+    {
+     "time": "19:30",
+     "format": "Farbtabelle Find your family",
+     "hook": "Kids + a NEW home in Germany? 🇩🇪 The state's BEST-KEPT secret: a family loan that saves you about €59,000 in interest",
+     "clip": "IMG_0570.MOV start 1.1",
+     "metricool_uuid": "5268936500715015143",
+     "sound": "1220205582894644",
+     "status": "geplant"
+    }
+   ]
   }
  ]
 }
