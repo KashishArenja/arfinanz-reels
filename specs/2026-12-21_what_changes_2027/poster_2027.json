@@ -1,0 +1,68 @@
+{
+ "month": "2027",
+ "bar": [
+  "7 KEY CHANGES",
+  "BLUE CARD",
+  "HEALTH INSURANCE",
+  "FAMILIES"
+ ],
+ "start": 0.5,
+ "dur": 6.5,
+ "items": [
+  {
+   "title": "Blue Card salary",
+   "tag": "Jan 1",
+   "icon": "🪪",
+   "hl": true,
+   "l1": "minimum salary rises to **€53,100** (now €50,700)",
+   "l2": "visa decided in January? **the new limit applies**"
+  },
+  {
+   "title": "Health insurance",
+   "tag": "Jan 1",
+   "icon": "🛡️",
+   "l1": "Kasse ceiling **€6,375** a month (now €5,812)",
+   "l2": "earn more? up to **€105 more** deductions a month"
+  },
+  {
+   "title": "Going private",
+   "tag": "Jan 1",
+   "icon": "🏥",
+   "l1": "to switch to PKV you need over **€84,150** a year",
+   "l2": "check your salary **before** you plan the switch"
+  },
+  {
+   "title": "Child benefit",
+   "tag": "Spring",
+   "icon": "👨‍👩‍👧",
+   "l1": "no application needed – first if you get it for an **older child**",
+   "l2": "first children follow at the **end of 2027**"
+  },
+  {
+   "title": "Retirement depot",
+   "tag": "Jan 1",
+   "icon": "💰",
+   "l1": "new **Altersvorsorgedepot**: up to **€300** bonus per child",
+   "l2": "get advice **before** you sign anything"
+  },
+  {
+   "title": "Everyday costs",
+   "tag": "Jan 1",
+   "icon": "🚆",
+   "l1": "Deutschlandticket **€66.80** a month",
+   "l2": "letter stamp **€1.15** (now €0.95)"
+  },
+  {
+   "title": "Minimum wage",
+   "tag": "Jan 1",
+   "icon": "💶",
+   "l1": "**€14.60** an hour (now €13.90)",
+   "l2": "spouse minijob limit rises to **€633** a month"
+  }
+ ],
+ "footer": [
+  "FOLLOW **@arfinanz** for more finance, insurance &",
+  "property tips for expats!"
+ ],
+ "fine": "Arenja & Raj Finanz GmbH · licensed under §34i & §34d GewO · general information, not individual advice · status 21.12.2026"
+}

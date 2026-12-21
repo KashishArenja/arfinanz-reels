@@ -3087,6 +3087,27 @@
      "status": "läuft"
     }
    ]
+  },
+  {
+   "date": "2026-12-27",
+   "topic": "Kashish 21.12.: Monatsposter „What changes in 2027 for expats“ (7 Punkte: Blue Card €53.100 hl, KV-Grenze, PKV €84.150, Kindergeld ohne Antrag, AVD, Deutschlandticket/Porto, Mindestlohn/Minijob)",
+   "keyword": "PROPERTY (Kashish-Wunsch, Guide-CTA)",
+   "evaluate_after": "2026-12-30T19:30",
+   "status": "geplant",
+   "specs": "specs/2026-12-21_what_changes_2027",
+   "note": "Kashish-Auftrag: als Test-Reel posten. Überschneidung mit Dez.-Poster/Trials 03./09.12. (Blue Card, PKV-Grenze) bewusst – Poster-Format. Nur IG, kein TikTok/YouTube.",
+   "reels": [
+    {
+     "time": "19:30",
+     "format": "Monatsposter (month_poster.py, Clip IMG_4851 Boomerang)",
+     "hook": "WHAT CHANGES IN 2027 FOR EXPATS!",
+     "clip": "IMG_4851.MOV 0.5",
+     "metricool_uuid": "4730816192307610178",
+     "sound": "1351750949663964 Showcase",
+     "audioType": "music",
+     "status": "geplant"
+    }
+   ]
   }
  ]
 }
