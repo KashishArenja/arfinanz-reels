@@ -1,0 +1,44 @@
+{
+ "compare": {
+  "left": {
+   "title": "🇮🇳 India",
+   "points": [
+    "You pay 10–25% down",
+    "Rate can go up anytime",
+    "Stamp duty ~5–7%",
+    "Bank checks CIBIL"
+   ],
+   "style": "red",
+   "point_style": "white"
+  },
+  "right": {
+   "title": "🇩🇪 Germany",
+   "points": [
+    "Some banks lend 100%",
+    "Rate fixed 10+ years",
+    "Today about 4.3% 🔒",
+    "Bank checks SCHUFA"
+   ],
+   "style": "yellow"
+  }
+ },
+ "blocks": [
+  [
+   "In India 🇮🇳 you first save the down payment. In Germany 🇩🇪 some banks lend 100%",
+   56,
+   "white"
+  ],
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ],
+ "start": 0.1,
+ "dur": 5.1
+}

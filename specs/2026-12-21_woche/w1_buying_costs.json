@@ -1,0 +1,7 @@
+{"hook": "Buying a €350,000 flat in Germany? 🇩🇪 SHOCK: up to €42,200 must come from YOUR savings. Find your state 👇",
+ "headers": ["STATE", "BUYING TAX", "CASH YOU NEED"],
+ "rows": [["Bavaria", "€12,250", "€31,700"], ["Lower Saxony", "€17,500", "€37,000"], ["Hamburg", "€19,250", "€38,700"], ["Berlin", "€21,000", "€40,500"], ["Hesse", "€21,000", "€40,500"], ["NRW", "€22,750", "€42,200"]],
+ "colors": ["yel", "red", "red"], "highlight": 5,
+ "footer": ["🇮🇳 Most banks don't lend this part – save it first", "Tax + 2% notary & land office + 3.57% agent · rounded"],
+ "cta": "Comment HOME for the free guide 👇",
+ "start": 1.3, "dur": 5.1, "speed": 1.0, "avoid_heads": false}

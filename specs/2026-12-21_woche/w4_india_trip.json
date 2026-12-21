@@ -1,0 +1,53 @@
+{
+ "start": 1.1,
+ "dur": 5.1,
+ "split": 1,
+ "avoid_heads": false,
+ "blocks": [
+  [
+   "Flying~to~India~🇮🇳 this~winter? Your~German health~insurance pays~€0~there",
+   56,
+   "red"
+  ],
+  [
+   "1. Public insurance: EU + few countries",
+   48,
+   "white"
+  ],
+  [
+   "2. India is NOT on that list",
+   48,
+   "white"
+  ],
+  [
+   "3. Travel cover: from about €12 a year",
+   48,
+   "white"
+  ],
+  [
+   "4. Good plans: flight home included",
+   48,
+   "white"
+  ],
+  [
+   "5. One plan for the whole family",
+   48,
+   "white"
+  ],
+  [
+   "🇮🇳 Without it you pay the hospital",
+   48,
+   "red"
+  ],
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free check before you fly",
+   50,
+   "yellow"
+  ]
+ ]
+}

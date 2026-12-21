@@ -1,0 +1,53 @@
+{
+ "start": 2.3,
+ "dur": 5.1,
+ "split": 1,
+ "avoid_heads": false,
+ "blocks": [
+  [
+   "Parents~visiting from~India~🇮🇳? Your~German health~insurance pays~€0 for~them",
+   56,
+   "red"
+  ],
+  [
+   "1. Visa needs €30,000 health cover",
+   48,
+   "white"
+  ],
+  [
+   "2. Your insurance: only you + family here",
+   48,
+   "white"
+  ],
+  [
+   "3. Book it before the visa date",
+   48,
+   "white"
+  ],
+  [
+   "4. Check: old illnesses covered?",
+   48,
+   "white"
+  ],
+  [
+   "5. Cover every day of the trip",
+   48,
+   "white"
+  ],
+  [
+   "🇮🇳 Over 65? Price goes up – compare",
+   48,
+   "red"
+  ],
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free check of your parents' cover",
+   50,
+   "yellow"
+  ]
+ ]
+}
