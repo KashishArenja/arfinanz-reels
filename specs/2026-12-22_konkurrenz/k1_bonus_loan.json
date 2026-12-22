@@ -1,0 +1,25 @@
+{
+ "hook": "Yearly bonus in Germany? 🇩🇪 Put part of it into your home loan. The bank gets about €70,000 LESS from you",
+ "headers": ["EXTRA A YEAR", "LOAN GONE IN", "YOU SAVE"],
+ "rows": [
+  ["€0", "27 years", "–"],
+  ["€1,000", "24.5 years", "€20,000"],
+  ["€2,000", "22.5 years", "€36,100"],
+  ["€3,000", "21 years", "€49,400"],
+  ["€5,000", "18.5 years", "€70,300"],
+  ["€10,000", "14 years", "€103,200"]
+ ],
+ "colors": ["yel", "white", "green"],
+ "highlight": 4,
+ "footer": [
+  "Example: €300,000 home loan, 4.28%, EMI €1,570 a month",
+  "🇮🇳 In India you prepay anytime – in Germany only if your contract says so",
+  "Most banks allow up to 5% a year for free – ask BEFORE you sign"
+ ],
+ "cta": "Comment HOME for the free home-buying guide 👇",
+ "start": 1.2,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false,
+ "widths": [0.3, 0.33, 0.37]
+}
