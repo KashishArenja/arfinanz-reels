@@ -2023,7 +2023,16 @@
      "metricool_uuid": "419805601437860019",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "läuft"
+     "status": "läuft",
+     "metrics_22_12": {
+      "views": 2723,
+      "reach": 1348,
+      "comments": 1,
+      "saves": 1,
+      "shares": 0,
+      "rate_3s": 45.7,
+      "x_median": 0.79
+     }
     }
    ]
   },
@@ -2374,8 +2383,8 @@
    "topic": "Wochenpaket 14.12. (B-Roll als Trial): 19:30 bAV beim Jobwechsel (PENSION)",
    "keyword": "PENSION",
    "evaluate_after": "2026-12-22T19:30",
-   "status": "läuft",
-   "note": "Von Kashish am 14.12. freigegeben. TT+YT 13:30. 12:30 noch frei.",
+   "status": "kein_gewinner (22.12.)",
+   "note": "Von Kashish am 14.12. freigegeben. TT+YT 13:30. 12:30 noch frei. | 22.12. 08:10: Median normale Reels 24.11.–21.12. = 3.467 (35). ~61 h 1.670 (0,48×), +7 in 24 h → Median bis 72-h-Grenze 19:30 unerreichbar → kein_gewinner.",
    "reels": [
     {
      "time": "19:30",
@@ -2384,7 +2393,7 @@
      "metricool_uuid": "-5334670048870117881",
      "sound": "503254218286065 Last Summer – Giulio Cercato",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (22.12.)",
      "url": "https://www.instagram.com/reel/DhI-mGizwjz/",
      "metrics_20_12": {
       "views": 1595,
@@ -2402,6 +2411,15 @@
       "saves": 3,
       "shares": 1,
       "rate_3s": 26.0,
+      "x_median": 0.48
+     },
+     "metrics_22_12": {
+      "views": 1670,
+      "reach": 1100,
+      "comments": 0,
+      "saves": 3,
+      "shares": 1,
+      "rate_3s": 26.1,
       "x_median": 0.48
      }
     }
@@ -2660,7 +2678,7 @@
    "date": "2026-12-19",
    "topic": "Kapitalanlage LDP-Objekt Nürnberg (echtes Angebot, Cashflow n. St.)",
    "keyword": "STRATEGY",
-   "status": "läuft",
+   "status": "kein_gewinner (22.12.)",
    "specs": "specs/2026-12-14_ldp_buys",
    "reels": [
     {
@@ -2671,7 +2689,7 @@
      "keyword": "STRATEGY",
      "metricool_uuid": "7647423783609385900",
      "sound": "1351750949663964",
-     "status": "läuft",
+     "status": "kein_gewinner (22.12.)",
      "url": "https://www.instagram.com/reel/DhIOb2Qh_Gm/",
      "metrics_20_12": {
       "views": 2275,
@@ -2690,15 +2708,25 @@
       "shares": 1,
       "rate_3s": 45.0,
       "x_median": 0.67
+     },
+     "metrics_22_12": {
+      "views": 2310,
+      "reach": 1242,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "rate_3s": 45.1,
+      "x_median": 0.67
      }
     }
-   ]
+   ],
+   "note": " | 22.12. 08:10: Median normale Reels 24.11.–21.12. = 3.467 (35). ~68 h 2.310 (0,67×), +1 in 24 h → Median unerreichbar → kein_gewinner."
   },
   {
    "date": "2026-12-20",
    "topic": "Kapitalanlage LDP-Objekt Nürnberg (echtes Angebot, Cashflow n. St.)",
    "keyword": "STRATEGY",
-   "status": "läuft",
+   "status": "teilen_empfohlen (22.12.)",
    "specs": "specs/2026-12-14_ldp_buys",
    "reels": [
     {
@@ -2709,7 +2737,7 @@
      "keyword": "STRATEGY",
      "metricool_uuid": "-1987576528830643170",
      "sound": "5490902791025441",
-     "status": "läuft",
+     "status": "teilen_empfohlen (22.12.)",
      "url": "https://www.instagram.com/reel/DhLjWZXPICf/",
      "metrics_21_12": {
       "views": 3432,
@@ -2719,9 +2747,19 @@
       "shares": 1,
       "rate_3s": 45.2,
       "x_median": 0.99
+     },
+     "metrics_22_12": {
+      "views": 4197,
+      "reach": 2116,
+      "comments": 0,
+      "saves": 4,
+      "shares": 4,
+      "rate_3s": 46.7,
+      "x_median": 1.21
      }
     }
-   ]
+   ],
+   "note": " | 22.12. 08:10: Median normale Reels 24.11.–21.12. = 3.467 (35). ~37 h 4.197 (1,21×), 0/4/4 → abgegangen → teilen_empfohlen, Kashish per Push + Chat gemeldet."
   },
   {
    "date": "2026-12-15",
@@ -2979,7 +3017,16 @@
      "metricool_uuid": "-1811514000098113620",
      "sound": "344621657711735 Dirty – Tony Dark Eyes",
      "audioType": "music",
-     "status": "läuft"
+     "status": "läuft",
+     "metrics_22_12": {
+      "views": 2062,
+      "reach": 1085,
+      "comments": 0,
+      "saves": 5,
+      "shares": 2,
+      "rate_3s": 50.9,
+      "x_median": 0.59
+     }
     }
    ]
   },
@@ -3106,6 +3153,36 @@
      "sound": "1351750949663964 Showcase",
      "audioType": "music",
      "status": "geplant"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "topic": "Konkurrenz-Check 15.12. (Muster 49 auf Baufi): Erstes Eigenheim mit 45 → normale EMI läuft bis 71, 'Find your age'-Tabelle (HOME) – nachgetragen 22.12.",
+   "keyword": "HOME",
+   "evaluate_after": "2026-12-24T19:30",
+   "status": "läuft",
+   "specs": "specs/2026-12-15_konkurrenz",
+   "note": "Am 15.12. eingeplant, in trials.json am 22.12. nachgetragen. | 22.12. 08:10: Median normale Reels 24.11.–21.12. = 3.467 (35). ~13 h 3.275 (0,94×), 0/0/0 → läuft.",
+   "reels": [
+    {
+     "time": "19:30",
+     "format": "Farbtabelle Find your age",
+     "hook": "Buying your first home in Germany at 45? 🇩🇪 WAKE-UP call: with a normal EMI you still pay at 71",
+     "clip": "IMG_8769.MOV ab 2.1",
+     "metricool_uuid": "-7221629418578164307",
+     "sound": "5490902791025441 C'est La Vie – Jennah Bell",
+     "audioType": "music",
+     "status": "läuft",
+     "metrics_22_12": {
+      "views": 3275,
+      "reach": 1646,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "rate_3s": 46.1,
+      "x_median": 0.94
+     }
     }
    ]
   }
