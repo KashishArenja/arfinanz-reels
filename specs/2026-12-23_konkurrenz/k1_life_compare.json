@@ -1,0 +1,53 @@
+{
+ "compare": {
+  "left": {
+   "title": "❌ Expensive plan",
+   "points": [
+    "Same €500,000 cover",
+    "Over €114 a month",
+    "Over €1,368 a year"
+   ],
+   "style": "red",
+   "point_style": "white"
+  },
+  "right": {
+   "title": "✅ Cheap plan",
+   "points": [
+    "Same €500,000 cover",
+    "From €38 a month",
+    "From €456 a year"
+   ],
+   "style": "yellow"
+  }
+ },
+ "blocks": [
+  [
+   "Same life insurance in Germany 🇩🇪 SHOCKING: one plan costs about €900 a year less",
+   56,
+   "white"
+  ],
+  [
+   "Example: age 35, non-smoker, until 67",
+   48,
+   "white"
+  ],
+  [
+   "🇮🇳 Back home the agent picks. In Germany YOU compare",
+   48,
+   "red"
+  ],
+  [
+   "Comment PROTECT 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free life insurance guide",
+   50,
+   "yellow"
+  ]
+ ],
+ "start": 1.6,
+ "dur": 5.1,
+ "avoid_heads": false
+}

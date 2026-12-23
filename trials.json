@@ -3185,6 +3185,26 @@
      }
     }
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Konkurrenz-Check 23.12. (Muster 57): Risikoleben mit Gewinn-/Preis-Rahmen – gleiche €500.000, günstiger Tarif ~€900/Jahr weniger (PROTECT)",
+   "keyword": "PROTECT",
+   "evaluate_after": "2026-12-31T08:00",
+   "status": "läuft",
+   "specs": "specs/2026-12-23_konkurrenz",
+   "reels": [
+    {
+     "time": "08:00",
+     "format": "Vergleichskarte teuer vs. günstig",
+     "hook": "Same life insurance in Germany 🇩🇪 SHOCKING: one plan costs about €900 a year less",
+     "clip": "IMG_8769.MOV ab 1.6",
+     "metricool_uuid": "3999612843191976125",
+     "sound": "1220205582894644 Sheesh – Sugartapes",
+     "audioType": "music",
+     "status": "läuft"
+    }
+   ]
   }
  ]
 }
