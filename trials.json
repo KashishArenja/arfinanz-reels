@@ -2010,7 +2010,7 @@
    "topic": "B-Roll als Trial (Zeiten-Test Mo 08:00): Ein-Gehalt-Familie (Frau auf Spouse-Visum + Kinder) → Risikoleben mind. 4× Jahresnetto, 'Find your in-hand pay' – Muster 46 (eigener Trial-Hit 11.12. 07:30 Basisrente Ehefrau)",
    "keyword": "PROTECT",
    "evaluate_after": "2026-12-24T08:00",
-   "status": "läuft",
+   "status": "kein_gewinner (24.12.)",
    "specs": "specs/2026-12-12_konkurrenz",
    "sources": [
     "Verbraucherzentrale 'Risiko-Lebensversicherung: Schutz im Todesfall' (Stand 16.02.2026): Alleinverdiener – Familie mit kleinen Kindern mind. 4-faches, ältere Kinder 3-faches, kinderlose Paare 1-faches Jahresnettoeinkommen"
@@ -2023,7 +2023,7 @@
      "metricool_uuid": "419805601437860019",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (24.12.)",
      "metrics_22_12": {
       "views": 2723,
       "reach": 1348,
@@ -2041,10 +2041,19 @@
       "shares": 0,
       "rate_3s": 46.3,
       "x_median": 0.77
+     },
+     "metrics_24_12": {
+      "views": 3003,
+      "reach": 1474,
+      "comments": 1,
+      "saves": 1,
+      "shares": 0,
+      "rate_3s": 46.5,
+      "x_median": 0.71
      }
     }
    ],
-   "note": "23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~48 h 2.986 (0,77×), 1/1/0 → läuft (72-h-Grenze 24.12. 08:00)."
+   "note": "23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~48 h 2.986 (0,77×), 1/1/0 → läuft (72-h-Grenze 24.12. 08:00). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 72 h 3.003 (0.71×). 1/1/0 → kein_gewinner."
   },
   {
    "date": "2026-12-12",
@@ -2125,8 +2134,8 @@
    "topic": "B-Roll als Trial (Konkurrenz-Check 13.12., Muster 47): Ein-Gehalt-Familie → Baufi 'bank can still say YES' (HOME)",
    "keyword": "HOME",
    "evaluate_after": "2026-12-26T12:30",
-   "status": "geplant",
-   "note": "Eingeplant 13.12. Zeiten-Test 12:30, TikTok+YouTube 13:30 (uuid -8754072715932119183).",
+   "status": "läuft",
+   "note": "Eingeplant 13.12. Zeiten-Test 12:30, TikTok+YouTube 13:30 (uuid -8754072715932119183). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 12:30: 2.336 (0.55×). 0/1/3 → läuft.",
    "reels": [
     {
      "time": "12:30",
@@ -2135,7 +2144,16 @@
      "metricool_uuid": "-1150967765851421687",
      "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
      "audioType": "music",
-     "status": "geplant"
+     "status": "läuft",
+     "metrics_24_12": {
+      "views": 2336,
+      "reach": 1234,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3,
+      "rate_3s": 46.1,
+      "x_median": 0.55
+     }
     }
    ]
   },
@@ -2940,15 +2958,24 @@
    "topic": "Konkurrenz-Check 19.12. (Muster 53): Kinder in Indien → Kinderlosenzuschlag Pflegeversicherung, 'Find your salary' (CALL, Säule Versicherung)",
    "keyword": "CALL",
    "evaluate_after": "2026-12-26T19:30",
-   "status": "geplant",
-   "note": "IG TRIAL_REEL 23.12. 19:30, Sound Dirty (music geprüft), uuid 5422313653760314155; TT/YT 11:00 uuid -6901838846328354527. Hypothese: Familie in Indien + Geld, das dir zusteht + Frist ('later = only from next month') trägt auch bei Versicherung (vgl. GKV-Ehepartner 6,6×, LIC vs Term 4,7×; Schadens-Rahmen BU/Haftpflicht 18.12. 0,77×/0,12×).",
+   "status": "läuft",
+   "note": "IG TRIAL_REEL 23.12. 19:30, Sound Dirty (music geprüft), uuid 5422313653760314155; TT/YT 11:00 uuid -6901838846328354527. Hypothese: Familie in Indien + Geld, das dir zusteht + Frist ('later = only from next month') trägt auch bei Versicherung (vgl. GKV-Ehepartner 6,6×, LIC vs Term 4,7×; Schadens-Rahmen BU/Haftpflicht 18.12. 0,77×/0,12×). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 19:30: 2.649 (0.63×). 1/5/0 → läuft.",
    "reels": [
     {
      "time": "19:30",
      "format": "Farbtabelle Find your salary",
      "hook": "Your kids live in India? 🇮🇳 Your German payslip may still take a NO-KIDS fee – up to €419 a year. Find your salary 👇",
      "clip": "IMG_0621.MOV start 2.0",
-     "status": "geplant"
+     "status": "läuft",
+     "metrics_24_12": {
+      "views": 2649,
+      "reach": 1477,
+      "comments": 1,
+      "saves": 5,
+      "shares": 0,
+      "rate_3s": 43.5,
+      "x_median": 0.63
+     }
     }
    ]
   },
@@ -3008,7 +3035,7 @@
    "topic": "Recycling: Ehegattenschaukel 'Same house, same couple' (Original 20.06.2026, 5.256.844 Aufrufe; Inhalt zuletzt 05.11. 'Same house. Same couple. €100,000 difference' 86.912) – Immobilie + neuer Kredit für den Ehepartner (Steuer als Vorteil des Produkts), 2-Personen-Vergleich",
    "keyword": "TAX",
    "evaluate_after": "2026-12-24T12:30",
-   "status": "läuft",
+   "status": "kein_gewinner (24.12.)",
    "specs": "specs/2026-12-21_recycling",
    "sources": [
     "steuerberaten.de 18.11.2026: 10-Jahresfrist §23 EStG bleibt (Bundestag 08.10.2026 abgelehnt, Bundesrat 16.10.2026), Ehegattenschaukel §3 Nr. 4 GrEStG",
@@ -3027,7 +3054,7 @@
      "metricool_uuid": "-1811514000098113620",
      "sound": "344621657711735 Dirty – Tony Dark Eyes",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (24.12.)",
      "metrics_22_12": {
       "views": 2062,
       "reach": 1085,
@@ -3045,10 +3072,19 @@
       "shares": 2,
       "rate_3s": 51.5,
       "x_median": 0.55
+     },
+     "metrics_24_12": {
+      "views": 2129,
+      "reach": 1111,
+      "comments": 0,
+      "saves": 5,
+      "shares": 2,
+      "rate_3s": 51.4,
+      "x_median": 0.5
      }
     }
    ],
-   "note": "23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~44 h 2.128 (0,55×), 0/5/2 → läuft (72-h-Grenze 24.12. 12:30)."
+   "note": "23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~44 h 2.128 (0,55×), 0/5/2 → läuft (72-h-Grenze 24.12. 12:30). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). ~68 h 2.129 (0.5×). +1 in 24 h → Median bis zur 72-h-Grenze 12:30 unerreichbar → kein_gewinner."
   },
   {
    "date": "2026-12-22",
@@ -3076,6 +3112,15 @@
       "shares": 1,
       "rate_3s": 63.1,
       "x_median": 2.19
+     },
+     "metrics_24_12": {
+      "views": 11829,
+      "reach": 4935,
+      "comments": 8,
+      "saves": 14,
+      "shares": 5,
+      "rate_3s": 62.4,
+      "x_median": 2.8
      }
     }
    ],
@@ -3107,10 +3152,19 @@
       "shares": 1,
       "rate_3s": 45.6,
       "x_median": 0.16
+     },
+     "metrics_24_12": {
+      "views": 969,
+      "reach": 556,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1,
+      "rate_3s": 48.5,
+      "x_median": 0.23
      }
     }
    ],
-   "note": "23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~20 h 631 (0,16×), 0/0/1 → läuft (72-h-Grenze 25.12. 12:30)."
+   "note": "23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~20 h 631 (0,16×), 0/0/1 → läuft (72-h-Grenze 25.12. 12:30). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 12:30: 969 (0.23×). 0/1/1 → läuft."
   },
   {
    "date": "2026-12-24",
@@ -3231,6 +3285,15 @@
       "shares": 3,
       "rate_3s": 50.3,
       "x_median": 1.44
+     },
+     "metrics_24_12": {
+      "views": 5717,
+      "reach": 2641,
+      "comments": 0,
+      "saves": 6,
+      "shares": 3,
+      "rate_3s": 50.3,
+      "x_median": 1.36
      }
     }
    ]
@@ -3262,7 +3325,7 @@
    "evaluate_after": "2026-12-25T19:30",
    "status": "läuft",
    "specs": "specs/2026-12-17_konkurrenz",
-   "note": "Am 17.12. eingeplant, in trials.json am 23.12. nachgetragen. | 23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~13 h 2.441 (0,63×), 0/5/0 → läuft.",
+   "note": "Am 17.12. eingeplant, in trials.json am 23.12. nachgetragen. | 23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~13 h 2.441 (0,63×), 0/5/0 → läuft. | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 19:30: 3.149 (0.75×). 0/7/0 → läuft.",
    "reels": [
     {
      "time": "19:30",
@@ -3279,6 +3342,15 @@
       "shares": 0,
       "rate_3s": 45.7,
       "x_median": 0.63
+     },
+     "metrics_24_12": {
+      "views": 3149,
+      "reach": 1630,
+      "comments": 0,
+      "saves": 7,
+      "shares": 0,
+      "rate_3s": 47.7,
+      "x_median": 0.75
      }
     }
    ]
