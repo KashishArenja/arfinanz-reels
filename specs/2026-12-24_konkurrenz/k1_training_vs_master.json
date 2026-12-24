@@ -1,0 +1,21 @@
+{
+ "row_y": 900,
+ "row_h": 70,
+ "row_gap": 10,
+ "dur": 5.1,
+ "left_style": "orange",
+ "right_style": "white",
+ "mid_y": 760,
+ "start": 2.5,
+ "left": "MASTER'S + IT 🎓",
+ "right": "NURSE TRAINING 🩺",
+ "mid": "in-hand money in Germany 🇩🇪",
+ "rows": [
+  ["Year 3", "You Start Earning", "Day 1"],
+  ["€0", "After 2 Years", "€28,300"],
+  ["€45,700", "After 3 Years", "€43,500"],
+  ["€137,100", "After 5 Years", "€99,600"]
+ ],
+ "cta": "Comment HOME 👇",
+ "cta2": "Free home-buying guide for expats"
+}

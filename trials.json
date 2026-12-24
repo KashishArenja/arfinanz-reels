@@ -3282,6 +3282,23 @@
      }
     }
    ]
+  },
+  {
+   "date": "2027-01-05",
+   "topic": "Konkurrenz-Check 24.12. (Muster 58): Berufsvergleich Master's + IT vs Nurse training (HOME)",
+   "keyword": "HOME",
+   "evaluate_after": "2027-01-08T19:30",
+   "status": "läuft",
+   "specs": "specs/2026-12-24_konkurrenz",
+   "reels": [
+    {
+     "time": "19:30",
+     "format": "vs_reel Berufsvergleich (Wendung über die Zeit)",
+     "hook": "Master's + IT vs Nurse training – in-hand money in Germany 🇩🇪: €0 vs €28,300 after 2 years, €137,100 vs €99,600 after 5",
+     "metricool_uuid": "-8048980609199551358",
+     "status": "läuft"
+    }
+   ]
   }
  ]
 }
