@@ -3371,6 +3371,25 @@
      "status": "läuft"
     }
    ]
+  },
+  {
+   "date": "2027-01-04",
+   "topic": "Konkurrenz-Check 25.12. (Muster 59): India vs Germany – Laufzeit/schuldenfrei-Jahr (HOME)",
+   "keyword": "HOME",
+   "evaluate_after": "2027-01-07T19:30",
+   "status": "läuft",
+   "specs": "specs/2026-12-25_konkurrenz",
+   "reels": [
+    {
+     "time": "19:30",
+     "format": "🇮🇳/🇩🇪-Vergleichskarte (compare) + Beispielzeile",
+     "hook": "Rate hike in India 🇮🇳? The TRAP: your home loan gets years longer. In Germany 🇩🇪 you pick your debt-free year",
+     "clip": "IMG_7262.mov start 0.3",
+     "sound": "Dirty – Tony Dark Eyes 344621657711735 (music)",
+     "metricool_uuid": "2929415727491272364",
+     "status": "läuft"
+    }
+   ]
   }
  ]
 }

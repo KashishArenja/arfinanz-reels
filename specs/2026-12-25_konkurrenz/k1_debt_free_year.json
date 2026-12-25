@@ -1,0 +1,14 @@
+{
+ "compare": {
+  "left": {"title": "🇮🇳 India", "points": ["Floating rate", "Rate up = longer loan", "Often 20–30 years", "End date can move"], "style": "red", "point_style": "white"},
+  "right": {"title": "🇩🇪 Germany", "points": ["Rate fixed 10+ years", "Today about 4.3% 🔒", "€1,820 EMI: 21 years", "€2,070 EMI: 17 years"], "style": "yellow"}
+ },
+ "blocks": [
+  ["Rate hike in India 🇮🇳? The TRAP: your home loan gets years longer. In Germany 🇩🇪 you pick your debt-free year", 54, "white"],
+  ["Example: €300,000 loan", 48, "white"],
+  ["Comment HOME 👇", 64, "yellow"],
+  ["Free home-buying guide for expats", 50, "yellow"]
+ ],
+ "start": 0.3,
+ "dur": 5.1
+}
