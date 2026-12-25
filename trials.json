@@ -2135,7 +2135,7 @@
    "keyword": "HOME",
    "evaluate_after": "2026-12-26T12:30",
    "status": "läuft",
-   "note": "Eingeplant 13.12. Zeiten-Test 12:30, TikTok+YouTube 13:30 (uuid -8754072715932119183). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 12:30: 2.336 (0.55×). 0/1/3 → läuft.",
+   "note": "Eingeplant 13.12. Zeiten-Test 12:30, TikTok+YouTube 13:30 (uuid -8754072715932119183). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 12:30: 2.336 (0.55×). 0/1/3 → läuft. | 25.12. 08:10: Median normale Reels 27.11.–24.12. = 4.284 (30 Reels ohne Trials). 12:30: 2504 (0.58×). 0/1/3 → läuft.",
    "reels": [
     {
      "time": "12:30",
@@ -2153,6 +2153,15 @@
       "shares": 3,
       "rate_3s": 46.1,
       "x_median": 0.55
+     },
+     "metrics_25_12": {
+      "views": 2504,
+      "reach": 1312,
+      "comments": 0,
+      "saves": 1,
+      "shares": 3,
+      "rate_3s": 46.9,
+      "x_median": 0.58
      }
     }
    ]
@@ -2959,7 +2968,7 @@
    "keyword": "CALL",
    "evaluate_after": "2026-12-26T19:30",
    "status": "läuft",
-   "note": "IG TRIAL_REEL 23.12. 19:30, Sound Dirty (music geprüft), uuid 5422313653760314155; TT/YT 11:00 uuid -6901838846328354527. Hypothese: Familie in Indien + Geld, das dir zusteht + Frist ('later = only from next month') trägt auch bei Versicherung (vgl. GKV-Ehepartner 6,6×, LIC vs Term 4,7×; Schadens-Rahmen BU/Haftpflicht 18.12. 0,77×/0,12×). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 19:30: 2.649 (0.63×). 1/5/0 → läuft.",
+   "note": "IG TRIAL_REEL 23.12. 19:30, Sound Dirty (music geprüft), uuid 5422313653760314155; TT/YT 11:00 uuid -6901838846328354527. Hypothese: Familie in Indien + Geld, das dir zusteht + Frist ('later = only from next month') trägt auch bei Versicherung (vgl. GKV-Ehepartner 6,6×, LIC vs Term 4,7×; Schadens-Rahmen BU/Haftpflicht 18.12. 0,77×/0,12×). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 19:30: 2.649 (0.63×). 1/5/0 → läuft. | 25.12. 08:10: Median normale Reels 27.11.–24.12. = 4.284 (30 Reels ohne Trials). 19:30: 3119 (0.73×). 1/6/0 → läuft.",
    "reels": [
     {
      "time": "19:30",
@@ -2975,6 +2984,15 @@
       "shares": 0,
       "rate_3s": 43.5,
       "x_median": 0.63
+     },
+     "metrics_25_12": {
+      "views": 3119,
+      "reach": 1706,
+      "comments": 1,
+      "saves": 6,
+      "shares": 0,
+      "rate_3s": 44.0,
+      "x_median": 0.73
      }
     }
    ]
@@ -3131,7 +3149,7 @@
    "topic": "Wochenpaket 21.12.: India-Reise: GKV zahlt in Indien nichts (Auslandsreisekranken)",
    "keyword": "CALL",
    "evaluate_after": "2026-12-25T12:30",
-   "status": "läuft",
+   "status": "kein_gewinner (25.12.)",
    "specs": "specs/2026-12-21_woche/w4_india_trip.json",
    "reels": [
     {
@@ -3143,7 +3161,7 @@
      "sound": "1351750949663964 Showcase",
      "audioType": "music",
      "tiktok_youtube": "2026-12-24T11:00 uuid 8335541659893318659 (Musik-Version)",
-     "status": "läuft",
+     "status": "kein_gewinner (25.12.)",
      "metrics_23_12": {
       "views": 631,
       "reach": 379,
@@ -3161,10 +3179,19 @@
       "shares": 1,
       "rate_3s": 48.5,
       "x_median": 0.23
+     },
+     "metrics_25_12": {
+      "views": 969,
+      "reach": 556,
+      "comments": 0,
+      "saves": 1,
+      "shares": 1,
+      "rate_3s": 48.5,
+      "x_median": 0.23
      }
     }
    ],
-   "note": "23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~20 h 631 (0,16×), 0/0/1 → läuft (72-h-Grenze 25.12. 12:30). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 12:30: 969 (0.23×). 0/1/1 → läuft."
+   "note": "23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~20 h 631 (0,16×), 0/0/1 → läuft (72-h-Grenze 25.12. 12:30). | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 12:30: 969 (0.23×). 0/1/1 → läuft. | 25.12. 08:10: Median normale Reels 27.11.–24.12. = 4.284 (30 Reels ohne Trials). 12:30: 969 (0.23×). 0/1/1 → kein_gewinner (25.12.)."
   },
   {
    "date": "2026-12-24",
@@ -3183,9 +3210,19 @@
      "sound": "503254218286065 Last Summer",
      "audioType": "music",
      "tiktok_youtube": "2026-12-25T11:00 uuid 6290800830015490368 (Musik-Version)",
-     "status": "läuft"
+     "status": "läuft",
+     "metrics_25_12": {
+      "views": 2230,
+      "reach": 1079,
+      "comments": 0,
+      "saves": 2,
+      "shares": 0,
+      "rate_3s": 50.0,
+      "x_median": 0.52
+     }
     }
-   ]
+   ],
+   "note": "25.12. 08:10: Median normale Reels 27.11.–24.12. = 4.284 (30 Reels ohne Trials). 08:00: 2230 (0.52×). 0/2/0 → läuft."
   },
   {
    "date": "2026-12-24",
@@ -3204,9 +3241,19 @@
      "sound": "344621657711735 Dirty",
      "audioType": "music",
      "tiktok_youtube": "2026-12-24T13:30 uuid 4599119636540901356 (Musik-Version)",
-     "status": "läuft"
+     "status": "läuft",
+     "metrics_25_12": {
+      "views": 1912,
+      "reach": 1043,
+      "comments": 0,
+      "saves": 2,
+      "shares": 0,
+      "rate_3s": 46.5,
+      "x_median": 0.45
+     }
     }
-   ]
+   ],
+   "note": "25.12. 08:10: Median normale Reels 27.11.–24.12. = 4.284 (30 Reels ohne Trials). 12:30: 1912 (0.45×). 0/2/0 → läuft."
   },
   {
    "date": "2026-12-25",
@@ -3323,9 +3370,9 @@
    "topic": "Konkurrenz-Check 17.12. (Muster 51): AVD-Gebühren-Falle 'wrong provider's fees can eat €42,000' (AVD) – nachgetragen 23.12.",
    "keyword": "AVD",
    "evaluate_after": "2026-12-25T19:30",
-   "status": "läuft",
+   "status": "kein_gewinner (25.12.)",
    "specs": "specs/2026-12-17_konkurrenz",
-   "note": "Am 17.12. eingeplant, in trials.json am 23.12. nachgetragen. | 23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~13 h 2.441 (0,63×), 0/5/0 → läuft. | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 19:30: 3.149 (0.75×). 0/7/0 → läuft.",
+   "note": "Am 17.12. eingeplant, in trials.json am 23.12. nachgetragen. | 23.12. 08:10: Median normale Reels 25.11.–22.12. = 3.857 (34 Reels ohne Trials). ~13 h 2.441 (0,63×), 0/5/0 → läuft. | 24.12. 08:10: Median normale Reels 26.11.–23.12. = 4.218 (33 Reels ohne Trials). 19:30: 3.149 (0.75×). 0/7/0 → läuft. | 25.12. 08:10: Median normale Reels 27.11.–24.12. = 4.284 (30 Reels ohne Trials). 19:30: 3163 (0.74×). 0/7/0 → kein_gewinner (25.12.).",
    "reels": [
     {
      "time": "19:30",
@@ -3333,7 +3380,7 @@
      "hook": "From January, Germany adds a bonus to your pension 🇩🇪 But the wrong provider's fees can eat €42,000 of it",
      "metricool_uuid": "-2663700265813720643",
      "url": "https://www.instagram.com/reel/DhQs48SwdIJ/",
-     "status": "läuft",
+     "status": "kein_gewinner (25.12.)",
      "metrics_23_12": {
       "views": 2441,
       "reach": 1309,
@@ -3351,6 +3398,15 @@
       "shares": 0,
       "rate_3s": 47.7,
       "x_median": 0.75
+     },
+     "metrics_25_12": {
+      "views": 3163,
+      "reach": 1637,
+      "comments": 0,
+      "saves": 7,
+      "shares": 0,
+      "rate_3s": 47.7,
+      "x_median": 0.74
      }
     }
    ]
