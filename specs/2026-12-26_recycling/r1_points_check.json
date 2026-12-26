@@ -1,0 +1,8 @@
+{"hook": "Want a home loan in Germany? 🇩🇪 Count your points like a bank. Under~13? WAKE-UP call: fix this first 👇",
+ "headers": ["BANK CHECKS", "YOU HAVE", "POINTS"],
+ "widths": [0.36, 0.42, 0.22],
+ "rows": [["Probation", "Finished", "+4"], ["Small loans", "None (phone, car)", "+4"], ["Savings", "10% of the price", "+4"], ["Visa", "Blue Card", "+3"], ["SCHUFA score", "No bad entries", "+3"], ["Time in Germany", "2+ years", "+2"]],
+ "colors": ["yel", "white", "green"],
+ "footer": ["🇮🇳 Under 13? Fix 1–2 rows, then ask the bank", "Simple guide, not a bank decision · max 20 points"],
+ "cta": "Comment HOME for the free guide 👇",
+ "start": 0.5, "dur": 5.1, "speed": 1.0, "avoid_heads": false}
