@@ -339,8 +339,15 @@
    "views": 72282,
    "shares": 184,
    "saves": 215,
-   "topic": "Wie viele Punkte hast du? Kredit-Check (HOME) – gleicher Inhalt wie 'Points list' 03.11. → frühestens 15.12.",
-   "recycled": []
+   "topic": "Wie viele Punkte hast du? Kredit-Check (HOME) – gleicher Inhalt wie 'Points list' 03.11. → frühestens 15.12. | 26.12. als Trial recycelt → Punkte-/Bankcheck-Inhalte frühestens 06.02.2027",
+   "recycled": [
+    {
+     "date": "2026-12-26",
+     "uuid": "6615464293332959395",
+     "type": "TRIAL_REEL 19:30",
+     "note": "Hook 'Want a home loan in Germany? Count your points like a bank. Under 13? WAKE-UP call', IMG_1990"
+    }
+   ]
   },
   {
    "posted": "2026-10-08",
@@ -455,7 +462,7 @@
    "views": 48907,
    "shares": 79,
    "saves": 93,
-   "topic": "Home loan as expat? Points list (HOME)",
+   "topic": "Home loan as expat? Points list (HOME) | Inhalt 26.12. als Trial recycelt → frühestens 06.02.2027",
    "recycled": []
   },
   {
