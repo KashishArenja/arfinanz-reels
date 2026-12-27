@@ -1,0 +1,25 @@
+{
+ "hook": "Buying a flat in Germany? 🇩🇪 Nobody tells you: you also pay for the BUILDING – up to €450 a month on top of your EMI",
+ "headers": ["YOUR FLAT", "EXTRA A MONTH*", "IN 10 YEARS"],
+ "rows": [
+  ["50 m²", "€150–225", "up to €27,000"],
+  ["60 m²", "€180–270", "up to €32,400"],
+  ["70 m²", "€210–315", "up to €37,800"],
+  ["80 m²", "€240–360", "up to €43,200"],
+  ["90 m²", "€270–405", "up to €48,600"],
+  ["100 m²", "€300–450", "up to €54,000"]
+ ],
+ "colors": ["yel", "white", "red"],
+ "highlight": 5,
+ "footer": [
+  "Roof, lift, stairs, heating + a repair pot – all owners pay together",
+  "🇮🇳 Like society maintenance back home – ask for it BEFORE you buy",
+  "*typical €3.00–4.50 per m² a month · example, not a guarantee"
+ ],
+ "cta": "Comment HOME for the free home-buying guide 👇",
+ "start": 2.3,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false,
+ "widths": [0.27, 0.34, 0.39]
+}
