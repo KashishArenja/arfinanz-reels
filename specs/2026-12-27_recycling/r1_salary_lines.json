@@ -1,0 +1,9 @@
+{"hook": "Salaries in Germany 2025 🇩🇪 Find your line. SHOCK: your bank checks another number 👇",
+ "headers": ["BEFORE TAX / MONTH", "WHERE YOU ARE"],
+ "widths": [0.46, 0.54],
+ "rows": [["€18,259", "Top 1%"], ["€8,393", "Top 10%"], ["€5,370", "Average"], ["€4,506", "Half earn less"], ["€3,685", "70% earn more"], ["€2,819", "Bottom 10%"], ["€2,409", "Minimum wage"]],
+ "colors": ["yel", "white"],
+ "highlight": 3,
+ "footer": ["🇮🇳 Home loan? The bank checks what's LEFT after your loans", "Full-time jobs, bonuses included · Destatis 2025"],
+ "cta": "Comment HOME for the free guide 👇",
+ "start": 7.0, "dur": 5.1, "speed": 1.0, "avoid_heads": false}
