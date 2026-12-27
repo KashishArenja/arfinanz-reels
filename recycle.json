@@ -99,10 +99,17 @@
   {
    "posted": "2026-07-27",
    "time": "14:19 UTC",
-   "url": null,
+   "url": "https://www.instagram.com/reel/DbTKXieMWJW/",
    "views": 255946,
-   "topic": "Gehaltsklassen brutto/Monat 2026 (HOME/CALL) – wie Gehalts-Perzentile Trial 15.11. → frühestens 27.12.",
-   "recycled": []
+   "topic": "Gehaltsklassen brutto/Monat (HOME): 'the bank doesn't care which bracket' → Netto minus Kredite entscheidet, kein Personen-Vergleich (Liste) – 27.12. als Trial recycelt → Gehaltsklassen/Perzentile-Inhalte frühestens 07.02.2027",
+   "recycled": [
+    {
+     "date": "2026-12-27",
+     "uuid": "-3031599985934446820",
+     "type": "TRIAL_REEL 12:30",
+     "note": "Hook 'Salaries in Germany 2025 🇩🇪 Find your line. SHOCK: your bank checks another number', Destatis-Zahlen, IMG_2859 ab 7.0"
+    }
+   ]
   },
   {
    "posted": "2026-11-01",
@@ -380,7 +387,7 @@
    "views": 59325,
    "shares": 91,
    "saves": 72,
-   "topic": "Gehalts-Perzentile Deutschland: Median €4.505, Top 10 % €8.395 brutto/Monat → Steuern sparen (CALL→TAX), kein Personen-Vergleich",
+   "topic": "Gehalts-Perzentile Deutschland: Median €4.505, Top 10 % €8.395 brutto/Monat → Steuern sparen (CALL→TAX), kein Personen-Vergleich | Inhalt 27.12. erneut (Gehaltsklassen-Trial) → frühestens 07.02.2027",
    "recycled": [
     {
      "date": "2026-11-15",
@@ -496,8 +503,15 @@
    "views": 45512,
    "shares": 83,
    "saves": 67,
-   "topic": "High earner 2026 – Gehaltsklassen brutto/Monat (SALARY/CALL) = gleicher Inhalt wie Gehalts-Perzentile (Trial 15.11.) → frühestens 27.12.",
-   "recycled": []
+   "topic": "High earner 2026 – Gehaltsklassen brutto/Monat (SALARY/CALL) = gleicher Inhalt wie Gehalts-Perzentile (Trial 15.11.) → frühestens 27.12. | Inhalt 27.12. als Trial recycelt → frühestens 07.02.2027",
+   "recycled": [
+    {
+     "date": "2026-12-27",
+     "uuid": "-3031599985934446820",
+     "type": "TRIAL_REEL 12:30",
+     "note": "Hook 'Salaries in Germany 2025 🇩🇪 Find your line. SHOCK: your bank checks another number', Destatis-Zahlen, IMG_2859 ab 7.0"
+    }
+   ]
   },
   {
    "posted": "2026-06-30",
