@@ -1,0 +1,6 @@
+{"hook": "Power gets cheaper in Germany 🇩🇪 Take a photo of your electricity meter on 31 December 📸",
+ "headers": ["WHAT", "HOW MUCH"], "widths": [0.57, 0.43],
+ "rows": [["Power tax per kWh today", "2.05 cents"], ["From 1 January (for 2027)", "0.1 cents"], ["You use 3,000 kWh a year", "save about €45"], ["You use 5,000 kWh a year", "save about €75"], ["31 December", "send your reading"], ["January", "check your price"]],
+ "colors": ["white", "yel"], "highlight": 4,
+ "footer": ["No reading? Your provider may guess it", "Savings after higher grid fees · estimate"],
+ "cta": "Save this 📌 Send it to a friend", "start": 3.0, "dur": 5.1}
