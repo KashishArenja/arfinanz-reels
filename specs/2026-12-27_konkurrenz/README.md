@@ -1,0 +1,14 @@
+# 27.12.2026 – Konkurrenz-Check → k1 direkt eingeplant (Muster 61: „Did you know?“-Kaufwissen als „Find your …“-Tabelle)
+
+- Konkurrenz (Normalwert = Median Interaktionen 29.11.–27.12.): Fionn 188,5 (8) · Phil 22 (26) · Sandeep 13 (41) · Sara 14 (9; 4 Posts am 26.12. drücken den Wert). Neu in 48 h: **Sandeep 26.12. „Did you know that? It's called Gemeinschaftseigentum and influences your property more than you think“ 14,2× (185)** – gleicher Tag, gleiches Thema als Warnung („not everything is yours … biggest traps are in the house“) nur 0,69× · Phil 26.12. Mieten-Ranking je Stadt (€/m², 60 m² in Euro) 4,59× (101) · Sandeep 25.12. 30-%-Gehaltsregel auf 6,08× gewachsen · Sara 26.12. vier Posts 0–1,0× (Frauen/Business, „3 Mütter“).
+- Eigene Reels 13.–26.12. (41 inkl. Trials, Median 2.597 Aufrufe, UTC): Software dev vs engineer 26.12. 1,85× nach ~1 Tag (Berufsvergleich hält), Miete in der Rente 25.12. 1,46×, Bank-Punkte 26.12. 1,0× nach < 13 h; Top bleiben Came-at-30 14,8×, Doctor vs engineer 9,6×, AVD-Familie 7,8×, Nürnberg 6,7×, Rent→EMI 3,6×.
+- Entscheidung: Sandeeps Neugier-Rahmen („Did you know – du kaufst mehr als deine Wohnung“) statt Warn-Rahmen, mit unserem Tabellen-Format „Find your flat“ und €-Zahl. Phils Städte-Ranking nicht übernommen: „Same flat – Munich EMI double“ lief bei uns 16.12. nur 0,99×, Rent→EMI war erst 20.12.
+
+## k1 – „Buying a flat in Germany? 🇩🇪 Nobody tells you: you also pay for the BUILDING – up to €450 a month on top of your EMI“ (HOME) – Fr 01.01.2027
+- Instagram: **TRIAL_REEL 19:30**, Sound **Last Summer – Giulio Cercato** 503254218286065 (audioType music ✅), uuid **4002627541337394170**
+- TikTok + YouTube Short: **11:00**, Musik-Version (Royal Flush – Chris von Sneidern), uuid **5386118096781332186**, YT-Titel „Buying a flat in Germany? You also pay up to €450 a month for the building“
+- Clip IMG_2855.MOV (Wohnblock, keine Person), start 2,3 (zuletzt so 07.12.; best_window 1,3/2,3/0,3). Vorschaubild geprüft: keine Gesichter, alles mittig, lesbar.
+- Hooks (L/S/St/F/A): 1) Gewählt „Nobody tells you: you also pay for the BUILDING – up to €450 a month on top of your EMI“ 60/85/80/80/80 → **70,2 STRONG** · 2) „Your EMI in Germany is not your only bill. House money for roof, lift and stairs: up to €450 a month“ 55/85/70/70/80 → 65,2 · 3) „Indians buying a flat in Germany – SHOCK: you also pay up to €450 a month for the roof and stairs“ 60/85/75/85/75 → 69,6.
+- Zahlen (Python): Hausgeld = m² × €3,00–4,50 → 50: 150–225 · 60: 180–270 · 70: 210–315 · 80: 240–360 · 90: 270–405 · 100: 300–450 €/Monat; 10 Jahre = Obergrenze × 120 (27.000 … 54.000).
+- Quelle: Baufi24 „Hausgeld“ (aktualisiert 10.08.2026): „meist ca. 3,00 bis 4,50 Euro je Quadratmeter und Monat“, Sonderumlage wenn Rücklage nicht reicht.
+- Danach prüfen (72 h → 04.01.): trägt Kaufwissen-Neugier („Nobody tells you“) als Tabelle über Median?
