@@ -1,0 +1,25 @@
+{
+ "hook": "Paying rent in Germany? 🇩🇪 Find your city – in Munich €195,000 is GONE in 10 years",
+ "headers": ["YOUR CITY", "RENT A MONTH*", "GONE IN 10 YEARS"],
+ "rows": [
+  ["Munich", "€1,624", "€195,000"],
+  ["Frankfurt", "€1,284", "€154,000"],
+  ["Stuttgart", "€1,141", "€137,000"],
+  ["Berlin", "€1,097", "€132,000"],
+  ["Hamburg", "€1,049", "€126,000"],
+  ["Cologne", "€1,043", "€125,000"]
+ ],
+ "colors": ["yel", "white", "red"],
+ "highlight": 0,
+ "footer": [
+  "🇮🇳 Back home this money would be your EMI – here it can be too",
+  "Munich rent = the EMI on about a €326,000 home loan",
+  "*75 m² flat, average rent in new ads (immowelt 10/2026) · example"
+ ],
+ "cta": "Comment HOME for the free home-buying guide 👇",
+ "start": 0.3,
+ "dur": 5.1,
+ "speed": 1.0,
+ "avoid_heads": false,
+ "widths": [0.30, 0.33, 0.37]
+}
