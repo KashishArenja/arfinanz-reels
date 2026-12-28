@@ -1,7 +1,7 @@
 {
-  "mortgage10y": 4.28,
-  "week": "CW52 2026",
-  "updated": "2026-12-21",
+  "mortgage10y": 4.27,
+  "week": "CW53 2026",
+  "updated": "2026-12-28",
   "basis": "10-year fixed rate (effective), financing above 90 % LTV = 100 % financing (middle value, Volksbank). Website shows uneven spreads: Sparda -0.17, Sparkasse +0.26.",
-  "source": "Interhyp rate table, column 'über 90 %', offers 14.12.-20.12.2026: 4.28 % effective, not rounded"
+  "source": "Interhyp rate table, column 'über 90 %', offers 21.12.-27.12.2026: 4.27 % effective, not rounded"
 }
