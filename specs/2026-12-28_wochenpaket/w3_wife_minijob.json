@@ -1,0 +1,59 @@
+{
+ "hook": "Wife on a spouse visa in Germany? 🇩🇪 From 1 January she can earn €633 a month – and stay on your health insurance for FREE",
+ "headers": [
+  "SHE EARNS A MONTH",
+  "HER INSURANCE",
+  "COST FOR YOU"
+ ],
+ "rows": [
+  [
+   "Nothing",
+   "On yours ✅",
+   "€0"
+  ],
+  [
+   "Mini job €300",
+   "On yours ✅",
+   "€0"
+  ],
+  [
+   "Mini job €633",
+   "On yours ✅",
+   "€0"
+  ],
+  [
+   "Other income €590",
+   "On yours ✅",
+   "€0"
+  ],
+  [
+   "Job €634+",
+   "Her own",
+   "€0 (she pays)"
+  ],
+  [
+   "Kids",
+   "On yours ✅",
+   "€0"
+  ]
+ ],
+ "colors": [
+  "yel",
+  "white",
+  "green"
+ ],
+ "highlight": 2,
+ "footer": [
+  "Only married · only public health insurance (not private)",
+  "🇮🇳 Spouse visa: work is usually allowed – check her card",
+  "Limits 2027: mini job €633, other income €590 a month"
+ ],
+ "cta": "Comment CALL for a free check 👇",
+ "start": 0.5,
+ "dur": 5.1,
+ "widths": [
+  0.4,
+  0.29,
+  0.31
+ ]
+}

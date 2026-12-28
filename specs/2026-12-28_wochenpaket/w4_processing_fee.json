@@ -1,0 +1,48 @@
+{
+ "compare": {
+  "left": {
+   "title": "🇮🇳 India",
+   "points": [
+    "Fee 0.35–0.5% of loan",
+    "+18% GST on top",
+    "€300k: up to €1,770"
+   ],
+   "style": "red",
+   "point_style": "white"
+  },
+  "right": {
+   "title": "🇩🇪 Germany",
+   "points": [
+    "Processing fee: €0",
+    "Not allowed since 2014",
+    "€300k: €0 fee"
+   ],
+   "style": "yellow"
+  }
+ },
+ "blocks": [
+  [
+   "In India 🇮🇳 your home loan comes with a processing fee. In Germany 🇩🇪 that fee is FORBIDDEN",
+   56,
+   "white"
+  ],
+  [
+   "Example: €300,000 home loan",
+   48,
+   "white"
+  ],
+  [
+   "Comment HOME 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free home-buying guide for expats",
+   50,
+   "yellow"
+  ]
+ ],
+ "start": 0.0,
+ "dur": 5.1,
+ "avoid_heads": false
+}
