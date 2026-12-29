@@ -49,7 +49,10 @@ def build(s):
     rw, rh = box(img, CX + g + wr / 2, 262, s["right"], ts, s.get("right_style", "orange"), pad=(30, 22))
     box(img, CX, 262 + max(lh, rh) - 30, "VS", 64, "white", pad=(22, 18))
     if s.get("mid"):
-        box(img, CX, s.get("mid_y", 640), s["mid"], 50, "white", pad=(22, 12))
+        _, mh = box(img, CX, s.get("mid_y", 640), s["mid"], s.get("mid_size", 50), "white", pad=(22, 12))
+        if s.get("mid2"):  # optional second hook line directly below (29.12.)
+            box(img, CX, s.get("mid_y", 640) + mh, s["mid2"], s.get("mid2_size", 50),
+                s.get("mid2_style", "yellow"), pad=(22, 12), shadow=False)
     # rows: left value | label | right value, all inside x 40..850
     y = s.get("row_y", 930); rh_ = s.get("row_h", 78); gap = s.get("row_gap", 14)
     cxL, cxM, cxR = CX - 275, CX, CX + 275

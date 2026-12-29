@@ -1,0 +1,38 @@
+{
+ "row_y": 880,
+ "row_h": 70,
+ "row_gap": 10,
+ "dur": 5.1,
+ "left_style": "orange",
+ "right_style": "white",
+ "mid_y": 640,
+ "start": 0.8,
+ "left": "SALARY + FLAT 🏠",
+ "right": "SALARY ONLY 💼",
+ "mid": "Same €90,000 salary in Germany 🇩🇪",
+ "mid2": "One gets +€199 EXTRA every month",
+ "rows": [
+  [
+   "€90,000",
+   "Salary a year",
+   "€90,000"
+  ],
+  [
+   "+€199",
+   "Extra a month",
+   "€0"
+  ],
+  [
+   "€47,000 in 10 yrs",
+   "Tenant pays off",
+   "€0"
+  ],
+  [
+   "77 m² flat",
+   "You own",
+   "Nothing"
+  ]
+ ],
+ "cta": "Comment STRATEGY 👇",
+ "cta2": "Free guide: rental flats for expats"
+}
