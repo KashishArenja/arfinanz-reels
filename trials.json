@@ -3382,10 +3382,19 @@
      "metricool_uuid": "3999612843191976125",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "läuft"
+     "status": "läuft",
+     "metrics_29_12": {
+      "views": 2445,
+      "reach": 1144,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "view_rate_3s": 58.8,
+      "url": "https://www.instagram.com/reel/Dhe6_3miLS1/"
+     }
     }
    ],
-   "note": " | 28.12. 08:10: erst 10 Min online, noch keine Zahlen in Metricool → läuft."
+   "note": "28.12. 08:10: erst 10 Min online, noch keine Zahlen in Metricool → läuft. | 29.12. 08:10: Median normale Reels 01.–28.12. = 3.957 (24 Reels ohne Trials). ~24 h 2.445 Aufrufe (0,62×), 0/0/0, 3-s 58,8 % – läuft (72-h-Grenze 31.12. 08:00)."
   },
   {
    "date": "2026-12-22",
@@ -3565,6 +3574,96 @@
     }
    ],
    "note": "Original-Gehaltsklassen (Marktschätzungen €17.770/€8.333/€5.500 …) nicht belegbar → durch Destatis-Schwellen ersetzt; Kundenanekdote '€400k bei €4.500 brutto' aus der Original-Caption gestrichen (nicht nachrechenbar), stattdessen Autokredit-Beispielrechnung. Nur 12:30 frei (08:00 vorbei, 19:30 Monatsposter 2027). | 28.12. 08:10: Median normale Reels 30.11.–27.12. = 4.376 (30 Reels ohne Trials). ~21 h 10.702 Aufrufe (2,4×), Reichweite 4.523, 0/5/1, 3-s 49,7 % → abgegangen, Kashish gemeldet."
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Nachgetragen 29.12.: Trial 12:30 Stromsteuer 2027 – Zählerfoto am 31.12. (Farbtabelle, Save/Send, allgemein)",
+   "keyword": "Save/Send",
+   "format": "Farbtabelle (News/Frist)",
+   "status": "teilen_empfohlen (29.12.)",
+   "reels": [
+    {
+     "time": "12:30",
+     "hook": "Electricity in Germany gets cheaper on 1 January. Take a photo of your meter on 31 December 📸",
+     "clip": "IMG_7262.mov",
+     "clip_start": 3.0,
+     "status": "teilen_empfohlen (29.12.)",
+     "metrics_29_12": {
+      "views": 24673,
+      "reach": 11244,
+      "comments": 0,
+      "saves": 108,
+      "shares": 286,
+      "view_rate_3s": 58.3,
+      "url": "https://www.instagram.com/reel/DhfZvQjMK84/"
+     }
+    }
+   ],
+   "note": "29.12. 08:10: ~21 h 24.673 Aufrufe (6,2× Median 3.957) – Kashish per Push + Nachricht gebeten zu teilen."
+  },
+  {
+   "date": "2026-12-28",
+   "topic": "Nachgetragen 29.12.: Trial 19:30 bAV „You save €200 a month for your pension in Germany 🇩🇪 But only about €100 less comes to your bank account“ (Find your salary, PENSION)",
+   "keyword": "PENSION",
+   "format": "Tabelle Find your salary",
+   "status": "läuft",
+   "evaluate_after": "2026-12-31T19:30",
+   "reels": [
+    {
+     "time": "19:30",
+     "hook": "You save €200 a month for your pension in Germany 🇩🇪 But only about €100 less comes to your bank account",
+     "clip": "IMG_1989.MOV",
+     "clip_start": 1.3,
+     "status": "läuft",
+     "metrics_29_12": {
+      "views": 2263,
+      "reach": 1282,
+      "comments": 1,
+      "saves": 0,
+      "shares": 0,
+      "view_rate_3s": 43.9,
+      "url": "https://www.instagram.com/reel/DhgJ0pqqU92/"
+     }
+    }
+   ],
+   "note": "29.12. 08:10: ~13 h 2.263 (0,57×), 1/0/0, 3-s 43,9 %."
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Recycling: Neubau Damp €18.206 → ~€90.000 in 10 J. (§7b Sonder-AfA, Original 27.05.2026, 422.211 Aufrufe, DY10UvysaOk) – Farbtabelle 'woher die €90.000 kommen' (STRATEGY)",
+   "keyword": "STRATEGY",
+   "format": "Recycling",
+   "original_url": "https://www.instagram.com/reel/DY10UvysaOk/",
+   "evaluate_after": "2027-01-01T12:30",
+   "status": "läuft",
+   "specs": "specs/2026-12-29_recycling",
+   "sources": [
+    "Original-Caption 27.05.2026 (echter Kauf, Zahlen des Käufers): €214.184, 100 % Finanzierung, Mischzins ~3 %, Rate €840, Miete €594, Eigenkapital €18.206, Cashflow n. St. J1–J10",
+    "Python: Wertzuwachs 2 %/J × 10 = €46.905; Summe Cashflow 10 J. ≈ €6.444; Tilgung bei glatt 3 % €42.557 ≥ €36.628 (Original konservativ)",
+    "§7b EStG (gesetze-im-internet.de/estg/__7b.html): 5 % Sonder-AfA 4 Jahre, Bauantrag 01.01.2023–30.09.2029, EH40/QNG, Baukostenobergrenze"
+   ],
+   "reels": [
+    {
+     "time": "12:30",
+     "format": "Farbtabelle (color_table) '10 YEARS, REAL EXAMPLE | MONEY', 5 Zeilen",
+     "original_url": "https://www.instagram.com/reel/DY10UvysaOk/",
+     "original_date": "2026-05-27",
+     "original_views": 422211,
+     "spec": "r1_damp_newbuild.json",
+     "clip": "IMG_0570.MOV",
+     "clip_start": 1.6,
+     "persons": 0,
+     "keyword": "STRATEGY",
+     "hook_old": "How €18,206 becomes a ~€90,000 wealth effect in 10 years 👇🇩🇪",
+     "hook": "€18,206 of your own money. About €90,000 more in 10 years 🇩🇪 The SECRET: a new rental flat in Germany",
+     "hook_score": "76,4 STRONG (90/95/65/90/80, #13 Before/After); Alternativen #25 'An Indian expat put €18,206 into a new flat … about €90,000 RICHER' 62, #20 'You don't need €100,000 …' verworfen (andere Kernaussage)",
+     "metricool_uuid": "5352382383248851475",
+     "sound": "1351750949663964 Showcase – Shanice",
+     "audioType": "music",
+     "status": "läuft"
+    }
+   ],
+   "note": "Nur 12:30 frei (08:00 Krankenkasse CALL, 19:30 Private vs Government IT PENSION) → 1 Trial, Säule Baufi/Immobilie. Original-Zinsen (Mai 2026, ~3 %) in Caption als Stand des Kaufs gekennzeichnet; Jahre 5–10 negativ offen genannt, 10-J.-Summe positiv."
   }
  ]
 }
