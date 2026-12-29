@@ -1,0 +1,9 @@
+{"hook": "€18,206 of your own money. About €90,000 more in 10 years 🇩🇪 The SECRET: a new rental flat in Germany",
+ "headers": ["10 YEARS, REAL EXAMPLE", "MONEY"],
+ "widths": [0.66, 0.34],
+ "rows": [["Your own money in", "€18,206"], ["Loan paid by rent + tax refund", "€36,628"], ["Flat worth more (2% a year)", "~€47,000"], ["Cash left for you after tax", "+€6,438"], ["Total for you", "~€90,000"]],
+ "colors": ["white", "green"],
+ "highlight": 4,
+ "footer": ["🇮🇳 Rental flat: tenant + tax office pay off your loan", "Real purchase 2026: new flat in Damp, €214,184, 100% loan"],
+ "cta": "Comment STRATEGY for the free guide 👇",
+ "start": 1.6, "dur": 5.1, "speed": 1.0, "avoid_heads": false}
