@@ -3391,10 +3391,18 @@
       "shares": 0,
       "view_rate_3s": 58.8,
       "url": "https://www.instagram.com/reel/Dhe6_3miLS1/"
+     },
+     "metrics_30_12": {
+      "views": 2517,
+      "reach": 1175,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "view_rate_3s": 58.8
      }
     }
    ],
-   "note": "28.12. 08:10: erst 10 Min online, noch keine Zahlen in Metricool → läuft. | 29.12. 08:10: Median normale Reels 01.–28.12. = 3.957 (24 Reels ohne Trials). ~24 h 2.445 Aufrufe (0,62×), 0/0/0, 3-s 58,8 % – läuft (72-h-Grenze 31.12. 08:00)."
+   "note": "28.12. 08:10: erst 10 Min online, noch keine Zahlen in Metricool → läuft. | 29.12. 08:10: Median normale Reels 01.–28.12. = 3.957 (24 Reels ohne Trials). ~24 h 2.445 Aufrufe (0,62×), 0/0/0, 3-s 58,8 % – läuft (72-h-Grenze 31.12. 08:00). | 30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~48 h 2.517 (0,72×, +72 in 24 h), 0/0/0, 3-s 58,8 % → läuft (Grenze 31.12. 08:00)."
   },
   {
    "date": "2026-12-22",
@@ -3493,9 +3501,18 @@
      "clip": "IMG_7878.MOV start 1.3",
      "sound": "Dale – Giulio Cercato 851305135953613 (music)",
      "metricool_uuid": "4909411596168348347",
-     "status": "läuft"
+     "status": "läuft",
+     "metrics_30_12": {
+      "views": 2001,
+      "reach": 1042,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "view_rate_3s": 51.2
+     }
     }
-   ]
+   ],
+   "note": " | 30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~24 h 2.001 (0,57×), 0/0/1, 3-s 51,2 % → läuft (Grenze 01.01. 08:00)."
   },
   {
    "date": "2026-12-26",
@@ -3623,10 +3640,18 @@
       "shares": 0,
       "view_rate_3s": 43.9,
       "url": "https://www.instagram.com/reel/DhgJ0pqqU92/"
+     },
+     "metrics_30_12": {
+      "views": 3013,
+      "reach": 1659,
+      "comments": 3,
+      "saves": 2,
+      "shares": 0,
+      "view_rate_3s": 45.3
      }
     }
    ],
-   "note": "29.12. 08:10: ~13 h 2.263 (0,57×), 1/0/0, 3-s 43,9 %."
+   "note": "29.12. 08:10: ~13 h 2.263 (0,57×), 1/0/0, 3-s 43,9 %. | 30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~37 h 3.013 (0,86×, +750 in 24 h), 3/2/0, 3-s 45,3 % → läuft (Grenze 31.12. 19:30)."
   },
   {
    "date": "2026-12-29",
@@ -3634,8 +3659,8 @@
    "keyword": "STRATEGY",
    "format": "Recycling",
    "original_url": "https://www.instagram.com/reel/DY10UvysaOk/",
-   "evaluate_after": "2027-01-01T12:30",
-   "status": "läuft",
+   "evaluate_after": "2027-01-06T12:30",
+   "status": "geplant (neu 03.01.)",
    "specs": "specs/2026-12-29_recycling",
    "sources": [
     "Original-Caption 27.05.2026 (echter Kauf, Zahlen des Käufers): €214.184, 100 % Finanzierung, Mischzins ~3 %, Rate €840, Miete €594, Eigenkapital €18.206, Cashflow n. St. J1–J10",
@@ -3644,7 +3669,7 @@
    ],
    "reels": [
     {
-     "time": "12:30",
+     "time": "12:30 (03.01.2027)",
      "format": "Farbtabelle (color_table) '10 YEARS, REAL EXAMPLE | MONEY', 5 Zeilen",
      "original_url": "https://www.instagram.com/reel/DY10UvysaOk/",
      "original_date": "2026-05-27",
@@ -3658,12 +3683,39 @@
      "hook": "€18,206 of your own money. About €90,000 more in 10 years 🇩🇪 The SECRET: a new rental flat in Germany",
      "hook_score": "76,4 STRONG (90/95/65/90/80, #13 Before/After); Alternativen #25 'An Indian expat put €18,206 into a new flat … about €90,000 RICHER' 62, #20 'You don't need €100,000 …' verworfen (andere Kernaussage)",
      "metricool_uuid": "5352382383248851475",
-     "sound": "1351750949663964 Showcase – Shanice",
+     "sound": "5442350415868235 Super Soca (Instrumental) – Makana",
      "audioType": "music",
-     "status": "läuft"
+     "status": "geplant (neu 03.01.)"
     }
    ],
-   "note": "Nur 12:30 frei (08:00 Krankenkasse CALL, 19:30 Private vs Government IT PENSION) → 1 Trial, Säule Baufi/Immobilie. Original-Zinsen (Mai 2026, ~3 %) in Caption als Stand des Kaufs gekennzeichnet; Jahre 5–10 negativ offen genannt, 10-J.-Summe positiv."
+   "note": "Nur 12:30 frei (08:00 Krankenkasse CALL, 19:30 Private vs Government IT PENSION) → 1 Trial, Säule Baufi/Immobilie. Original-Zinsen (Mai 2026, ~3 %) in Caption als Stand des Kaufs gekennzeichnet; Jahre 5–10 negativ offen genannt, 10-J.-Summe positiv. | 30.12. 08:10: 29.12. 12:30 NICHT veröffentlicht – Instagram-Fehler „caption 2,308 characters, max 2,200“. Caption gekürzt (2.103 Zeichen UTF-16: Fußzeile gestrafft, §7b-Zeile kürzer), per updateScheduledPost auf So 03.01.2027 12:30 verschoben (gleiche uuid, Metricool-Media), Sound Super Soca (music ✅). 03.01.: 19:30 = Rente (Came at 30) → Säulen-Regel ok."
+  },
+  {
+   "date": "2026-12-29",
+   "topic": "Nachgetragen 30.12.: Trial 19:30 Berufsvergleich Private vs Government IT – automatischer Gehaltsanstieg TVöD E12 vs. Median Softwareentwickler (PENSION/HOME)",
+   "keyword": "PENSION",
+   "format": "Berufsvergleich (vs_reel)",
+   "evaluate_after": "2027-01-01T19:30",
+   "status": "teilen_empfohlen (30.12.)",
+   "reels": [
+    {
+     "time": "19:30",
+     "hook": "Private or government IT job in Germany? 🇩🇪 The government job raises your pay AUTOMATICALLY – to about €84,630 a year after 10 years",
+     "metricool_uuid": "-6970552139333942226",
+     "sound": "503254218286065 Last Summer",
+     "audioType": "music",
+     "status": "teilen_empfohlen (30.12.)",
+     "metrics_30_12": {
+      "views": 10548,
+      "reach": 4408,
+      "comments": 0,
+      "saves": 4,
+      "shares": 2,
+      "view_rate_3s": 58.4
+     }
+    }
+   ],
+   "note": "30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~13 h 10.548 Aufrufe (3,0×), Reichweite 4.408, 0/4/2, 3-s 58,4 % → abgegangen, Kashish per Push + Nachricht gebeten zu teilen."
   }
  ]
 }
