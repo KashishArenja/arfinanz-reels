@@ -1332,8 +1332,15 @@
    "views": 10918,
    "shares": 7,
    "saves": 12,
-   "topic": "PKV vs GKV Vergleich (PKV) – wie PKV-Trials 14.11./19.11. → nicht vor 31.12.",
-   "recycled": []
+   "topic": "PKV vs GKV Vergleich 'Two systems, one honest comparison' (PKV), Vergleichskarte Systeme, kein Personen-Vergleich – 31.12. als Trial recycelt (2027-Zahlen) → PKV/GKV-Inhalte frühestens 11.02.2027",
+   "recycled": [
+    {
+     "date": "2026-12-31",
+     "uuid": "8701098679848029159",
+     "type": "TRIAL_REEL 12:30",
+     "note": "Hook 'Salary over €84,150 a year in Germany? 🇩🇪 NOBODY tells you: you can leave public health insurance', IMG_1989 ab 1,3 s"
+    }
+   ]
   },
   {
    "posted": "2026-07-25",

@@ -3035,7 +3035,7 @@
    "topic": "Konkurrenz-Check 21.12. (Muster 55): Familie + Staatsgeld + 'Find your family'-Tabelle → KfW 300 Familien-Förderkredit (HOME, Säule Baufi)",
    "keyword": "HOME",
    "evaluate_after": "2027-01-02T19:30",
-   "status": "geplant",
+   "status": "läuft",
    "specs": "specs/2026-12-21_konkurrenz",
    "note": "IG TRIAL_REEL 30.12. 19:30, Sound Sheesh (music geprüft), uuid 5268936500715015143; TT/YT 11:00 uuid 3990693045147486992. Hypothese: AVD-Familientabelle 20.12. 08:00 5,3× (vs. AVD Einzelperson 06.12. 0,68×) – trägt der Familien-Tabellen-Haken auch bei Baufi?",
    "reels": [
@@ -3046,7 +3046,15 @@
      "clip": "IMG_0570.MOV start 1.1",
      "metricool_uuid": "5268936500715015143",
      "sound": "1220205582894644",
-     "status": "geplant"
+     "status": "läuft",
+     "metrics_31_12": {
+      "views": 2616,
+      "reach": 1362,
+      "comments": 0,
+      "saves": 5,
+      "shares": 5,
+      "view_rate_3s": 43.1
+     }
     }
    ]
   },
@@ -3371,7 +3379,7 @@
    "topic": "Konkurrenz-Check 23.12. (Muster 57): Risikoleben mit Gewinn-/Preis-Rahmen – gleiche €500.000, günstiger Tarif ~€900/Jahr weniger (PROTECT)",
    "keyword": "PROTECT",
    "evaluate_after": "2026-12-31T08:00",
-   "status": "läuft",
+   "status": "kein_gewinner (31.12.)",
    "specs": "specs/2026-12-23_konkurrenz",
    "reels": [
     {
@@ -3382,7 +3390,7 @@
      "metricool_uuid": "3999612843191976125",
      "sound": "1220205582894644 Sheesh – Sugartapes",
      "audioType": "music",
-     "status": "läuft",
+     "status": "kein_gewinner (31.12.)",
      "metrics_29_12": {
       "views": 2445,
       "reach": 1144,
@@ -3399,10 +3407,18 @@
       "saves": 0,
       "shares": 0,
       "view_rate_3s": 58.8
+     },
+     "metrics_31_12": {
+      "views": 2534,
+      "reach": 1183,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "view_rate_3s": 58.8
      }
     }
    ],
-   "note": "28.12. 08:10: erst 10 Min online, noch keine Zahlen in Metricool → läuft. | 29.12. 08:10: Median normale Reels 01.–28.12. = 3.957 (24 Reels ohne Trials). ~24 h 2.445 Aufrufe (0,62×), 0/0/0, 3-s 58,8 % – läuft (72-h-Grenze 31.12. 08:00). | 30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~48 h 2.517 (0,72×, +72 in 24 h), 0/0/0, 3-s 58,8 % → läuft (Grenze 31.12. 08:00)."
+   "note": "28.12. 08:10: erst 10 Min online, noch keine Zahlen in Metricool → läuft. | 29.12. 08:10: Median normale Reels 01.–28.12. = 3.957 (24 Reels ohne Trials). ~24 h 2.445 Aufrufe (0,62×), 0/0/0, 3-s 58,8 % – läuft (72-h-Grenze 31.12. 08:00). | 30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~48 h 2.517 (0,72×, +72 in 24 h), 0/0/0, 3-s 58,8 % → läuft (Grenze 31.12. 08:00). | 31.12. 08:10: 72 h 2.534 (0,74× Median 3.417), 0/0/0, 3-s 58,8 % → kein_gewinner."
   },
   {
    "date": "2026-12-22",
@@ -3505,6 +3521,14 @@
      "metrics_30_12": {
       "views": 2001,
       "reach": 1042,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "view_rate_3s": 51.2
+     },
+     "metrics_31_12": {
+      "views": 2016,
+      "reach": 1049,
       "comments": 0,
       "saves": 0,
       "shares": 1,
@@ -3623,7 +3647,7 @@
    "topic": "Nachgetragen 29.12.: Trial 19:30 bAV „You save €200 a month for your pension in Germany 🇩🇪 But only about €100 less comes to your bank account“ (Find your salary, PENSION)",
    "keyword": "PENSION",
    "format": "Tabelle Find your salary",
-   "status": "läuft",
+   "status": "kein_gewinner (31.12.)",
    "evaluate_after": "2026-12-31T19:30",
    "reels": [
     {
@@ -3631,7 +3655,7 @@
      "hook": "You save €200 a month for your pension in Germany 🇩🇪 But only about €100 less comes to your bank account",
      "clip": "IMG_1989.MOV",
      "clip_start": 1.3,
-     "status": "läuft",
+     "status": "kein_gewinner (31.12.)",
      "metrics_29_12": {
       "views": 2263,
       "reach": 1282,
@@ -3648,10 +3672,18 @@
       "saves": 2,
       "shares": 0,
       "view_rate_3s": 45.3
+     },
+     "metrics_31_12": {
+      "views": 3038,
+      "reach": 1670,
+      "comments": 3,
+      "saves": 2,
+      "shares": 0,
+      "view_rate_3s": 45.3
      }
     }
    ],
-   "note": "29.12. 08:10: ~13 h 2.263 (0,57×), 1/0/0, 3-s 43,9 %. | 30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~37 h 3.013 (0,86×, +750 in 24 h), 3/2/0, 3-s 45,3 % → läuft (Grenze 31.12. 19:30)."
+   "note": "29.12. 08:10: ~13 h 2.263 (0,57×), 1/0/0, 3-s 43,9 %. | 30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~37 h 3.013 (0,86×, +750 in 24 h), 3/2/0, 3-s 45,3 % → läuft (Grenze 31.12. 19:30). | 31.12. 08:10: ~61 h 3.038 (0,89×), 3/2/0, +25 in 24 h → Median bis 72 h unerreichbar → kein_gewinner."
   },
   {
    "date": "2026-12-29",
@@ -3716,6 +3748,30 @@
     }
    ],
    "note": "30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~13 h 10.548 Aufrufe (3,0×), Reichweite 4.408, 0/4/2, 3-s 58,4 % → abgegangen, Kashish per Push + Nachricht gebeten zu teilen."
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "Recycling: PKV vs GKV Vergleich (Original 01.09.2026, 10.919 Aufrufe, Caption 'I wish more people knew this before their first German payslip'), Zahlen 2027 aktualisiert (JAEG €84.150, BBG €6.375, Ø Zusatzbeitrag 2,9 %, PV 3,6 % +0,9 % kinderlos)",
+   "keyword": "PKV",
+   "format": "Recycling",
+   "original_url": null,
+   "original_posted": "2026-09-01",
+   "original_views": 10919,
+   "clip": "IMG_1989.MOV start 1.3 (keine Person)",
+   "evaluate_after": "2027-01-03T12:30",
+   "status": "läuft",
+   "reels": [
+    {
+     "time": "12:30",
+     "hook": "Salary over €84,150 a year in Germany? 🇩🇪 NOBODY tells you: you can leave public health insurance",
+     "old_hook": "I wish more people knew this before their first German payslip. 🇩🇪",
+     "hook_score": "74 STRONG (Nobody Tells You)",
+     "metricool_uuid": "8701098679848029159",
+     "sound": "851305135953613 Dale",
+     "audioType": "music",
+     "status": "läuft"
+    }
+   ]
   }
  ]
 }

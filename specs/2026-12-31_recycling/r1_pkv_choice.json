@@ -1,0 +1,13 @@
+{
+ "compare": {
+  "left": {"title": "🏥 Public", "points": ["Price = % of salary", "You pay up to €730", "Wife + kids free", "Benefits set by law"], "style": "red", "point_style": "white"},
+  "right": {"title": "🔒 Private", "points": ["Price = age + health", "Each person pays", "Benefits in contract", "Hard to go back at 55+"], "style": "yellow"}
+ },
+ "blocks": [
+  ["Salary over €84,150 a year in Germany? 🇩🇪 NOBODY tells you: you can leave public health insurance", 56, "white"],
+  ["🇮🇳 Wife or kids at home? Compare before you switch", 48, "red"],
+  ["Comment PKV 👇", 64, "yellow"],
+  ["Free comparison call", 50, "yellow"]
+ ],
+ "start": 1.3, "dur": 5.1, "avoid_heads": false
+}
