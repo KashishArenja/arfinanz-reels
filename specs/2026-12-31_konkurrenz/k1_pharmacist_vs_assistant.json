@@ -1,0 +1,37 @@
+{
+ "row_y": 548,
+ "row_h": 62,
+ "row_gap": 6,
+ "dur": 5.1,
+ "left_style": "orange",
+ "right_style": "white",
+ "mid_y": 436,
+ "start": 0.0,
+ "left": "PHARMACIST 💊",
+ "right": "PHARMACY ASSISTANT",
+ "mid": "Same pharmacy in Germany 🇩🇪",
+ "rows": [
+  [
+   "€54,158/year",
+   "Gross Income",
+   "€34,398/year"
+  ],
+  [
+   "€2,880/month",
+   "In-hand Salary",
+   "€1,980/month"
+  ],
+  [
+   "€3,300/month",
+   "After 10 Years",
+   "€2,280/month"
+  ],
+  [
+   "Pharmacists' fund",
+   "Pension System",
+   "State pension"
+  ]
+ ],
+ "cta": "Comment PENSION 👇",
+ "cta2": "Free pension guide for expats"
+}
