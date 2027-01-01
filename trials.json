@@ -3035,9 +3035,9 @@
    "topic": "Konkurrenz-Check 21.12. (Muster 55): Familie + Staatsgeld + 'Find your family'-Tabelle → KfW 300 Familien-Förderkredit (HOME, Säule Baufi)",
    "keyword": "HOME",
    "evaluate_after": "2027-01-02T19:30",
-   "status": "läuft",
+   "status": "teilen_empfohlen (01.01.)",
    "specs": "specs/2026-12-21_konkurrenz",
-   "note": "IG TRIAL_REEL 30.12. 19:30, Sound Sheesh (music geprüft), uuid 5268936500715015143; TT/YT 11:00 uuid 3990693045147486992. Hypothese: AVD-Familientabelle 20.12. 08:00 5,3× (vs. AVD Einzelperson 06.12. 0,68×) – trägt der Familien-Tabellen-Haken auch bei Baufi?",
+   "note": "IG TRIAL_REEL 30.12. 19:30, Sound Sheesh (music geprüft), uuid 5268936500715015143; TT/YT 11:00 uuid 3990693045147486992. Hypothese: AVD-Familientabelle 20.12. 08:00 5,3× (vs. AVD Einzelperson 06.12. 0,68×) – trägt der Familien-Tabellen-Haken auch bei Baufi? | 01.01. 08:10: Median normale Reels 04.–31.12. = 2.871 (20 Reels ohne Trials). ~37 h 4.662 (1,6×), 0/12/9, 3-s 46,1 % → abgegangen, Kashish per Push + Nachricht gebeten zu teilen.",
    "reels": [
     {
      "time": "19:30",
@@ -3046,7 +3046,7 @@
      "clip": "IMG_0570.MOV start 1.1",
      "metricool_uuid": "5268936500715015143",
      "sound": "1220205582894644",
-     "status": "läuft",
+     "status": "teilen_empfohlen (01.01.)",
      "metrics_31_12": {
       "views": 2616,
       "reach": 1362,
@@ -3054,6 +3054,14 @@
       "saves": 5,
       "shares": 5,
       "view_rate_3s": 43.1
+     },
+     "metrics_01_01": {
+      "views": 4662,
+      "reach": 2300,
+      "comments": 0,
+      "saves": 12,
+      "shares": 9,
+      "view_rate_3s": 46.1
      }
     }
    ]
@@ -3507,7 +3515,7 @@
    "topic": "Konkurrenz-Check 26.12. (Muster 60): Krankenkasse wechseln – Find your salary (CALL)",
    "keyword": "CALL",
    "evaluate_after": "2027-01-01T08:00",
-   "status": "läuft",
+   "status": "kein_gewinner (01.01.)",
    "specs": "specs/2026-12-26_konkurrenz",
    "reels": [
     {
@@ -3517,7 +3525,7 @@
      "clip": "IMG_7878.MOV start 1.3",
      "sound": "Dale – Giulio Cercato 851305135953613 (music)",
      "metricool_uuid": "4909411596168348347",
-     "status": "läuft",
+     "status": "kein_gewinner (01.01.)",
      "metrics_30_12": {
       "views": 2001,
       "reach": 1042,
@@ -3533,10 +3541,18 @@
       "saves": 0,
       "shares": 1,
       "view_rate_3s": 51.2
+     },
+     "metrics_01_01": {
+      "views": 2017,
+      "reach": 1050,
+      "comments": 0,
+      "saves": 0,
+      "shares": 1,
+      "view_rate_3s": 51.1
      }
     }
    ],
-   "note": " | 30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~24 h 2.001 (0,57×), 0/0/1, 3-s 51,2 % → läuft (Grenze 01.01. 08:00)."
+   "note": " | 30.12. 08:10: Median normale Reels 02.–29.12. = 3.494 (24 Reels ohne Trials). ~24 h 2.001 (0,57×), 0/0/1, 3-s 51,2 % → läuft (Grenze 01.01. 08:00). | 01.01. 08:10: Median normale Reels 04.–31.12. = 2.871 (20 Reels ohne Trials). 72 h 2.017 (0,70×), 0/0/1, 3-s 51,1 % → kein_gewinner."
   },
   {
    "date": "2026-12-26",
@@ -3759,7 +3775,7 @@
    "original_views": 10919,
    "clip": "IMG_1989.MOV start 1.3 (keine Person)",
    "evaluate_after": "2027-01-03T12:30",
-   "status": "läuft",
+   "status": "teilen_empfohlen (01.01.)",
    "reels": [
     {
      "time": "12:30",
@@ -3769,9 +3785,64 @@
      "metricool_uuid": "8701098679848029159",
      "sound": "851305135953613 Dale",
      "audioType": "music",
-     "status": "läuft"
+     "status": "teilen_empfohlen (01.01.)",
+     "metrics_01_01": {
+      "views": 5422,
+      "reach": 2441,
+      "comments": 0,
+      "saves": 3,
+      "shares": 0,
+      "view_rate_3s": 57.1
+     }
     }
-   ]
+   ],
+   "note": " | 01.01. 08:10: Median normale Reels 04.–31.12. = 2.871 (20 Reels ohne Trials). ~20 h 5.422 (1,9×), 0/3/0, 3-s 57,1 % → abgegangen, Kashish per Push + Nachricht gebeten zu teilen."
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "Nachgetragen 01.01.: Trial 08:00 Bonus-Sondertilgung 'Yearly bonus in Germany? Put part of it into your home loan. The bank gets about €70,000 less from you' (Find your bonus, HOME)",
+   "keyword": "HOME",
+   "evaluate_after": "2027-01-03T08:00",
+   "status": "läuft",
+   "reels": [
+    {
+     "time": "08:00",
+     "hook": "Yearly bonus in Germany? 🇩🇪 Put part of it into your home loan. The bank gets about €70,000 less from you",
+     "status": "läuft",
+     "metrics_01_01": {
+      "views": 2014,
+      "reach": 1071,
+      "comments": 0,
+      "saves": 3,
+      "shares": 0,
+      "view_rate_3s": 44.6
+     }
+    }
+   ],
+   "note": "01.01. 08:10: Median normale Reels 04.–31.12. = 2.871 (20 Reels ohne Trials). ~25 h 2.014 (0,70×), 0/3/0 → läuft."
+  },
+  {
+   "date": "2026-12-31",
+   "topic": "Nachgetragen 01.01.: Trial 19:30 'Want to own 3 flats in Germany and get rent? Do it step by step' (5 Schritte, STRATEGY)",
+   "keyword": "STRATEGY",
+   "evaluate_after": "2027-01-03T19:30",
+   "status": "läuft",
+   "reels": [
+    {
+     "time": "19:30",
+     "hook": "Want to own 3 flats in Germany and get rent? Do it step by step 👇",
+     "status": "läuft",
+     "metrics_01_01": {
+      "views": 1848,
+      "reach": 1123,
+      "comments": 0,
+      "saves": 2,
+      "shares": 2,
+      "view_rate_3s": 53.5
+     }
+    }
+   ],
+   "note": "01.01. 08:10: Median normale Reels 04.–31.12. = 2.871 (20 Reels ohne Trials). ~13 h 1.848 (0,64×), 0/2/2 → läuft."
   }
  ]
 }
