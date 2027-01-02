@@ -1,0 +1,13 @@
+{
+ "compare": {
+  "left": {"title": "🏃 New insurer", "points": ["New health check", "Most savings lost", "Price at today's age", "They can say no"], "style": "red", "point_style": "white"},
+  "right": {"title": "🔁 Same insurer", "points": ["No new health check", "Your savings stay", "Your right by law", "Maybe fewer extras"], "style": "yellow"}
+ },
+ "blocks": [
+  ["Private health insurance in Germany 🇩🇪 up about 15% this January? NOBODY tells you: you can switch to a cheaper plan – same insurer", 56, "white"],
+  ["🇮🇳 Back home you port it. In Germany that costs you", 48, "red"],
+  ["Comment PKV 👇", 64, "yellow"],
+  ["Free comparison call", 50, "yellow"]
+ ],
+ "start": 2.2, "dur": 5.1, "avoid_heads": false
+}
