@@ -3816,22 +3816,30 @@
       "saves": 3,
       "shares": 0,
       "view_rate_3s": 44.6
+     },
+     "metrics_02_01": {
+      "views": 2047,
+      "reach": 1079,
+      "comments": 0,
+      "saves": 3,
+      "shares": 0,
+      "view_rate_3s": 44.5
      }
     }
    ],
-   "note": "01.01. 08:10: Median normale Reels 04.–31.12. = 2.871 (20 Reels ohne Trials). ~25 h 2.014 (0,70×), 0/3/0 → läuft."
+   "note": "01.01. 08:10: Median normale Reels 04.–31.12. = 2.871 (20 Reels ohne Trials). ~25 h 2.014 (0,70×), 0/3/0 → läuft. | 02.01. 08:10: Median normale Reels 05.12.–01.01. = 2.477 (19 Reels ohne Trials). ~49 h 2.047 (0,83×), 0/3/0, 3-s 44,5 % → läuft (Grenze 03.01. 08:00)."
   },
   {
    "date": "2026-12-31",
    "topic": "Nachgetragen 01.01.: Trial 19:30 'Want to own 3 flats in Germany and get rent? Do it step by step' (5 Schritte, STRATEGY)",
    "keyword": "STRATEGY",
    "evaluate_after": "2027-01-03T19:30",
-   "status": "läuft",
+   "status": "teilen_empfohlen (02.01.)",
    "reels": [
     {
      "time": "19:30",
      "hook": "Want to own 3 flats in Germany and get rent? Do it step by step 👇",
-     "status": "läuft",
+     "status": "teilen_empfohlen (02.01.)",
      "metrics_01_01": {
       "views": 1848,
       "reach": 1123,
@@ -3839,10 +3847,78 @@
       "saves": 2,
       "shares": 2,
       "view_rate_3s": 53.5
+     },
+     "metrics_02_01": {
+      "views": 2667,
+      "reach": 1563,
+      "comments": 0,
+      "saves": 5,
+      "shares": 3,
+      "view_rate_3s": 55.7
      }
     }
    ],
-   "note": "01.01. 08:10: Median normale Reels 04.–31.12. = 2.871 (20 Reels ohne Trials). ~13 h 1.848 (0,64×), 0/2/2 → läuft."
+   "note": "01.01. 08:10: Median normale Reels 04.–31.12. = 2.871 (20 Reels ohne Trials). ~13 h 1.848 (0,64×), 0/2/2 → läuft. | 02.01. 08:10: Median normale Reels 05.12.–01.01. = 2.477 (19 Reels ohne Trials). ~37 h 2.667 (1,08×), 0/5/3, 3-s 55,7 % → abgegangen, Kashish per Push + Nachricht gebeten zu teilen."
+  },
+  {
+   "date": "2027-01-01",
+   "topic": "Nachgetragen 02.01.: Trial 19:30 Hausgeld 'Buying a flat in Germany? Nobody tells you: you also pay for the building – up to €450 a month on top of your EMI' (Find your flat, HOME)",
+   "keyword": "HOME",
+   "evaluate_after": "2027-01-04T19:30",
+   "status": "teilen_empfohlen (02.01.)",
+   "reels": [
+    {
+     "time": "19:30",
+     "hook": "Buying a flat in Germany? 🇩🇪 Nobody tells you: you also pay for the building – up to €450 a month on top of your EMI",
+     "instagram_id": "4065189214629179529_76224080360",
+     "status": "teilen_empfohlen (02.01.)",
+     "metrics_02_01": {
+      "views": 3021,
+      "reach": 1626,
+      "comments": 0,
+      "saves": 2,
+      "shares": 0,
+      "view_rate_3s": 42.3
+     }
+    }
+   ],
+   "note": "02.01. 08:10: Median normale Reels 05.12.–01.01. = 2.477 (19 Reels ohne Trials). ~13 h 3.021 (1,22×), 0/2/0, 3-s 42,3 % → abgegangen, Kashish per Push + Nachricht gebeten zu teilen."
+  },
+  {
+   "date": "2027-01-02",
+   "topic": "Recycling: Mietkaution €2.400 einbehalten → Mietrechtsschutz (Original 09.09.2026, 10.631 Aufrufe, DdEQawKN1jW; 1. Recycling 21.11. 2.304 = kein_gewinner) – Blöcke, Säule Versicherung (CALL)",
+   "keyword": "CALL",
+   "format": "Recycling",
+   "original_url": "https://www.instagram.com/reel/DdEQawKN1jW/",
+   "evaluate_after": "2027-01-05T12:30",
+   "status": "läuft",
+   "specs": "specs/2027-01-02_recycling",
+   "sources": [
+    "RVG/GKG-Tabellen seit 01.06.2025 (KostBRÄG 2025), keine neue Anpassung zum 01.01.2027 gefunden: Streitwert bis €3.000 RVG 1,0 €235,50, GKG 1,0 €125,50 → je Anwalt (1,3+1,2+€20, 19 % USt) €724,41, Gericht 3,0 €376,50, Kostenrisiko bei Verlust €1.825,32 (Python)",
+    "test.de Rechtsschutzversicherung im Vergleich: Mietrechtsschutz allein für Mieter um die €100/Jahr; Wartezeit meist 3 Monate; laufender Streit nicht versichert"
+   ],
+   "reels": [
+    {
+     "time": "12:30",
+     "format": "Recycling – Blöcke (Hook rot + 3 weiße Punkte + rote Expat-Zeile + Stichwort groß ab 0 s)",
+     "original_url": "https://www.instagram.com/reel/DdEQawKN1jW/",
+     "original_date": "2026-09-09",
+     "original_views": 10631,
+     "spec": "r1_deposit_legal.json",
+     "clip": "IMG_6518.MOV",
+     "clip_start": 1.3,
+     "persons": 0,
+     "keyword": "CALL",
+     "hook_old": "Landlord in Germany keeps your €2,400 deposit? BRUTAL truth: a lawyer costs extra 🇩🇪 (21.11.; Original: 'I wish more people knew this before signing their rental contract in Germany')",
+     "hook": "Landlord in Germany keeps your €2,400 deposit? 🇩🇪 The TRAP: fighting it alone can cost even more",
+     "hook_score": "74,6 STRONG (#1 Cost Confession-Variante; 65/80/90/85/85) – Alternativen: Nobody Tells You 66 OK, If This Then 66 OK",
+     "metricool_uuid": "4134722171243021542",
+     "sound": "5490902791025441 C'est La Vie – Jennah Bell",
+     "audioType": "music",
+     "status": "läuft",
+     "note": "IMG_6330 (Mann läuft durchs Bild) verworfen – Text lag über ihm; personenfreier Villen-Straßen-Clip. Caption 1.251 Zeichen."
+    }
+   ]
   }
  ]
 }

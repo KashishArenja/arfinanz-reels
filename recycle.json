@@ -1419,12 +1419,18 @@
    "views": 10631,
    "shares": 17,
    "saves": 36,
-   "topic": "Mietkaution €2.400 einbehalten → Rechtsschutzversicherung, 3 Monate Wartezeit (CALL), kein Personen-Vergleich; 21.11. recycelt (Kostenrisiko ≈ €1.825, ≈ €100/Jahr)",
+   "topic": "Mietkaution €2.400 einbehalten → Rechtsschutzversicherung, 3 Monate Wartezeit (CALL), kein Personen-Vergleich; 21.11. recycelt (Kostenrisiko ≈ €1.825, ≈ €100/Jahr) | 02.01.2027 erneut recycelt → frühestens 13.02.2027",
    "recycled": [
     {
      "date": "2026-11-21",
      "uuid": "-5680083683169450218",
      "type": "TRIAL_REEL 16:30"
+    },
+    {
+     "date": "2027-01-02",
+     "uuid": "4134722171243021542",
+     "type": "TRIAL_REEL 12:30",
+     "note": "Hook 'Landlord in Germany keeps your €2,400 deposit? The TRAP: fighting it alone can cost even more', IMG_6518"
     }
    ]
   },
