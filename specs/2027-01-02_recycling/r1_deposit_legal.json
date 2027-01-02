@@ -1,0 +1,43 @@
+{
+ "start": 1.3,
+ "dur": 5.1,
+ "blocks": [
+  [
+   "Landlord in Germany keeps your €2,400 deposit? 🇩🇪 The TRAP: fighting it alone can cost even more",
+   54,
+   "red"
+  ],
+  [
+   "Lose in court? You pay about €1,800 ⚖️",
+   48,
+   "white"
+  ],
+  [
+   "Legal insurance: about €100 a year 🛡️",
+   48,
+   "white"
+  ],
+  [
+   "It works after a 3-month wait 📅",
+   48,
+   "white"
+  ],
+  [
+   "🇮🇳 New flat? Get it before move-out",
+   48,
+   "red"
+  ],
+  [
+   "Comment CALL 👇",
+   64,
+   "yellow"
+  ],
+  [
+   "Free legal-insurance check",
+   50,
+   "yellow"
+  ]
+ ],
+ "split": 1,
+ "avoid_heads": false
+}
